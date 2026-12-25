@@ -1,52 +1,5 @@
 {
-  "builds": {
-    "updates-ci": {
-      "build": {
-        "app": "waystone",
-        "branch": "updates-ci",
-        "commit": "6b6a588722626d07d5302f608f9b6aa76c5013f5",
-        "commits": [
-          {
-            "commit": "6b6a588722626d07d5302f608f9b6aa76c5013f5",
-            "subject": "Roll back failed Windows updates and keep deleted channels deleted"
-          },
-          {
-            "commit": "ed0f66a9637081178d00826fdef95b861b65570e",
-            "subject": "Pass the deep-JSON tests on any Python build and use current action versions"
-          },
-          {
-            "commit": "2fd72afce7f7768f78ab809f22ffb44636d02df6",
-            "subject": "Add update channels that follow the git branch a build came from"
-          },
-          {
-            "commit": "8984becb9f15aec0cb0f42052a167c26b116edf3",
-            "subject": "Add the standalone Waystone launcher for Windows and Linux"
-          }
-        ],
-        "date": "2026-12-25T14:50:39-06:00",
-        "files": {
-          "linux": {
-            "sha256": "1783bf24887d571641cd80c2ca5de9755e15856d377bce5e3c81ead5ae573c1d",
-            "size": 68694126,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-3/Waystone-Setup-Linux.run"
-          },
-          "windows": {
-            "sha256": "8d3a6131231bfbd8d7dcdb0ac9f10e31ce3b053f24f0e0bb98075d6d580457c3",
-            "size": 32634448,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-3/Waystone-Setup.exe"
-          }
-        },
-        "format": 1,
-        "number": 3
-      },
-      "signature": "b0e717e5a86135b68020574c4b7abb44229fc052318e76a8b1ff8c742793987e1d7f9c0fa27bf5c379ba641cd48cfd7d5a621f3cff925b33becb27e9ad9e890c"
-    }
-  },
+  "builds": {},
   "format": 1,
-  "kept": {
-    "updates-ci": [
-      3
-    ]
-  },
-  "removed": {}
+  "kept": {}
 }
