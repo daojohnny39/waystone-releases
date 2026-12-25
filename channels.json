@@ -83,8 +83,15 @@
       "build": {
         "app": "waystone",
         "branch": "main",
-        "commit": "497e3f4a583de5733623595a582fb10f25a82abd",
+        "commit": "8ea22d39953aa0f288a71a6f462a21137eb9dc68",
         "commits": [
+          {
+            "commit": "8ea22d39953aa0f288a71a6f462a21137eb9dc68",
+            "parents": [
+              "497e3f4a583de5733623595a582fb10f25a82abd"
+            ],
+            "subject": "Explain how changes move from Nightly to Main"
+          },
           {
             "commit": "497e3f4a583de5733623595a582fb10f25a82abd",
             "parents": [
@@ -133,23 +140,23 @@
             "subject": "Add the standalone Waystone launcher for Windows and Linux"
           }
         ],
-        "date": "2026-12-25T15:54:18-06:00",
+        "date": "2026-12-25T15:54:21-06:00",
         "files": {
           "linux": {
-            "sha256": "e852498cb721176f3cfd2b952d8730a18fd9003567c6b1f4699be1a4c960273d",
-            "size": 68700655,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-6/Waystone-Setup-Linux.run"
+            "sha256": "0e9218eeb5d0b5f3b7ff660fc1eb73d210c83c887da69fd4d8e2c8ef6512a3dd",
+            "size": 68695649,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-8/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "3bba640de5f22e5a02aa0f67544b8a99eb0edd510997b2f10eeb2b56228e6e5e",
-            "size": 32633678,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-6/Waystone-Setup.exe"
+            "sha256": "119d4b522dbd4e0fdc57e9b0f8a29e37e25baec839b1d823369ce96fa3ea862a",
+            "size": 32641688,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-8/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 6
+        "number": 8
       },
-      "signature": "d7a277ad8c057b9402c51b7104705661f53b28ae9f73fa20608e930ec1c049cd32ecbfd3c038fe97d58447ea8a1fa740e6b2cf648c2986db5ce2d454b9e61a0c"
+      "signature": "183d0d6be199e51794a00c4a80d90249cba70d011093c4f83d705ee09cd0e1e2cdf439293b50ded7914f742905fa1fcd6d20197e604bc397027cbee709f5ef06"
     },
     "nightly": {
       "build": {
@@ -237,6 +244,7 @@
       9
     ],
     "main": [
+      8,
       6
     ],
     "nightly": [
