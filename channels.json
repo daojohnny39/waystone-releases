@@ -1,76 +1,8 @@
 {
-  "builds": {
-    "ci-trial-changes": {
-      "build": {
-        "app": "waystone",
-        "branch": "ci-trial-changes",
-        "commit": "ca49e509987cbb0783bfd9850232fd64307fb7e4",
-        "commits": [
-          {
-            "commit": "ca49e509987cbb0783bfd9850232fd64307fb7e4",
-            "parents": [
-              "bc0383b5982728e7abf1c786816c0edbc814d41f"
-            ],
-            "subject": "Count merged changes right and only call recorded removals deleted"
-          },
-          {
-            "commit": "bc0383b5982728e7abf1c786816c0edbc814d41f",
-            "parents": [
-              "6b6a588722626d07d5302f608f9b6aa76c5013f5"
-            ],
-            "subject": "Publish only main, nightly and -changes branches"
-          },
-          {
-            "commit": "6b6a588722626d07d5302f608f9b6aa76c5013f5",
-            "parents": [
-              "ed0f66a9637081178d00826fdef95b861b65570e"
-            ],
-            "subject": "Roll back failed Windows updates and keep deleted channels deleted"
-          },
-          {
-            "commit": "ed0f66a9637081178d00826fdef95b861b65570e",
-            "parents": [
-              "2fd72afce7f7768f78ab809f22ffb44636d02df6"
-            ],
-            "subject": "Pass the deep-JSON tests on any Python build and use current action versions"
-          },
-          {
-            "commit": "2fd72afce7f7768f78ab809f22ffb44636d02df6",
-            "parents": [
-              "8984becb9f15aec0cb0f42052a167c26b116edf3"
-            ],
-            "subject": "Add update channels that follow the git branch a build came from"
-          },
-          {
-            "commit": "8984becb9f15aec0cb0f42052a167c26b116edf3",
-            "parents": [],
-            "subject": "Add the standalone Waystone launcher for Windows and Linux"
-          }
-        ],
-        "date": "2026-12-25T15:14:31-06:00",
-        "files": {
-          "linux": {
-            "sha256": "4c9b0f0be6f35b723b40809dadb92c9fa8d487f7644a5c99b3d28a1bb347a65d",
-            "size": 68697343,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-4/Waystone-Setup-Linux.run"
-          },
-          "windows": {
-            "sha256": "f04a676d5655252f359f5b4631ace28ad36b68555c45ac5dbf2a99b350df5f57",
-            "size": 32644473,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-4/Waystone-Setup.exe"
-          }
-        },
-        "format": 1,
-        "number": 4
-      },
-      "signature": "e9cb2a874fde2cee387e2c148708dd7e9ecfa8c8878155267fe1833507c52d4fea14b4b6c2b37f75c0166214768c88e4ccea593600ef5e1e6735e877a7fce00d"
-    }
-  },
+  "builds": {},
   "format": 1,
-  "kept": {
-    "ci-trial-changes": [
-      4
-    ]
-  },
-  "removed": {}
+  "kept": {},
+  "removed": {
+    "ci-trial-changes": 5
+  }
 }
