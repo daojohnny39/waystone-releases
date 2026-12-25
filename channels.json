@@ -1,5 +1,98 @@
 {
   "builds": {
+    "johnny-changes": {
+      "build": {
+        "app": "waystone",
+        "branch": "johnny-changes",
+        "commit": "c7e8353304547552b80fe5a49e4a4f11834f77e3",
+        "commits": [
+          {
+            "commit": "c7e8353304547552b80fe5a49e4a4f11834f77e3",
+            "parents": [
+              "cf8386c785acedf90772c9cc646afaadea9e4859"
+            ],
+            "subject": "Give UI tests' jobs time to finish on a slow CI runner"
+          },
+          {
+            "commit": "cf8386c785acedf90772c9cc646afaadea9e4859",
+            "parents": [
+              "8ea22d39953aa0f288a71a6f462a21137eb9dc68"
+            ],
+            "subject": "Make Play join only the group's server, and add Playtest"
+          },
+          {
+            "commit": "8ea22d39953aa0f288a71a6f462a21137eb9dc68",
+            "parents": [
+              "497e3f4a583de5733623595a582fb10f25a82abd"
+            ],
+            "subject": "Explain how changes move from Nightly to Main"
+          },
+          {
+            "commit": "497e3f4a583de5733623595a582fb10f25a82abd",
+            "parents": [
+              "ca49e509987cbb0783bfd9850232fd64307fb7e4"
+            ],
+            "subject": "Keep the old copy whole when a Windows update fails, and keep the update button steady"
+          },
+          {
+            "commit": "ca49e509987cbb0783bfd9850232fd64307fb7e4",
+            "parents": [
+              "bc0383b5982728e7abf1c786816c0edbc814d41f"
+            ],
+            "subject": "Count merged changes right and only call recorded removals deleted"
+          },
+          {
+            "commit": "bc0383b5982728e7abf1c786816c0edbc814d41f",
+            "parents": [
+              "6b6a588722626d07d5302f608f9b6aa76c5013f5"
+            ],
+            "subject": "Publish only main, nightly and -changes branches"
+          },
+          {
+            "commit": "6b6a588722626d07d5302f608f9b6aa76c5013f5",
+            "parents": [
+              "ed0f66a9637081178d00826fdef95b861b65570e"
+            ],
+            "subject": "Roll back failed Windows updates and keep deleted channels deleted"
+          },
+          {
+            "commit": "ed0f66a9637081178d00826fdef95b861b65570e",
+            "parents": [
+              "2fd72afce7f7768f78ab809f22ffb44636d02df6"
+            ],
+            "subject": "Pass the deep-JSON tests on any Python build and use current action versions"
+          },
+          {
+            "commit": "2fd72afce7f7768f78ab809f22ffb44636d02df6",
+            "parents": [
+              "8984becb9f15aec0cb0f42052a167c26b116edf3"
+            ],
+            "subject": "Add update channels that follow the git branch a build came from"
+          },
+          {
+            "commit": "8984becb9f15aec0cb0f42052a167c26b116edf3",
+            "parents": [],
+            "subject": "Add the standalone Waystone launcher for Windows and Linux"
+          }
+        ],
+        "date": "2026-12-25T16:55:43-06:00",
+        "files": {
+          "linux": {
+            "sha256": "04b68b02c75ee6f9314e82e4cb6969b9d9c70bb17969b10ec63f8a2eacb1d330",
+            "size": 68712605,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-12/Waystone-Setup-Linux.run"
+          },
+          "windows": {
+            "sha256": "c35bd7b093cc2d2fe166c88e69d0d21689238555080180becbaba25a54a23907",
+            "size": 32653426,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-12/Waystone-Setup.exe"
+          }
+        },
+        "format": 1,
+        "number": 12
+      },
+      "signature": "4563075f9ea22429f5b37472280b435ce13aa92a9bc92a6960c5d9337fe42384fd9d3386107d11c46f596910da04f3b9ea93ac5b1997f468bc3851d9271b300e"
+    },
     "main": {
       "build": {
         "app": "waystone",
@@ -161,6 +254,9 @@
   },
   "format": 1,
   "kept": {
+    "johnny-changes": [
+      12
+    ],
     "main": [
       8,
       6
