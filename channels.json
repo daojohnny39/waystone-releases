@@ -4,8 +4,15 @@
       "build": {
         "app": "waystone",
         "branch": "johnny-changes",
-        "commit": "b8378679f23d0f1272b8e87efb834cfe835424c2",
+        "commit": "a15e7929ec2081a84e57919c1e790021c2808844",
         "commits": [
+          {
+            "commit": "a15e7929ec2081a84e57919c1e790021c2808844",
+            "parents": [
+              "b8378679f23d0f1272b8e87efb834cfe835424c2"
+            ],
+            "subject": "Sync Minecraft controls, graphics and sound with linked launcher profiles"
+          },
           {
             "commit": "b8378679f23d0f1272b8e87efb834cfe835424c2",
             "parents": [
@@ -210,32 +217,25 @@
               "eeeeaba88b8273ae5c1a3ec566d1b7a94fde880b"
             ],
             "subject": "Hold Fabric build answers through partial and transient failures"
-          },
-          {
-            "commit": "eeeeaba88b8273ae5c1a3ec566d1b7a94fde880b",
-            "parents": [
-              "07c27298097244dd05e9d5d04b02e749a7ae23f5"
-            ],
-            "subject": "Keep each Fabric build lookup's failures to the files they touch"
           }
         ],
-        "date": "2026-12-26T14:22:35-06:00",
+        "date": "2026-12-26T14:23:53-06:00",
         "files": {
           "linux": {
-            "sha256": "200d4e3af4b49bfc10105f0820892bbab046d6305bbd0368ad983a45b42e71f5",
-            "size": 70687526,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-22/Waystone-Setup-Linux.run"
+            "sha256": "e3eb830f032d1505a16307f4f824210dd4eee983899b17526410c490ce4005cf",
+            "size": 70689841,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-23/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "2acf48613a0c20cdb1befb0014fb726540179a8dd3cf985a8bb73dffa76aa516",
-            "size": 34665465,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-22/Waystone-Setup.exe"
+            "sha256": "f7b542a720839e206a514e543f2fe300299e799a772d120467d5bb89f794aa0f",
+            "size": 34671332,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-23/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 22
+        "number": 23
       },
-      "signature": "296c0aca87a2da85470c0d4edff8ae4d9b9acfcd9eda69a7bf306df4b8e31102dcd44b3bb98b1e90976513e82b1333f9a3c9aa40245847d06e4cbbaa2e3fd405"
+      "signature": "c61aefc63ee3bead7ba16dc2c973d591e3e62aa120e61dd797e73230aca1a9d639f520d142a7349af4b5192a35ebb606ae5fae81181216fa524cf1ff89ddb608"
     },
     "main": {
       "build": {
@@ -716,8 +716,8 @@
   "format": 1,
   "kept": {
     "johnny-changes": [
-      22,
-      13
+      23,
+      22
     ],
     "main": [
       19,
