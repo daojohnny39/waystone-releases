@@ -111,8 +111,52 @@
       "build": {
         "app": "waystone",
         "branch": "main",
-        "commit": "8ea22d39953aa0f288a71a6f462a21137eb9dc68",
+        "commit": "6cddbeb789440b1a2ff4330c18628046c686cf30",
         "commits": [
+          {
+            "commit": "6cddbeb789440b1a2ff4330c18628046c686cf30",
+            "parents": [
+              "8ea22d39953aa0f288a71a6f462a21137eb9dc68",
+              "5bdc3e551b797819c07270afc762cfe89b73552d"
+            ],
+            "subject": "Release Playtest, live profile sync, and the Overworld theme on Main (#2)"
+          },
+          {
+            "commit": "5bdc3e551b797819c07270afc762cfe89b73552d",
+            "parents": [
+              "8ea22d39953aa0f288a71a6f462a21137eb9dc68",
+              "f99db399b38b6dd4e199e81f9c0b0ce7c148ebc0"
+            ],
+            "subject": "Bring Playtest, live profile sync, and the Overworld theme to Nightly (#1)"
+          },
+          {
+            "commit": "f99db399b38b6dd4e199e81f9c0b0ce7c148ebc0",
+            "parents": [
+              "33d95259d32ca9ee40475ae536eadb399192e92c"
+            ],
+            "subject": "Give Waystone the Overworld look: the server's screenshots turn behind Play, with a pixel font, green block buttons and glass panels for Mods and Settings."
+          },
+          {
+            "commit": "33d95259d32ca9ee40475ae536eadb399192e92c",
+            "parents": [
+              "c7e8353304547552b80fe5a49e4a4f11834f77e3"
+            ],
+            "subject": "Let Waystone profiles sync live with another launcher's mods folder and open on a chosen start-up profile."
+          },
+          {
+            "commit": "c7e8353304547552b80fe5a49e4a4f11834f77e3",
+            "parents": [
+              "cf8386c785acedf90772c9cc646afaadea9e4859"
+            ],
+            "subject": "Give UI tests' jobs time to finish on a slow CI runner"
+          },
+          {
+            "commit": "cf8386c785acedf90772c9cc646afaadea9e4859",
+            "parents": [
+              "8ea22d39953aa0f288a71a6f462a21137eb9dc68"
+            ],
+            "subject": "Make Play join only the group's server, and add Playtest"
+          },
           {
             "commit": "8ea22d39953aa0f288a71a6f462a21137eb9dc68",
             "parents": [
@@ -168,23 +212,23 @@
             "subject": "Add the standalone Waystone launcher for Windows and Linux"
           }
         ],
-        "date": "2026-12-25T15:54:21-06:00",
+        "date": "2026-12-26T05:33:10-06:00",
         "files": {
           "linux": {
-            "sha256": "0e9218eeb5d0b5f3b7ff660fc1eb73d210c83c887da69fd4d8e2c8ef6512a3dd",
-            "size": 68695649,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-8/Waystone-Setup-Linux.run"
+            "sha256": "f3253e9b2e3d4f05ed8698c09dff3c7f96dff250649d78cb9dfe864a6991db40",
+            "size": 70617877,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-15/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "119d4b522dbd4e0fdc57e9b0f8a29e37e25baec839b1d823369ce96fa3ea862a",
-            "size": 32641688,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-8/Waystone-Setup.exe"
+            "sha256": "fb981a0c39daeb4b8b0b86bd2b6a3c947f2ef2bb1df8a531e45aaff5dcb8c6a3",
+            "size": 34596035,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-15/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 8
+        "number": 15
       },
-      "signature": "183d0d6be199e51794a00c4a80d90249cba70d011093c4f83d705ee09cd0e1e2cdf439293b50ded7914f742905fa1fcd6d20197e604bc397027cbee709f5ef06"
+      "signature": "cdf8f37a2b4628e916420470f23ed50a4e38ef87c67c0a03bec22d6889792f17bdfd951724af51c0dd0789315707a38bad6bfbc38d2cee2542af896755ecd600"
     },
     "nightly": {
       "build": {
@@ -309,8 +353,8 @@
       12
     ],
     "main": [
-      8,
-      6
+      15,
+      8
     ],
     "nightly": [
       14,
