@@ -234,8 +234,205 @@
       "build": {
         "app": "waystone",
         "branch": "nightly",
-        "commit": "5bdc3e551b797819c07270afc762cfe89b73552d",
+        "commit": "afffa90264a63ae4dd1a0fe665aa4a799c912252",
         "commits": [
+          {
+            "commit": "afffa90264a63ae4dd1a0fe665aa4a799c912252",
+            "parents": [
+              "5bdc3e551b797819c07270afc762cfe89b73552d",
+              "983dadc409706bf87c8cf6d788751b3a5e47d910"
+            ],
+            "subject": "Bring Fabric builds for NeoForge, Forge and Quilt profiles to Nightly (#3)"
+          },
+          {
+            "commit": "983dadc409706bf87c8cf6d788751b3a5e47d910",
+            "parents": [
+              "5d80bfc1478236935863d76f73d83398ceab16e7"
+            ],
+            "subject": "Check which build the spare tree in the test stands under"
+          },
+          {
+            "commit": "5d80bfc1478236935863d76f73d83398ceab16e7",
+            "parents": [
+              "7992e40dcfe505e3759e956a306ea8c1b4c089b0"
+            ],
+            "subject": "Offer only whole builds from earlier answers, and never a spare tree's top"
+          },
+          {
+            "commit": "7992e40dcfe505e3759e956a306ea8c1b4c089b0",
+            "parents": [
+              "050a646807e658b006f996a509ac3df5f6d05f9f"
+            ],
+            "subject": "Leave a file's earlier answers a failure left short out of the choice"
+          },
+          {
+            "commit": "050a646807e658b006f996a509ac3df5f6d05f9f",
+            "parents": [
+              "c414b264debaf58552d10e7851fc24ce1e101b50"
+            ],
+            "subject": "Don't let the search swap in a build a failure left short"
+          },
+          {
+            "commit": "c414b264debaf58552d10e7851fc24ce1e101b50",
+            "parents": [
+              "125e0639107d6b853a9d9cec27215ae76606fcc5"
+            ],
+            "subject": "Hold Modrinth builds to the needs Modrinth lists"
+          },
+          {
+            "commit": "125e0639107d6b853a9d9cec27215ae76606fcc5",
+            "parents": [
+              "e4e1ef218e731921c612f1b176a28149d1339885"
+            ],
+            "subject": "Leave out mods that can't load before the mods they conflict with"
+          },
+          {
+            "commit": "e4e1ef218e731921c612f1b176a28149d1339885",
+            "parents": [
+              "06aac253a2a6819aa1d87a5475f8f77a8f05c4d5"
+            ],
+            "subject": "Try a need's builds over a carried copy, and mods Play leaves out as if absent"
+          },
+          {
+            "commit": "06aac253a2a6819aa1d87a5475f8f77a8f05c4d5",
+            "parents": [
+              "9f54f5069349f3431c5d96fab7f4fc9587849b15"
+            ],
+            "subject": "Keep a file's mod before leaving fewer mods out, and let dropped mods' ranges go"
+          },
+          {
+            "commit": "9f54f5069349f3431c5d96fab7f4fc9587849b15",
+            "parents": [
+              "c9fe80c782b5bf512e797bf980cce590cd09f98b"
+            ],
+            "subject": "Let outside copies stand in for mods Play leaves out, and retry failed fallbacks soon"
+          },
+          {
+            "commit": "c9fe80c782b5bf512e797bf980cce590cd09f98b",
+            "parents": [
+              "d481a591d92a280acf895c57b4fa07e25da92b3a"
+            ],
+            "subject": "Keep a need's build passed over for an unlisted need on offer"
+          },
+          {
+            "commit": "d481a591d92a280acf895c57b4fa07e25da92b3a",
+            "parents": [
+              "aec2fde597ed9f28aa9f3d982dffb870636ae4ac"
+            ],
+            "subject": "Weigh needs a jar names that its Modrinth listing leaves out"
+          },
+          {
+            "commit": "aec2fde597ed9f28aa9f3d982dffb870636ae4ac",
+            "parents": [
+              "d3d76e4e3757f7a8cb59e4b5f3b59aa4dd2ae7a7"
+            ],
+            "subject": "Keep a copy a build carries inside, and weigh a need's loading here before its completeness"
+          },
+          {
+            "commit": "d3d76e4e3757f7a8cb59e4b5f3b59aa4dd2ae7a7",
+            "parents": [
+              "f1e51fadabe47dc00d486af12c6a89e05d9c6ac5"
+            ],
+            "subject": "Fall back when the newest build lacks a need, and let builds ask for what their jars name"
+          },
+          {
+            "commit": "f1e51fadabe47dc00d486af12c6a89e05d9c6ac5",
+            "parents": [
+              "29e64ec4ff1613160d9e00095c65ee5cf7d7be55"
+            ],
+            "subject": "Fall back to an older build when the newest can't load here, and keep what an off file needed"
+          },
+          {
+            "commit": "29e64ec4ff1613160d9e00095c65ee5cf7d7be55",
+            "parents": [
+              "92c4e48a70c4ceb160e29ff26aacfea30f4871af"
+            ],
+            "subject": "Keep several earlier builds to choose from, and hold a build when none newer suits"
+          },
+          {
+            "commit": "92c4e48a70c4ceb160e29ff26aacfea30f4871af",
+            "parents": [
+              "efb8f04087783a7953d44b1b7d3c50be89467fc0"
+            ],
+            "subject": "Keep the builds that worked as a choice when a refresh brings newer ones"
+          },
+          {
+            "commit": "efb8f04087783a7953d44b1b7d3c50be89467fc0",
+            "parents": [
+              "6fb5bd5ac3481207cbbfe96a29836d49bc9fcc39"
+            ],
+            "subject": "Count every range once the server's jars are read, and try what a dropped mod conflicts with"
+          },
+          {
+            "commit": "6fb5bd5ac3481207cbbfe96a29836d49bc9fcc39",
+            "parents": [
+              "ed6400f319d5da9f0227db94524ea1bcf6b4474c"
+            ],
+            "subject": "Check the needs chosen by Play's own rules and try the other builds when it drops a mod"
+          },
+          {
+            "commit": "ed6400f319d5da9f0227db94524ea1bcf6b4474c",
+            "parents": [
+              "bdac0d65972bae693e8d3d7cbcda4882b8b628e9"
+            ],
+            "subject": "Weigh needs by whether they can load here, and follow real files' needs"
+          },
+          {
+            "commit": "bdac0d65972bae693e8d3d7cbcda4882b8b628e9",
+            "parents": [
+              "cc76d28bf42a4be15e6a7c7346408739f86d8568"
+            ],
+            "subject": "Weigh what builds need from the mods in use, until the choice holds"
+          },
+          {
+            "commit": "cc76d28bf42a4be15e6a7c7346408739f86d8568",
+            "parents": [
+              "a7b00a72ce96db541da7e3f812a0c95d67429546"
+            ],
+            "subject": "Of two builds of a shared need, use the one more of the mods accept"
+          },
+          {
+            "commit": "a7b00a72ce96db541da7e3f812a0c95d67429546",
+            "parents": [
+              "a0481490cb3f00d882dfdf82135b071880ea4ba6"
+            ],
+            "subject": "Never let a refresh that Modrinth only half answers leave a file worse off"
+          },
+          {
+            "commit": "a0481490cb3f00d882dfdf82135b071880ea4ba6",
+            "parents": [
+              "2e9101ec7e2bec86ae940ee8124318de7839949d"
+            ],
+            "subject": "Hold a build that has what it needs over a refresh that lost some of it"
+          },
+          {
+            "commit": "2e9101ec7e2bec86ae940ee8124318de7839949d",
+            "parents": [
+              "419eeda7dea7306a72a390541c4685853dcb839b"
+            ],
+            "subject": "Let a file's Fabric build give way to a newer one another build needs"
+          },
+          {
+            "commit": "419eeda7dea7306a72a390541c4685853dcb839b",
+            "parents": [
+              "eeeeaba88b8273ae5c1a3ec566d1b7a94fde880b"
+            ],
+            "subject": "Hold Fabric build answers through partial and transient failures"
+          },
+          {
+            "commit": "eeeeaba88b8273ae5c1a3ec566d1b7a94fde880b",
+            "parents": [
+              "07c27298097244dd05e9d5d04b02e749a7ae23f5"
+            ],
+            "subject": "Keep each Fabric build lookup's failures to the files they touch"
+          },
+          {
+            "commit": "07c27298097244dd05e9d5d04b02e749a7ae23f5",
+            "parents": [
+              "5bdc3e551b797819c07270afc762cfe89b73552d"
+            ],
+            "subject": "Use each synced mod's own Fabric build from Modrinth"
+          },
           {
             "commit": "5bdc3e551b797819c07270afc762cfe89b73552d",
             "parents": [
@@ -250,100 +447,25 @@
               "33d95259d32ca9ee40475ae536eadb399192e92c"
             ],
             "subject": "Give Waystone the Overworld look: the server's screenshots turn behind Play, with a pixel font, green block buttons and glass panels for Mods and Settings."
-          },
-          {
-            "commit": "33d95259d32ca9ee40475ae536eadb399192e92c",
-            "parents": [
-              "c7e8353304547552b80fe5a49e4a4f11834f77e3"
-            ],
-            "subject": "Let Waystone profiles sync live with another launcher's mods folder and open on a chosen start-up profile."
-          },
-          {
-            "commit": "c7e8353304547552b80fe5a49e4a4f11834f77e3",
-            "parents": [
-              "cf8386c785acedf90772c9cc646afaadea9e4859"
-            ],
-            "subject": "Give UI tests' jobs time to finish on a slow CI runner"
-          },
-          {
-            "commit": "cf8386c785acedf90772c9cc646afaadea9e4859",
-            "parents": [
-              "8ea22d39953aa0f288a71a6f462a21137eb9dc68"
-            ],
-            "subject": "Make Play join only the group's server, and add Playtest"
-          },
-          {
-            "commit": "8ea22d39953aa0f288a71a6f462a21137eb9dc68",
-            "parents": [
-              "497e3f4a583de5733623595a582fb10f25a82abd"
-            ],
-            "subject": "Explain how changes move from Nightly to Main"
-          },
-          {
-            "commit": "497e3f4a583de5733623595a582fb10f25a82abd",
-            "parents": [
-              "ca49e509987cbb0783bfd9850232fd64307fb7e4"
-            ],
-            "subject": "Keep the old copy whole when a Windows update fails, and keep the update button steady"
-          },
-          {
-            "commit": "ca49e509987cbb0783bfd9850232fd64307fb7e4",
-            "parents": [
-              "bc0383b5982728e7abf1c786816c0edbc814d41f"
-            ],
-            "subject": "Count merged changes right and only call recorded removals deleted"
-          },
-          {
-            "commit": "bc0383b5982728e7abf1c786816c0edbc814d41f",
-            "parents": [
-              "6b6a588722626d07d5302f608f9b6aa76c5013f5"
-            ],
-            "subject": "Publish only main, nightly and -changes branches"
-          },
-          {
-            "commit": "6b6a588722626d07d5302f608f9b6aa76c5013f5",
-            "parents": [
-              "ed0f66a9637081178d00826fdef95b861b65570e"
-            ],
-            "subject": "Roll back failed Windows updates and keep deleted channels deleted"
-          },
-          {
-            "commit": "ed0f66a9637081178d00826fdef95b861b65570e",
-            "parents": [
-              "2fd72afce7f7768f78ab809f22ffb44636d02df6"
-            ],
-            "subject": "Pass the deep-JSON tests on any Python build and use current action versions"
-          },
-          {
-            "commit": "2fd72afce7f7768f78ab809f22ffb44636d02df6",
-            "parents": [
-              "8984becb9f15aec0cb0f42052a167c26b116edf3"
-            ],
-            "subject": "Add update channels that follow the git branch a build came from"
-          },
-          {
-            "commit": "8984becb9f15aec0cb0f42052a167c26b116edf3",
-            "parents": [],
-            "subject": "Add the standalone Waystone launcher for Windows and Linux"
           }
         ],
-        "date": "2026-12-26T05:26:51-06:00",
+        "date": "2026-12-26T13:43:50-06:00",
         "files": {
           "linux": {
-            "sha256": "0424506743cf71ba7a96fffcc478c24cfb9cacffec2d6965d969d0df493419ad",
-            "size": 70616542,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-14/Waystone-Setup-Linux.run"
+            "sha256": "9c98502888502a0117c755585075b651fbc8fa0006e316f767ce739670971b5f",
+            "size": 70676778,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-18/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "b4b30f8066bf5f0605a29661e3f87b334520ac436a9fc974f759771266dfb962",
-            "size": 34594301,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-14/Waystone-Setup.exe"
+            "sha256": "59b79f37e79e25d88f1a19e4f9fc432b7f532066750b49b7ae354d214838e97d",
+            "size": 34645083,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-18/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 14
+        "number": 18
       },
-      "signature": "e596b6c42f9e51dcbc7e0f439330da448faf21beaef2847f492a769aaebc79a413737a858c414f47490fab09ea7d784f63219b78c05dda48b7f2be255a11160d"
+      "signature": "bed7ba336e63a3e9f4d7343eb8d9622ed8fb4a05009b0b89c2ed13e9f86e30db1bfeac6aa8b43b2fe55126b4bea255334ed80412ff5c6c8a841c41f9975f3b01"
     }
   },
   "format": 1,
@@ -357,8 +479,8 @@
       8
     ],
     "nightly": [
-      14,
-      7
+      18,
+      14
     ]
   },
   "removed": {
