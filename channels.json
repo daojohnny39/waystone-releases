@@ -4,8 +4,15 @@
       "build": {
         "app": "waystone",
         "branch": "johnny-changes",
-        "commit": "d6700151819076f7f21398b06f7bf23e88f1d0bc",
+        "commit": "e7b8201360ae010df20b5b321b929cfc08b09271",
         "commits": [
+          {
+            "commit": "e7b8201360ae010df20b5b321b929cfc08b09271",
+            "parents": [
+              "d6700151819076f7f21398b06f7bf23e88f1d0bc"
+            ],
+            "subject": "Offer new CurseForge and NeoForge profiles in Waystone"
+          },
           {
             "commit": "d6700151819076f7f21398b06f7bf23e88f1d0bc",
             "parents": [
@@ -210,32 +217,25 @@
               "92c4e48a70c4ceb160e29ff26aacfea30f4871af"
             ],
             "subject": "Keep several earlier builds to choose from, and hold a build when none newer suits"
-          },
-          {
-            "commit": "92c4e48a70c4ceb160e29ff26aacfea30f4871af",
-            "parents": [
-              "efb8f04087783a7953d44b1b7d3c50be89467fc0"
-            ],
-            "subject": "Keep the builds that worked as a choice when a refresh brings newer ones"
           }
         ],
-        "date": "2026-12-26T16:29:22-06:00",
+        "date": "2026-12-26T16:47:45-06:00",
         "files": {
           "linux": {
-            "sha256": "6736428f4b1e9a5553c03af43975298741af9991e7e9adb220cfd425740bcf60",
-            "size": 70892445,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-34/Waystone-Setup-Linux.run"
+            "sha256": "facdb16e6031d447df95edd22de12be57cc3ace9a37d307e5ef4725aedfd921a",
+            "size": 70897437,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-35/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "3126a1d66d8bc1c0c83780689b4b64369af9ba7160e4b3edcc1abc3558c1ee65",
-            "size": 34810065,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-34/Waystone-Setup.exe"
+            "sha256": "1ba175022d300947ad120b5a13cf7694d4ded8b01354e3ad21189deeb9281387",
+            "size": 34812585,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-35/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 34
+        "number": 35
       },
-      "signature": "1a2ba6414ca22092fab2e3d2fb8296245f0f7b230551baabf67c9e49a289a679e336f2b4eb50399041ef67045b2520b01b068526f62937b150b9e55aa79ecb03"
+      "signature": "c02aea237e6fc33325c953c78807d4d8db97af11b414514a39fed112bbb35aa82d22bb75279c2d8c00bf57b84c997ccdf920ae266d567b9f8b94f76e99eb6701"
     },
     "main": {
       "build": {
@@ -718,8 +718,8 @@
   "format": 1,
   "kept": {
     "johnny-changes": [
-      34,
-      31
+      35,
+      34
     ],
     "main": [
       33,
