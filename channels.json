@@ -4,8 +4,22 @@
       "build": {
         "app": "waystone",
         "branch": "johnny-changes",
-        "commit": "c7e8353304547552b80fe5a49e4a4f11834f77e3",
+        "commit": "f99db399b38b6dd4e199e81f9c0b0ce7c148ebc0",
         "commits": [
+          {
+            "commit": "f99db399b38b6dd4e199e81f9c0b0ce7c148ebc0",
+            "parents": [
+              "33d95259d32ca9ee40475ae536eadb399192e92c"
+            ],
+            "subject": "Give Waystone the Overworld look: the server's screenshots turn behind Play, with a pixel font, green block buttons and glass panels for Mods and Settings."
+          },
+          {
+            "commit": "33d95259d32ca9ee40475ae536eadb399192e92c",
+            "parents": [
+              "c7e8353304547552b80fe5a49e4a4f11834f77e3"
+            ],
+            "subject": "Let Waystone profiles sync live with another launcher's mods folder and open on a chosen start-up profile."
+          },
           {
             "commit": "c7e8353304547552b80fe5a49e4a4f11834f77e3",
             "parents": [
@@ -75,23 +89,23 @@
             "subject": "Add the standalone Waystone launcher for Windows and Linux"
           }
         ],
-        "date": "2026-12-25T16:55:43-06:00",
+        "date": "2026-12-25T20:08:40-06:00",
         "files": {
           "linux": {
-            "sha256": "04b68b02c75ee6f9314e82e4cb6969b9d9c70bb17969b10ec63f8a2eacb1d330",
-            "size": 68712605,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-12/Waystone-Setup-Linux.run"
+            "sha256": "73b2f755cd771e01172e9fca6551e23fe2d2a1d594002bd50ba8c2379a7ef3ae",
+            "size": 70613243,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-13/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "c35bd7b093cc2d2fe166c88e69d0d21689238555080180becbaba25a54a23907",
-            "size": 32653426,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-12/Waystone-Setup.exe"
+            "sha256": "a44dfd9d994a717ea32216b13bfc441d80c137e7005209277dede2a322561d2b",
+            "size": 34593600,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-13/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 12
+        "number": 13
       },
-      "signature": "4563075f9ea22429f5b37472280b435ce13aa92a9bc92a6960c5d9337fe42384fd9d3386107d11c46f596910da04f3b9ea93ac5b1997f468bc3851d9271b300e"
+      "signature": "abe823c31fca11ac0f3110476a86476a1f2f79244abe5da5c41a535486cc92cdfdd1181e799527cdd1972877100f88d1a6d23221519983c31637c9867e9fb808"
     },
     "main": {
       "build": {
@@ -255,6 +269,7 @@
   "format": 1,
   "kept": {
     "johnny-changes": [
+      13,
       12
     ],
     "main": [
