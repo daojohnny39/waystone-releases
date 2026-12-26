@@ -4,8 +4,22 @@
       "build": {
         "app": "waystone",
         "branch": "johnny-changes",
-        "commit": "e1de3a069f672a65af2aac15702b938d793bca94",
+        "commit": "2db822f98bfdbf3ea259914d7ae7ad0da74230b6",
         "commits": [
+          {
+            "commit": "2db822f98bfdbf3ea259914d7ae7ad0da74230b6",
+            "parents": [
+              "38cb1b2f5f99f870d5456fbd3aa2c76b883361fc"
+            ],
+            "subject": "Redesign Mods and Settings with pixel landscapes, grouped controls and searchable mod sections"
+          },
+          {
+            "commit": "38cb1b2f5f99f870d5456fbd3aa2c76b883361fc",
+            "parents": [
+              "e1de3a069f672a65af2aac15702b938d793bca94"
+            ],
+            "subject": "Open the Waystone launcher at 1280 \u00d7 820 when the screen has room"
+          },
           {
             "commit": "e1de3a069f672a65af2aac15702b938d793bca94",
             "parents": [
@@ -203,39 +217,25 @@
               "6fb5bd5ac3481207cbbfe96a29836d49bc9fcc39"
             ],
             "subject": "Count every range once the server's jars are read, and try what a dropped mod conflicts with"
-          },
-          {
-            "commit": "6fb5bd5ac3481207cbbfe96a29836d49bc9fcc39",
-            "parents": [
-              "ed6400f319d5da9f0227db94524ea1bcf6b4474c"
-            ],
-            "subject": "Check the needs chosen by Play's own rules and try the other builds when it drops a mod"
-          },
-          {
-            "commit": "ed6400f319d5da9f0227db94524ea1bcf6b4474c",
-            "parents": [
-              "bdac0d65972bae693e8d3d7cbcda4882b8b628e9"
-            ],
-            "subject": "Weigh needs by whether they can load here, and follow real files' needs"
           }
         ],
-        "date": "2026-12-26T15:21:02-06:00",
+        "date": "2026-12-26T15:34:11-06:00",
         "files": {
           "linux": {
-            "sha256": "22b4611e93cee77523df534ea515b071cc546449a4bad6eb726483715da4575d",
-            "size": 70705309,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-29/Waystone-Setup-Linux.run"
+            "sha256": "4989623eedd12dd5827bdb4f961360d54ee9e62b0338b2846db3e0ecb6e156bd",
+            "size": 70877401,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-31/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "e3cde08f05dbc39c2970dac823780ecf17a65aabf6d2b84589b5d589a194a51f",
-            "size": 34685064,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-29/Waystone-Setup.exe"
+            "sha256": "6ad8f98ef072e79f887f351f2adcd925ab3d954577735dab062db04d43b366f7",
+            "size": 34796620,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-31/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 29
+        "number": 31
       },
-      "signature": "e99f63a5a93a801eee4c17955ef8397027ec51c4c1ebce1aa4ba29a9a54485f88fa476ff3695240f86c847c1f494af8c818c5efdd5a187a1e59242dd6a1cf007"
+      "signature": "cb9b714292eb7c6f336f6ce349f6396bb2496af1da23ad48d807102486043fff4f1fe996d4a957c80ef83883876477d07b3ee887190e5559fd4a5ffa8a600e0d"
     },
     "main": {
       "build": {
@@ -716,8 +716,8 @@
   "format": 1,
   "kept": {
     "johnny-changes": [
-      29,
-      27
+      31,
+      29
     ],
     "main": [
       19,
