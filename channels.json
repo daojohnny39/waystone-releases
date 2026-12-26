@@ -4,8 +4,15 @@
       "build": {
         "app": "waystone",
         "branch": "johnny-changes",
-        "commit": "2db822f98bfdbf3ea259914d7ae7ad0da74230b6",
+        "commit": "d6700151819076f7f21398b06f7bf23e88f1d0bc",
         "commits": [
+          {
+            "commit": "d6700151819076f7f21398b06f7bf23e88f1d0bc",
+            "parents": [
+              "2db822f98bfdbf3ea259914d7ae7ad0da74230b6"
+            ],
+            "subject": "Bring Overworld styling and smooth transitions to Waystone dialogs"
+          },
           {
             "commit": "2db822f98bfdbf3ea259914d7ae7ad0da74230b6",
             "parents": [
@@ -210,32 +217,25 @@
               "efb8f04087783a7953d44b1b7d3c50be89467fc0"
             ],
             "subject": "Keep the builds that worked as a choice when a refresh brings newer ones"
-          },
-          {
-            "commit": "efb8f04087783a7953d44b1b7d3c50be89467fc0",
-            "parents": [
-              "6fb5bd5ac3481207cbbfe96a29836d49bc9fcc39"
-            ],
-            "subject": "Count every range once the server's jars are read, and try what a dropped mod conflicts with"
           }
         ],
-        "date": "2026-12-26T15:34:11-06:00",
+        "date": "2026-12-26T16:29:22-06:00",
         "files": {
           "linux": {
-            "sha256": "4989623eedd12dd5827bdb4f961360d54ee9e62b0338b2846db3e0ecb6e156bd",
-            "size": 70877401,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-31/Waystone-Setup-Linux.run"
+            "sha256": "6736428f4b1e9a5553c03af43975298741af9991e7e9adb220cfd425740bcf60",
+            "size": 70892445,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-34/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "6ad8f98ef072e79f887f351f2adcd925ab3d954577735dab062db04d43b366f7",
-            "size": 34796620,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-31/Waystone-Setup.exe"
+            "sha256": "3126a1d66d8bc1c0c83780689b4b64369af9ba7160e4b3edcc1abc3558c1ee65",
+            "size": 34810065,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-34/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 31
+        "number": 34
       },
-      "signature": "cb9b714292eb7c6f336f6ce349f6396bb2496af1da23ad48d807102486043fff4f1fe996d4a957c80ef83883876477d07b3ee887190e5559fd4a5ffa8a600e0d"
+      "signature": "1a2ba6414ca22092fab2e3d2fb8296245f0f7b230551baabf67c9e49a289a679e336f2b4eb50399041ef67045b2520b01b068526f62937b150b9e55aa79ecb03"
     },
     "main": {
       "build": {
@@ -718,8 +718,8 @@
   "format": 1,
   "kept": {
     "johnny-changes": [
-      31,
-      29
+      34,
+      31
     ],
     "main": [
       33,
