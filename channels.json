@@ -241,8 +241,101 @@
       "build": {
         "app": "waystone",
         "branch": "main",
-        "commit": "3c50b46f673993fce7bafc721501a5c85df200d3",
+        "commit": "771d91856303861833c680118984a0fa723935dd",
         "commits": [
+          {
+            "commit": "771d91856303861833c680118984a0fa723935dd",
+            "parents": [
+              "3c50b46f673993fce7bafc721501a5c85df200d3",
+              "da3bf0060e5c75cc3166fd3b673708db56d60fe1"
+            ],
+            "subject": "Merge pull request #6 from daojohnny39/nightly"
+          },
+          {
+            "commit": "da3bf0060e5c75cc3166fd3b673708db56d60fe1",
+            "parents": [
+              "afffa90264a63ae4dd1a0fe665aa4a799c912252",
+              "2db822f98bfdbf3ea259914d7ae7ad0da74230b6"
+            ],
+            "subject": "Merge pull request #5 from daojohnny39/johnny-changes"
+          },
+          {
+            "commit": "2db822f98bfdbf3ea259914d7ae7ad0da74230b6",
+            "parents": [
+              "38cb1b2f5f99f870d5456fbd3aa2c76b883361fc"
+            ],
+            "subject": "Redesign Mods and Settings with pixel landscapes, grouped controls and searchable mod sections"
+          },
+          {
+            "commit": "38cb1b2f5f99f870d5456fbd3aa2c76b883361fc",
+            "parents": [
+              "e1de3a069f672a65af2aac15702b938d793bca94"
+            ],
+            "subject": "Open the Waystone launcher at 1280 \u00d7 820 when the screen has room"
+          },
+          {
+            "commit": "e1de3a069f672a65af2aac15702b938d793bca94",
+            "parents": [
+              "aeba6f6329fae2631138a4aa268d9fcab53876a5"
+            ],
+            "subject": "Keep background fades smooth when motion resumes"
+          },
+          {
+            "commit": "aeba6f6329fae2631138a4aa268d9fcab53876a5",
+            "parents": [
+              "c7794cb166c285eb5af55ad2751777c47ea76249"
+            ],
+            "subject": "Smooth out What's new and the Update available menu"
+          },
+          {
+            "commit": "c7794cb166c285eb5af55ad2751777c47ea76249",
+            "parents": [
+              "b505735894baf2574fe43c3d7ab0d5118e79593a"
+            ],
+            "subject": "Add a soft drop shadow around Waystone when windowed"
+          },
+          {
+            "commit": "b505735894baf2574fe43c3d7ab0d5118e79593a",
+            "parents": [
+              "51d8d2fba9a896589d5bd3624b6fa554cf295370"
+            ],
+            "subject": "Smooth wheel scrolling across Waystone and keep trackpad gestures direct"
+          },
+          {
+            "commit": "51d8d2fba9a896589d5bd3624b6fa554cf295370",
+            "parents": [
+              "fb11b9905f54ec5ad5920fc242a6d961d381f0c0"
+            ],
+            "subject": "Round Waystone's window corners and remove the outline"
+          },
+          {
+            "commit": "fb11b9905f54ec5ad5920fc242a6d961d381f0c0",
+            "parents": [
+              "a15e7929ec2081a84e57919c1e790021c2808844"
+            ],
+            "subject": "Start Default with Bliss shaders and the group's rain and moonlight settings"
+          },
+          {
+            "commit": "a15e7929ec2081a84e57919c1e790021c2808844",
+            "parents": [
+              "b8378679f23d0f1272b8e87efb834cfe835424c2"
+            ],
+            "subject": "Sync Minecraft controls, graphics and sound with linked launcher profiles"
+          },
+          {
+            "commit": "b8378679f23d0f1272b8e87efb834cfe835424c2",
+            "parents": [
+              "da527f7e7063247e7a02596439132b9110562cfe"
+            ],
+            "subject": "Outline the Waystone window until it is maximized or full screen"
+          },
+          {
+            "commit": "da527f7e7063247e7a02596439132b9110562cfe",
+            "parents": [
+              "3c50b46f673993fce7bafc721501a5c85df200d3"
+            ],
+            "subject": "Sync shaders, resource packs and their selections from launcher profiles"
+          },
           {
             "commit": "3c50b46f673993fce7bafc721501a5c85df200d3",
             "parents": [
@@ -363,117 +456,25 @@
               "92c4e48a70c4ceb160e29ff26aacfea30f4871af"
             ],
             "subject": "Keep several earlier builds to choose from, and hold a build when none newer suits"
-          },
-          {
-            "commit": "92c4e48a70c4ceb160e29ff26aacfea30f4871af",
-            "parents": [
-              "efb8f04087783a7953d44b1b7d3c50be89467fc0"
-            ],
-            "subject": "Keep the builds that worked as a choice when a refresh brings newer ones"
-          },
-          {
-            "commit": "efb8f04087783a7953d44b1b7d3c50be89467fc0",
-            "parents": [
-              "6fb5bd5ac3481207cbbfe96a29836d49bc9fcc39"
-            ],
-            "subject": "Count every range once the server's jars are read, and try what a dropped mod conflicts with"
-          },
-          {
-            "commit": "6fb5bd5ac3481207cbbfe96a29836d49bc9fcc39",
-            "parents": [
-              "ed6400f319d5da9f0227db94524ea1bcf6b4474c"
-            ],
-            "subject": "Check the needs chosen by Play's own rules and try the other builds when it drops a mod"
-          },
-          {
-            "commit": "ed6400f319d5da9f0227db94524ea1bcf6b4474c",
-            "parents": [
-              "bdac0d65972bae693e8d3d7cbcda4882b8b628e9"
-            ],
-            "subject": "Weigh needs by whether they can load here, and follow real files' needs"
-          },
-          {
-            "commit": "bdac0d65972bae693e8d3d7cbcda4882b8b628e9",
-            "parents": [
-              "cc76d28bf42a4be15e6a7c7346408739f86d8568"
-            ],
-            "subject": "Weigh what builds need from the mods in use, until the choice holds"
-          },
-          {
-            "commit": "cc76d28bf42a4be15e6a7c7346408739f86d8568",
-            "parents": [
-              "a7b00a72ce96db541da7e3f812a0c95d67429546"
-            ],
-            "subject": "Of two builds of a shared need, use the one more of the mods accept"
-          },
-          {
-            "commit": "a7b00a72ce96db541da7e3f812a0c95d67429546",
-            "parents": [
-              "a0481490cb3f00d882dfdf82135b071880ea4ba6"
-            ],
-            "subject": "Never let a refresh that Modrinth only half answers leave a file worse off"
-          },
-          {
-            "commit": "a0481490cb3f00d882dfdf82135b071880ea4ba6",
-            "parents": [
-              "2e9101ec7e2bec86ae940ee8124318de7839949d"
-            ],
-            "subject": "Hold a build that has what it needs over a refresh that lost some of it"
-          },
-          {
-            "commit": "2e9101ec7e2bec86ae940ee8124318de7839949d",
-            "parents": [
-              "419eeda7dea7306a72a390541c4685853dcb839b"
-            ],
-            "subject": "Let a file's Fabric build give way to a newer one another build needs"
-          },
-          {
-            "commit": "419eeda7dea7306a72a390541c4685853dcb839b",
-            "parents": [
-              "eeeeaba88b8273ae5c1a3ec566d1b7a94fde880b"
-            ],
-            "subject": "Hold Fabric build answers through partial and transient failures"
-          },
-          {
-            "commit": "eeeeaba88b8273ae5c1a3ec566d1b7a94fde880b",
-            "parents": [
-              "07c27298097244dd05e9d5d04b02e749a7ae23f5"
-            ],
-            "subject": "Keep each Fabric build lookup's failures to the files they touch"
-          },
-          {
-            "commit": "07c27298097244dd05e9d5d04b02e749a7ae23f5",
-            "parents": [
-              "5bdc3e551b797819c07270afc762cfe89b73552d"
-            ],
-            "subject": "Use each synced mod's own Fabric build from Modrinth"
-          },
-          {
-            "commit": "6cddbeb789440b1a2ff4330c18628046c686cf30",
-            "parents": [
-              "8ea22d39953aa0f288a71a6f462a21137eb9dc68",
-              "5bdc3e551b797819c07270afc762cfe89b73552d"
-            ],
-            "subject": "Release Playtest, live profile sync, and the Overworld theme on Main (#2)"
           }
         ],
-        "date": "2026-12-26T13:49:53-06:00",
+        "date": "2026-12-26T16:03:33-06:00",
         "files": {
           "linux": {
-            "sha256": "c3833cf03364c903744d25cba609773298f3cf749a4a3353e0ba2fe46f62573c",
-            "size": 70673723,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-19/Waystone-Setup-Linux.run"
+            "sha256": "71fffd4ecabb13060a101dbf0af980aa5f316dd81d0926974b1ffbd93cbf0d3f",
+            "size": 70877084,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-33/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "4e15df2de35caca854f689e27c1073686a6d28b5c20800e0ab1e3d5dea2f379d",
-            "size": 34644028,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-19/Waystone-Setup.exe"
+            "sha256": "bd70e18064539e9352fb0a3e365b7625479f2067f3670123f9f0e46ff85ee74b",
+            "size": 34793202,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-33/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 19
+        "number": 33
       },
-      "signature": "b00827aed94ca8671a42e13b2c0dcca3e37510a76849c7bf02e735ce49b5e228b92aa38d7b8e0740b6d1e8ec5bdf9f7ea911383538e7b1ba23b56b211401e40c"
+      "signature": "76f9e0ccf32b2ff3e2a4142a16ab55a91328d935ac9ce6be267f37413e43fe1b15ca5730819302543e82792a03496c33f367aaa2ca32fefed378d52c1ad87702"
     },
     "nightly": {
       "build": {
@@ -721,8 +722,8 @@
       29
     ],
     "main": [
-      19,
-      15
+      33,
+      19
     ],
     "nightly": [
       32,
