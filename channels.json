@@ -4,8 +4,15 @@
       "build": {
         "app": "waystone",
         "branch": "johnny-changes",
-        "commit": "a15e7929ec2081a84e57919c1e790021c2808844",
+        "commit": "fb11b9905f54ec5ad5920fc242a6d961d381f0c0",
         "commits": [
+          {
+            "commit": "fb11b9905f54ec5ad5920fc242a6d961d381f0c0",
+            "parents": [
+              "a15e7929ec2081a84e57919c1e790021c2808844"
+            ],
+            "subject": "Start Default with Bliss shaders and the group's rain and moonlight settings"
+          },
           {
             "commit": "a15e7929ec2081a84e57919c1e790021c2808844",
             "parents": [
@@ -210,32 +217,25 @@
               "419eeda7dea7306a72a390541c4685853dcb839b"
             ],
             "subject": "Let a file's Fabric build give way to a newer one another build needs"
-          },
-          {
-            "commit": "419eeda7dea7306a72a390541c4685853dcb839b",
-            "parents": [
-              "eeeeaba88b8273ae5c1a3ec566d1b7a94fde880b"
-            ],
-            "subject": "Hold Fabric build answers through partial and transient failures"
           }
         ],
-        "date": "2026-12-26T14:23:53-06:00",
+        "date": "2026-12-26T14:39:34-06:00",
         "files": {
           "linux": {
-            "sha256": "e3eb830f032d1505a16307f4f824210dd4eee983899b17526410c490ce4005cf",
-            "size": 70689841,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-23/Waystone-Setup-Linux.run"
+            "sha256": "707d58f2621625040f62781d8114e6dc9b026d4ecc940c947b8c4148f259ce44",
+            "size": 70693115,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-24/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "f7b542a720839e206a514e543f2fe300299e799a772d120467d5bb89f794aa0f",
-            "size": 34671332,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-23/Waystone-Setup.exe"
+            "sha256": "9e86ccc8964afe2fa5231f03c524c44001a52d68c523e4fa83642d391b0d7b1d",
+            "size": 34672099,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-24/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 23
+        "number": 24
       },
-      "signature": "c61aefc63ee3bead7ba16dc2c973d591e3e62aa120e61dd797e73230aca1a9d639f520d142a7349af4b5192a35ebb606ae5fae81181216fa524cf1ff89ddb608"
+      "signature": "4d60773f3ba2b44eed591f9d8c69aa618678a9ef4e2052024a8abd02fb142da75c691d84f58fc19bec8083fa2bae637541dae58aa4805e2bc698764dd32c120e"
     },
     "main": {
       "build": {
@@ -716,8 +716,8 @@
   "format": 1,
   "kept": {
     "johnny-changes": [
-      23,
-      22
+      24,
+      23
     ],
     "main": [
       19,
