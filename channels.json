@@ -4,8 +4,22 @@
       "build": {
         "app": "waystone",
         "branch": "johnny-changes",
-        "commit": "51d8d2fba9a896589d5bd3624b6fa554cf295370",
+        "commit": "c7794cb166c285eb5af55ad2751777c47ea76249",
         "commits": [
+          {
+            "commit": "c7794cb166c285eb5af55ad2751777c47ea76249",
+            "parents": [
+              "b505735894baf2574fe43c3d7ab0d5118e79593a"
+            ],
+            "subject": "Add a soft drop shadow around Waystone when windowed"
+          },
+          {
+            "commit": "b505735894baf2574fe43c3d7ab0d5118e79593a",
+            "parents": [
+              "51d8d2fba9a896589d5bd3624b6fa554cf295370"
+            ],
+            "subject": "Smooth wheel scrolling across Waystone and keep trackpad gestures direct"
+          },
           {
             "commit": "51d8d2fba9a896589d5bd3624b6fa554cf295370",
             "parents": [
@@ -203,39 +217,25 @@
               "a7b00a72ce96db541da7e3f812a0c95d67429546"
             ],
             "subject": "Of two builds of a shared need, use the one more of the mods accept"
-          },
-          {
-            "commit": "a7b00a72ce96db541da7e3f812a0c95d67429546",
-            "parents": [
-              "a0481490cb3f00d882dfdf82135b071880ea4ba6"
-            ],
-            "subject": "Never let a refresh that Modrinth only half answers leave a file worse off"
-          },
-          {
-            "commit": "a0481490cb3f00d882dfdf82135b071880ea4ba6",
-            "parents": [
-              "2e9101ec7e2bec86ae940ee8124318de7839949d"
-            ],
-            "subject": "Hold a build that has what it needs over a refresh that lost some of it"
           }
         ],
-        "date": "2026-12-26T14:47:17-06:00",
+        "date": "2026-12-26T15:08:25-06:00",
         "files": {
           "linux": {
-            "sha256": "3b4fd7b388abfbef6cc77e30f600d732ccb16c82d62d283640363025b68e1493",
-            "size": 70697667,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-25/Waystone-Setup-Linux.run"
+            "sha256": "5f49c2d52dba3efc75487916eb3eec964fb2dfdc243631b8db3917c3377cb159",
+            "size": 70701782,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-27/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "92722d7cd7ff5758fcc7879ae5cbf0501ffbbfd1e3bc87699b4f8fc5641b5782",
-            "size": 34680010,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-25/Waystone-Setup.exe"
+            "sha256": "a3345f50bf0cecde6e8d586524d71924c7fd6908480e8b09f1bddf2a0e3542ae",
+            "size": 34678418,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-27/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 25
+        "number": 27
       },
-      "signature": "f855d0d254b4fb83a8809bfab85ec5046171d8c9ca8ecf15a0d249e1cb573060160a1d468464689f6f8c40f165e109e81a889bb6c618842e1f1a6f283f29e50a"
+      "signature": "881d5db280fbe920bbc4294b505a6f9f5885800e294ec04b22260950f81d9dcf1f281fcc11778dd7af397f2fd6cca4fe3c8622c4b7c112a55b2827e547881901"
     },
     "main": {
       "build": {
@@ -716,8 +716,8 @@
   "format": 1,
   "kept": {
     "johnny-changes": [
-      25,
-      24
+      27,
+      25
     ],
     "main": [
       19,
