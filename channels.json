@@ -190,8 +190,44 @@
       "build": {
         "app": "waystone",
         "branch": "nightly",
-        "commit": "8ea22d39953aa0f288a71a6f462a21137eb9dc68",
+        "commit": "5bdc3e551b797819c07270afc762cfe89b73552d",
         "commits": [
+          {
+            "commit": "5bdc3e551b797819c07270afc762cfe89b73552d",
+            "parents": [
+              "8ea22d39953aa0f288a71a6f462a21137eb9dc68",
+              "f99db399b38b6dd4e199e81f9c0b0ce7c148ebc0"
+            ],
+            "subject": "Bring Playtest, live profile sync, and the Overworld theme to Nightly (#1)"
+          },
+          {
+            "commit": "f99db399b38b6dd4e199e81f9c0b0ce7c148ebc0",
+            "parents": [
+              "33d95259d32ca9ee40475ae536eadb399192e92c"
+            ],
+            "subject": "Give Waystone the Overworld look: the server's screenshots turn behind Play, with a pixel font, green block buttons and glass panels for Mods and Settings."
+          },
+          {
+            "commit": "33d95259d32ca9ee40475ae536eadb399192e92c",
+            "parents": [
+              "c7e8353304547552b80fe5a49e4a4f11834f77e3"
+            ],
+            "subject": "Let Waystone profiles sync live with another launcher's mods folder and open on a chosen start-up profile."
+          },
+          {
+            "commit": "c7e8353304547552b80fe5a49e4a4f11834f77e3",
+            "parents": [
+              "cf8386c785acedf90772c9cc646afaadea9e4859"
+            ],
+            "subject": "Give UI tests' jobs time to finish on a slow CI runner"
+          },
+          {
+            "commit": "cf8386c785acedf90772c9cc646afaadea9e4859",
+            "parents": [
+              "8ea22d39953aa0f288a71a6f462a21137eb9dc68"
+            ],
+            "subject": "Make Play join only the group's server, and add Playtest"
+          },
           {
             "commit": "8ea22d39953aa0f288a71a6f462a21137eb9dc68",
             "parents": [
@@ -247,23 +283,23 @@
             "subject": "Add the standalone Waystone launcher for Windows and Linux"
           }
         ],
-        "date": "2026-12-25T15:54:21-06:00",
+        "date": "2026-12-26T05:26:51-06:00",
         "files": {
           "linux": {
-            "sha256": "6c2bd38f6ceaecece2ad8cadffff21db35e130240f87d75a84e6b6e3b8956a17",
-            "size": 68692010,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-7/Waystone-Setup-Linux.run"
+            "sha256": "0424506743cf71ba7a96fffcc478c24cfb9cacffec2d6965d969d0df493419ad",
+            "size": 70616542,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-14/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "c6136c4f5874927f0f0cd2120bb558840270ff498315e28342c287ca17ec320d",
-            "size": 32639113,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-7/Waystone-Setup.exe"
+            "sha256": "b4b30f8066bf5f0605a29661e3f87b334520ac436a9fc974f759771266dfb962",
+            "size": 34594301,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-14/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 7
+        "number": 14
       },
-      "signature": "56fa0a7afeb566261879440c63ff62057598c92b36e0c2503ec5d8eeb88ccd7371a04687657442fe980bc46eed497e35ec151c703321aed2477e9177a1455a06"
+      "signature": "e596b6c42f9e51dcbc7e0f439330da448faf21beaef2847f492a769aaebc79a413737a858c414f47490fab09ea7d784f63219b78c05dda48b7f2be255a11160d"
     }
   },
   "format": 1,
@@ -277,6 +313,7 @@
       6
     ],
     "nightly": [
+      14,
       7
     ]
   },
