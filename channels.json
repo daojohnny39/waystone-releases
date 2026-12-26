@@ -4,8 +4,15 @@
       "build": {
         "app": "waystone",
         "branch": "johnny-changes",
-        "commit": "fb11b9905f54ec5ad5920fc242a6d961d381f0c0",
+        "commit": "51d8d2fba9a896589d5bd3624b6fa554cf295370",
         "commits": [
+          {
+            "commit": "51d8d2fba9a896589d5bd3624b6fa554cf295370",
+            "parents": [
+              "fb11b9905f54ec5ad5920fc242a6d961d381f0c0"
+            ],
+            "subject": "Round Waystone's window corners and remove the outline"
+          },
           {
             "commit": "fb11b9905f54ec5ad5920fc242a6d961d381f0c0",
             "parents": [
@@ -210,32 +217,25 @@
               "2e9101ec7e2bec86ae940ee8124318de7839949d"
             ],
             "subject": "Hold a build that has what it needs over a refresh that lost some of it"
-          },
-          {
-            "commit": "2e9101ec7e2bec86ae940ee8124318de7839949d",
-            "parents": [
-              "419eeda7dea7306a72a390541c4685853dcb839b"
-            ],
-            "subject": "Let a file's Fabric build give way to a newer one another build needs"
           }
         ],
-        "date": "2026-12-26T14:39:34-06:00",
+        "date": "2026-12-26T14:47:17-06:00",
         "files": {
           "linux": {
-            "sha256": "707d58f2621625040f62781d8114e6dc9b026d4ecc940c947b8c4148f259ce44",
-            "size": 70693115,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-24/Waystone-Setup-Linux.run"
+            "sha256": "3b4fd7b388abfbef6cc77e30f600d732ccb16c82d62d283640363025b68e1493",
+            "size": 70697667,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-25/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "9e86ccc8964afe2fa5231f03c524c44001a52d68c523e4fa83642d391b0d7b1d",
-            "size": 34672099,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-24/Waystone-Setup.exe"
+            "sha256": "92722d7cd7ff5758fcc7879ae5cbf0501ffbbfd1e3bc87699b4f8fc5641b5782",
+            "size": 34680010,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-25/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 24
+        "number": 25
       },
-      "signature": "4d60773f3ba2b44eed591f9d8c69aa618678a9ef4e2052024a8abd02fb142da75c691d84f58fc19bec8083fa2bae637541dae58aa4805e2bc698764dd32c120e"
+      "signature": "f855d0d254b4fb83a8809bfab85ec5046171d8c9ca8ecf15a0d249e1cb573060160a1d468464689f6f8c40f165e109e81a889bb6c618842e1f1a6f283f29e50a"
     },
     "main": {
       "build": {
@@ -716,8 +716,8 @@
   "format": 1,
   "kept": {
     "johnny-changes": [
-      24,
-      23
+      25,
+      24
     ],
     "main": [
       19,
