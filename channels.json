@@ -4,8 +4,22 @@
       "build": {
         "app": "waystone",
         "branch": "johnny-changes",
-        "commit": "c7794cb166c285eb5af55ad2751777c47ea76249",
+        "commit": "e1de3a069f672a65af2aac15702b938d793bca94",
         "commits": [
+          {
+            "commit": "e1de3a069f672a65af2aac15702b938d793bca94",
+            "parents": [
+              "aeba6f6329fae2631138a4aa268d9fcab53876a5"
+            ],
+            "subject": "Keep background fades smooth when motion resumes"
+          },
+          {
+            "commit": "aeba6f6329fae2631138a4aa268d9fcab53876a5",
+            "parents": [
+              "c7794cb166c285eb5af55ad2751777c47ea76249"
+            ],
+            "subject": "Smooth out What's new and the Update available menu"
+          },
           {
             "commit": "c7794cb166c285eb5af55ad2751777c47ea76249",
             "parents": [
@@ -203,39 +217,25 @@
               "bdac0d65972bae693e8d3d7cbcda4882b8b628e9"
             ],
             "subject": "Weigh needs by whether they can load here, and follow real files' needs"
-          },
-          {
-            "commit": "bdac0d65972bae693e8d3d7cbcda4882b8b628e9",
-            "parents": [
-              "cc76d28bf42a4be15e6a7c7346408739f86d8568"
-            ],
-            "subject": "Weigh what builds need from the mods in use, until the choice holds"
-          },
-          {
-            "commit": "cc76d28bf42a4be15e6a7c7346408739f86d8568",
-            "parents": [
-              "a7b00a72ce96db541da7e3f812a0c95d67429546"
-            ],
-            "subject": "Of two builds of a shared need, use the one more of the mods accept"
           }
         ],
-        "date": "2026-12-26T15:08:25-06:00",
+        "date": "2026-12-26T15:21:02-06:00",
         "files": {
           "linux": {
-            "sha256": "5f49c2d52dba3efc75487916eb3eec964fb2dfdc243631b8db3917c3377cb159",
-            "size": 70701782,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-27/Waystone-Setup-Linux.run"
+            "sha256": "22b4611e93cee77523df534ea515b071cc546449a4bad6eb726483715da4575d",
+            "size": 70705309,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-29/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "a3345f50bf0cecde6e8d586524d71924c7fd6908480e8b09f1bddf2a0e3542ae",
-            "size": 34678418,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-27/Waystone-Setup.exe"
+            "sha256": "e3cde08f05dbc39c2970dac823780ecf17a65aabf6d2b84589b5d589a194a51f",
+            "size": 34685064,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-29/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 27
+        "number": 29
       },
-      "signature": "881d5db280fbe920bbc4294b505a6f9f5885800e294ec04b22260950f81d9dcf1f281fcc11778dd7af397f2fd6cca4fe3c8622c4b7c112a55b2827e547881901"
+      "signature": "e99f63a5a93a801eee4c17955ef8397027ec51c4c1ebce1aa4ba29a9a54485f88fa476ff3695240f86c847c1f494af8c818c5efdd5a187a1e59242dd6a1cf007"
     },
     "main": {
       "build": {
@@ -716,8 +716,8 @@
   "format": 1,
   "kept": {
     "johnny-changes": [
-      27,
-      25
+      29,
+      27
     ],
     "main": [
       19,
