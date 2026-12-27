@@ -4,8 +4,22 @@
       "build": {
         "app": "waystone",
         "branch": "johnny-changes",
-        "commit": "1ad02578302bba25a40b061caa2ada4493989dc3",
+        "commit": "eb9925d59189b8264751af5f3dec63a1e943e1f2",
         "commits": [
+          {
+            "commit": "eb9925d59189b8264751af5f3dec63a1e943e1f2",
+            "parents": [
+              "f777098c96f58fdb2f8bcff28ddfc6aec5171ade"
+            ],
+            "subject": "Let Waystone manage Distant Horizons updates in Default"
+          },
+          {
+            "commit": "f777098c96f58fdb2f8bcff28ddfc6aec5171ade",
+            "parents": [
+              "1ad02578302bba25a40b061caa2ada4493989dc3"
+            ],
+            "subject": "Add Distant Horizons to the Default profile"
+          },
           {
             "commit": "1ad02578302bba25a40b061caa2ada4493989dc3",
             "parents": [
@@ -203,39 +217,25 @@
               "9f54f5069349f3431c5d96fab7f4fc9587849b15"
             ],
             "subject": "Keep a file's mod before leaving fewer mods out, and let dropped mods' ranges go"
-          },
-          {
-            "commit": "9f54f5069349f3431c5d96fab7f4fc9587849b15",
-            "parents": [
-              "c9fe80c782b5bf512e797bf980cce590cd09f98b"
-            ],
-            "subject": "Let outside copies stand in for mods Play leaves out, and retry failed fallbacks soon"
-          },
-          {
-            "commit": "c9fe80c782b5bf512e797bf980cce590cd09f98b",
-            "parents": [
-              "d481a591d92a280acf895c57b4fa07e25da92b3a"
-            ],
-            "subject": "Keep a need's build passed over for an unlisted need on offer"
           }
         ],
-        "date": "2026-12-26T21:33:13-06:00",
+        "date": "2026-12-27T05:05:16-06:00",
         "files": {
           "linux": {
-            "sha256": "4503bd11b13e683b1abc821e07e61936af3db86336fc69dfa02557ccda9c6f1e",
-            "size": 71501532,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-49/Waystone-Setup-Linux.run"
+            "sha256": "6a04a117b5d6ad1f34c6b29928f94e5c2ba33e707a69496c5f777794b76ed9cb",
+            "size": 71621467,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-51/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "d054082bb64dbd0111f756c030cd68d4e21542f9762e178b9edee8af3a80cc40",
-            "size": 35410594,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-49/Waystone-Setup.exe"
+            "sha256": "c2c46d0880a34708c152b8f863db9c9494bc3b2a01bf47bab215be51bb045c18",
+            "size": 35531702,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-51/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 49
+        "number": 51
       },
-      "signature": "e138f76c2142bdf22dd9472969ea88c09331baf3b59fd6990ba6dd9259ee3cab3e2fcc048d9041c5665decb6abcd79693113d17feefb432f810f588f352caf01"
+      "signature": "bfd4a70ca74a8b43b388a0feb243d79d62300d0a2eba6142441601e09bf16ac1935c7030d4bb66c0cb70a4ecbed27044bf09d9c55f16d57c6aa4de3e82c96a03"
     },
     "main": {
       "build": {
@@ -732,8 +732,8 @@
   "format": 1,
   "kept": {
     "johnny-changes": [
-      49,
-      47
+      51,
+      49
     ],
     "main": [
       50,
