@@ -4,8 +4,15 @@
       "build": {
         "app": "waystone",
         "branch": "johnny-changes",
-        "commit": "b1414695943c97b51264b1f6ad99c208d707c880",
+        "commit": "1ad02578302bba25a40b061caa2ada4493989dc3",
         "commits": [
+          {
+            "commit": "1ad02578302bba25a40b061caa2ada4493989dc3",
+            "parents": [
+              "b1414695943c97b51264b1f6ad99c208d707c880"
+            ],
+            "subject": "Make Linux file pickers readable and movable independently of Waystone"
+          },
           {
             "commit": "b1414695943c97b51264b1f6ad99c208d707c880",
             "parents": [
@@ -210,32 +217,25 @@
               "d481a591d92a280acf895c57b4fa07e25da92b3a"
             ],
             "subject": "Keep a need's build passed over for an unlisted need on offer"
-          },
-          {
-            "commit": "d481a591d92a280acf895c57b4fa07e25da92b3a",
-            "parents": [
-              "aec2fde597ed9f28aa9f3d982dffb870636ae4ac"
-            ],
-            "subject": "Weigh needs a jar names that its Modrinth listing leaves out"
           }
         ],
-        "date": "2026-12-26T21:18:34-06:00",
+        "date": "2026-12-26T21:33:13-06:00",
         "files": {
           "linux": {
-            "sha256": "d2ca20d3909e8bc6c1bfd4f43f052d3190a62e639067757059c7da3f1afb7d79",
-            "size": 71497219,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-47/Waystone-Setup-Linux.run"
+            "sha256": "4503bd11b13e683b1abc821e07e61936af3db86336fc69dfa02557ccda9c6f1e",
+            "size": 71501532,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-49/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "e639fdcbf8a1daaee490a6505afff3639c5325659ffb69e0673bc1ce16403e34",
-            "size": 35405868,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-47/Waystone-Setup.exe"
+            "sha256": "d054082bb64dbd0111f756c030cd68d4e21542f9762e178b9edee8af3a80cc40",
+            "size": 35410594,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-49/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 47
+        "number": 49
       },
-      "signature": "d355226203e3d60608ebd328bb12cf4e8f27617cea7f4f8de88c7ff1815e0b6787f829ae0ff09a7e55e615a133c39d27bac5c8b8d14fedaa3967bb5a7713f20c"
+      "signature": "e138f76c2142bdf22dd9472969ea88c09331baf3b59fd6990ba6dd9259ee3cab3e2fcc048d9041c5665decb6abcd79693113d17feefb432f810f588f352caf01"
     },
     "main": {
       "build": {
@@ -731,8 +731,8 @@
   "format": 1,
   "kept": {
     "johnny-changes": [
-      47,
-      44
+      49,
+      47
     ],
     "main": [
       46,
