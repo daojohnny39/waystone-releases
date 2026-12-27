@@ -4,8 +4,15 @@
       "build": {
         "app": "waystone",
         "branch": "johnny-changes",
-        "commit": "d74920f8d9400c76689bdbab1fb59b88782009f2",
+        "commit": "b1414695943c97b51264b1f6ad99c208d707c880",
         "commits": [
+          {
+            "commit": "b1414695943c97b51264b1f6ad99c208d707c880",
+            "parents": [
+              "d74920f8d9400c76689bdbab1fb59b88782009f2"
+            ],
+            "subject": "Import Entity Model Features and Entity Texture Features with multiline descriptions"
+          },
           {
             "commit": "d74920f8d9400c76689bdbab1fb59b88782009f2",
             "parents": [
@@ -210,32 +217,25 @@
               "aec2fde597ed9f28aa9f3d982dffb870636ae4ac"
             ],
             "subject": "Weigh needs a jar names that its Modrinth listing leaves out"
-          },
-          {
-            "commit": "aec2fde597ed9f28aa9f3d982dffb870636ae4ac",
-            "parents": [
-              "d3d76e4e3757f7a8cb59e4b5f3b59aa4dd2ae7a7"
-            ],
-            "subject": "Keep a copy a build carries inside, and weigh a need's loading here before its completeness"
           }
         ],
-        "date": "2026-12-26T20:32:06-06:00",
+        "date": "2026-12-26T21:18:34-06:00",
         "files": {
           "linux": {
-            "sha256": "462e1ea527a798b3d256ccdca2ea903a695b4a4d0314afeafef7faf1040c5714",
-            "size": 71499498,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-44/Waystone-Setup-Linux.run"
+            "sha256": "d2ca20d3909e8bc6c1bfd4f43f052d3190a62e639067757059c7da3f1afb7d79",
+            "size": 71497219,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-47/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "a20fd6625ef407e733eb4019e851c05bc6e277a6e268816e8cf2a682ee1ec249",
-            "size": 35412948,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-44/Waystone-Setup.exe"
+            "sha256": "e639fdcbf8a1daaee490a6505afff3639c5325659ffb69e0673bc1ce16403e34",
+            "size": 35405868,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-47/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 44
+        "number": 47
       },
-      "signature": "9833b6e725f6ff94283abbd521d0c6db0d409fa89895712806e1a4675c2d91665ef4b453a2b4d8a1713d435716949139b64ac34e9a68ea4afdd3bc4dce72860c"
+      "signature": "d355226203e3d60608ebd328bb12cf4e8f27617cea7f4f8de88c7ff1815e0b6787f829ae0ff09a7e55e615a133c39d27bac5c8b8d14fedaa3967bb5a7713f20c"
     },
     "main": {
       "build": {
@@ -730,8 +730,8 @@
   "format": 1,
   "kept": {
     "johnny-changes": [
-      44,
-      41
+      47,
+      44
     ],
     "main": [
       46,
