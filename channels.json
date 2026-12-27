@@ -4,8 +4,15 @@
       "build": {
         "app": "waystone",
         "branch": "johnny-changes",
-        "commit": "0f2402d9874fd5e0b8e8a205632e714ab6d0b994",
+        "commit": "d74920f8d9400c76689bdbab1fb59b88782009f2",
         "commits": [
+          {
+            "commit": "d74920f8d9400c76689bdbab1fb59b88782009f2",
+            "parents": [
+              "0f2402d9874fd5e0b8e8a205632e714ab6d0b994"
+            ],
+            "subject": "Bypass GitHub's cache when checking Waystone and server mods manually"
+          },
           {
             "commit": "0f2402d9874fd5e0b8e8a205632e714ab6d0b994",
             "parents": [
@@ -210,32 +217,25 @@
               "d3d76e4e3757f7a8cb59e4b5f3b59aa4dd2ae7a7"
             ],
             "subject": "Keep a copy a build carries inside, and weigh a need's loading here before its completeness"
-          },
-          {
-            "commit": "d3d76e4e3757f7a8cb59e4b5f3b59aa4dd2ae7a7",
-            "parents": [
-              "f1e51fadabe47dc00d486af12c6a89e05d9c6ac5"
-            ],
-            "subject": "Fall back when the newest build lacks a need, and let builds ask for what their jars name"
           }
         ],
-        "date": "2026-12-26T20:11:44-06:00",
+        "date": "2026-12-26T20:32:06-06:00",
         "files": {
           "linux": {
-            "sha256": "282f177469df85279f37604a94805e0493604e8b589cd6d899cbeeeb9077cc5f",
-            "size": 71498694,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-41/Waystone-Setup-Linux.run"
+            "sha256": "462e1ea527a798b3d256ccdca2ea903a695b4a4d0314afeafef7faf1040c5714",
+            "size": 71499498,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-44/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "d6cf16b8fc08e976dc6a1cd7564b1afbc4d31d1a0702a0d6ffcb358438b96432",
-            "size": 35400296,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-41/Waystone-Setup.exe"
+            "sha256": "a20fd6625ef407e733eb4019e851c05bc6e277a6e268816e8cf2a682ee1ec249",
+            "size": 35412948,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-44/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 41
+        "number": 44
       },
-      "signature": "c0d898af7b18691b955d3e24e3edeeaccbf963bb04f1ca9592e60fbc557bd445a4236dbc95c4ffbd3833d6a5240a8030dfe459ad3c161339609eecd343a2e909"
+      "signature": "9833b6e725f6ff94283abbd521d0c6db0d409fa89895712806e1a4675c2d91665ef4b453a2b4d8a1713d435716949139b64ac34e9a68ea4afdd3bc4dce72860c"
     },
     "main": {
       "build": {
@@ -727,8 +727,8 @@
   "format": 1,
   "kept": {
     "johnny-changes": [
-      41,
-      38
+      44,
+      41
     ],
     "main": [
       43,
