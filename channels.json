@@ -4,8 +4,15 @@
       "build": {
         "app": "waystone",
         "branch": "johnny-changes",
-        "commit": "a75b9d4b57352f1a7a981b51c660c3a434bd90af",
+        "commit": "760bd0060633219d752096d4e74f845812c01625",
         "commits": [
+          {
+            "commit": "760bd0060633219d752096d4e74f845812c01625",
+            "parents": [
+              "a75b9d4b57352f1a7a981b51c660c3a434bd90af"
+            ],
+            "subject": "Show Minecraft loading in Waystone and keep Prism in the background"
+          },
           {
             "commit": "a75b9d4b57352f1a7a981b51c660c3a434bd90af",
             "parents": [
@@ -210,32 +217,25 @@
               "125e0639107d6b853a9d9cec27215ae76606fcc5"
             ],
             "subject": "Hold Modrinth builds to the needs Modrinth lists"
-          },
-          {
-            "commit": "125e0639107d6b853a9d9cec27215ae76606fcc5",
-            "parents": [
-              "e4e1ef218e731921c612f1b176a28149d1339885"
-            ],
-            "subject": "Leave out mods that can't load before the mods they conflict with"
           }
         ],
-        "date": "2026-12-27T14:07:36-06:00",
+        "date": "2026-12-27T15:04:45-06:00",
         "files": {
           "linux": {
-            "sha256": "ced0914b93ae7a46855bbb77c3f1d2300386347ad840b3958d2e0010b1084152",
-            "size": 73534886,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-57/Waystone-Setup-Linux.run"
+            "sha256": "93d7c9597683cb0f2592ddedf108cb023d924c9951c2285d7b4ccfdfc57622d2",
+            "size": 73573763,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-58/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "aaa3d75935791cd0f22aaf87a807e098e7e13720d9e5bf73ccfc41256f47cb03",
-            "size": 37452279,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-57/Waystone-Setup.exe"
+            "sha256": "bd29c73628f5cfdba91bf70eb9dd292e20a2c4aaede094653ebfee0b45547dd3",
+            "size": 37507674,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-58/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 57
+        "number": 58
       },
-      "signature": "4bf59a5a442035e659fc4e0a2eb47a4e4fe732ed1ec87c51226e839a31b5ecc35e5dff5a482f87fb554980c94cdea928982d29ac49b49c81a5af92709861d508"
+      "signature": "753b6d7755bb6d39ebeb109605822030a97675cc8fadbf251bba8768cba0ef3d246e4c3ec83df06bcddf90cb21400ed8ee3c55ba62bbeddd88fa8710bf64f105"
     },
     "main": {
       "build": {
@@ -736,8 +736,8 @@
   "format": 1,
   "kept": {
     "johnny-changes": [
-      57,
-      54
+      58,
+      57
     ],
     "main": [
       56,
