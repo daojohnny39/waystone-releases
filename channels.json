@@ -488,8 +488,23 @@
       "build": {
         "app": "waystone",
         "branch": "nightly",
-        "commit": "f15a40f359fe055bc8752048cba3ea9015de9dcf",
+        "commit": "502044f863cfb0c311329656fef2f4964206f5bb",
         "commits": [
+          {
+            "commit": "502044f863cfb0c311329656fef2f4964206f5bb",
+            "parents": [
+              "f15a40f359fe055bc8752048cba3ea9015de9dcf",
+              "b1414695943c97b51264b1f6ad99c208d707c880"
+            ],
+            "subject": "Merge pull request #15 from daojohnny39/johnny-changes"
+          },
+          {
+            "commit": "b1414695943c97b51264b1f6ad99c208d707c880",
+            "parents": [
+              "d74920f8d9400c76689bdbab1fb59b88782009f2"
+            ],
+            "subject": "Import Entity Model Features and Entity Texture Features with multiline descriptions"
+          },
           {
             "commit": "f15a40f359fe055bc8752048cba3ea9015de9dcf",
             "parents": [
@@ -692,39 +707,25 @@
               "125e0639107d6b853a9d9cec27215ae76606fcc5"
             ],
             "subject": "Hold Modrinth builds to the needs Modrinth lists"
-          },
-          {
-            "commit": "125e0639107d6b853a9d9cec27215ae76606fcc5",
-            "parents": [
-              "e4e1ef218e731921c612f1b176a28149d1339885"
-            ],
-            "subject": "Leave out mods that can't load before the mods they conflict with"
-          },
-          {
-            "commit": "e4e1ef218e731921c612f1b176a28149d1339885",
-            "parents": [
-              "06aac253a2a6819aa1d87a5475f8f77a8f05c4d5"
-            ],
-            "subject": "Try a need's builds over a carried copy, and mods Play leaves out as if absent"
           }
         ],
-        "date": "2026-12-26T20:40:28-06:00",
+        "date": "2026-12-26T21:27:36-06:00",
         "files": {
           "linux": {
-            "sha256": "cffa27f59625d50e907dbd3d7f0b8ee0372d08f22a0c0dc2878684a9c81ee930",
-            "size": 71492652,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-45/Waystone-Setup-Linux.run"
+            "sha256": "619ccfbc0f1d001c390aff8fabe9578844648384a4eda16e0bdc5bf6e4da5d02",
+            "size": 71499668,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-48/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "fc564bb1b637da9aa31f5fe0bce83424ba81a451af2422232ab323b37e527160",
-            "size": 35401912,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-45/Waystone-Setup.exe"
+            "sha256": "ea4ef7eadae33bc7d08bf950875d31fd191c2d538791fd3698cb1062f733026e",
+            "size": 35410226,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-48/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 45
+        "number": 48
       },
-      "signature": "785d668271f30d01bd361d3f04c82db7c36cb0ba68405432799061d5381d322077cb0f257129bcb5a548bbe996e86c763f227bfdad01033018980a56f3c8d608"
+      "signature": "5c7e7139c71b1ca75d3ce6c61c395113c5ef42ad0cac25dc58c8c1fe7c511e9d2945624b42baf7372c33a654d70f81754c2e2fdde08de506814c651d3643c401"
     }
   },
   "format": 1,
@@ -738,8 +739,8 @@
       43
     ],
     "nightly": [
-      45,
-      42
+      48,
+      45
     ]
   },
   "removed": {
