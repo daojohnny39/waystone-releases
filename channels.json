@@ -486,8 +486,23 @@
       "build": {
         "app": "waystone",
         "branch": "nightly",
-        "commit": "df3bae3d2802806eb8f0fc3b0081c6fb157cb838",
+        "commit": "f15a40f359fe055bc8752048cba3ea9015de9dcf",
         "commits": [
+          {
+            "commit": "f15a40f359fe055bc8752048cba3ea9015de9dcf",
+            "parents": [
+              "df3bae3d2802806eb8f0fc3b0081c6fb157cb838",
+              "d74920f8d9400c76689bdbab1fb59b88782009f2"
+            ],
+            "subject": "Merge pull request #13 from daojohnny39/johnny-changes"
+          },
+          {
+            "commit": "d74920f8d9400c76689bdbab1fb59b88782009f2",
+            "parents": [
+              "0f2402d9874fd5e0b8e8a205632e714ab6d0b994"
+            ],
+            "subject": "Bypass GitHub's cache when checking Waystone and server mods manually"
+          },
           {
             "commit": "df3bae3d2802806eb8f0fc3b0081c6fb157cb838",
             "parents": [
@@ -689,39 +704,25 @@
               "06aac253a2a6819aa1d87a5475f8f77a8f05c4d5"
             ],
             "subject": "Try a need's builds over a carried copy, and mods Play leaves out as if absent"
-          },
-          {
-            "commit": "06aac253a2a6819aa1d87a5475f8f77a8f05c4d5",
-            "parents": [
-              "9f54f5069349f3431c5d96fab7f4fc9587849b15"
-            ],
-            "subject": "Keep a file's mod before leaving fewer mods out, and let dropped mods' ranges go"
-          },
-          {
-            "commit": "9f54f5069349f3431c5d96fab7f4fc9587849b15",
-            "parents": [
-              "c9fe80c782b5bf512e797bf980cce590cd09f98b"
-            ],
-            "subject": "Let outside copies stand in for mods Play leaves out, and retry failed fallbacks soon"
           }
         ],
-        "date": "2026-12-26T20:19:31-06:00",
+        "date": "2026-12-26T20:40:28-06:00",
         "files": {
           "linux": {
-            "sha256": "7f955ec9d8ed5a5042d2ba21e95fde4158513bd9254a9f46088f91025fbde90b",
-            "size": 71494258,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-42/Waystone-Setup-Linux.run"
+            "sha256": "cffa27f59625d50e907dbd3d7f0b8ee0372d08f22a0c0dc2878684a9c81ee930",
+            "size": 71492652,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-45/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "843fbdd27cf9e80f7894704e2ace2c5d44c0223061d8f05fd494fad902711e56",
-            "size": 35414674,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-42/Waystone-Setup.exe"
+            "sha256": "fc564bb1b637da9aa31f5fe0bce83424ba81a451af2422232ab323b37e527160",
+            "size": 35401912,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-45/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 42
+        "number": 45
       },
-      "signature": "d16005300c847236e9cd5cbca8fcbc2720bc1f340c6e8b739ae3a30f32d1549f22facbab152ab00c569033450e58b83e5643627a567219fe3dddbc18cdcb8607"
+      "signature": "785d668271f30d01bd361d3f04c82db7c36cb0ba68405432799061d5381d322077cb0f257129bcb5a548bbe996e86c763f227bfdad01033018980a56f3c8d608"
     }
   },
   "format": 1,
@@ -735,8 +736,8 @@
       40
     ],
     "nightly": [
-      42,
-      39
+      45,
+      42
     ]
   },
   "removed": {
