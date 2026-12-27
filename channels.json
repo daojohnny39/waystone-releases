@@ -241,8 +241,31 @@
       "build": {
         "app": "waystone",
         "branch": "main",
-        "commit": "8c613b712aa243e12c299e2c8a1d833aaedcf9a7",
+        "commit": "75548f36189a6e4bc6ea131ca9547d9038ab0ab3",
         "commits": [
+          {
+            "commit": "75548f36189a6e4bc6ea131ca9547d9038ab0ab3",
+            "parents": [
+              "8c613b712aa243e12c299e2c8a1d833aaedcf9a7",
+              "d9d92f34a6ac640cdaa2c0d43189c62703e8a8dd"
+            ],
+            "subject": "Merge pull request #10 from daojohnny39/nightly"
+          },
+          {
+            "commit": "d9d92f34a6ac640cdaa2c0d43189c62703e8a8dd",
+            "parents": [
+              "0883f928e9d1ff48b5083547d90224ed74ad4986",
+              "8397f566a3d988bbb0295344a859edd599c8f326"
+            ],
+            "subject": "Merge pull request #9 from daojohnny39/johnny-changes"
+          },
+          {
+            "commit": "8397f566a3d988bbb0295344a859edd599c8f326",
+            "parents": [
+              "e7b8201360ae010df20b5b321b929cfc08b09271"
+            ],
+            "subject": "Share explored terrain with Xaero\u2019s World Map in every Waystone profile"
+          },
           {
             "commit": "8c613b712aa243e12c299e2c8a1d833aaedcf9a7",
             "parents": [
@@ -437,46 +460,25 @@
               "9f54f5069349f3431c5d96fab7f4fc9587849b15"
             ],
             "subject": "Keep a file's mod before leaving fewer mods out, and let dropped mods' ranges go"
-          },
-          {
-            "commit": "9f54f5069349f3431c5d96fab7f4fc9587849b15",
-            "parents": [
-              "c9fe80c782b5bf512e797bf980cce590cd09f98b"
-            ],
-            "subject": "Let outside copies stand in for mods Play leaves out, and retry failed fallbacks soon"
-          },
-          {
-            "commit": "c9fe80c782b5bf512e797bf980cce590cd09f98b",
-            "parents": [
-              "d481a591d92a280acf895c57b4fa07e25da92b3a"
-            ],
-            "subject": "Keep a need's build passed over for an unlisted need on offer"
-          },
-          {
-            "commit": "d481a591d92a280acf895c57b4fa07e25da92b3a",
-            "parents": [
-              "aec2fde597ed9f28aa9f3d982dffb870636ae4ac"
-            ],
-            "subject": "Weigh needs a jar names that its Modrinth listing leaves out"
           }
         ],
-        "date": "2026-12-26T18:15:19-06:00",
+        "date": "2026-12-26T18:47:31-06:00",
         "files": {
           "linux": {
-            "sha256": "7188c0d94a3956c2abfe59dac4dcb7e68b48b424d5f0388f7b45c22abc5adac6",
-            "size": 70897160,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-37/Waystone-Setup-Linux.run"
+            "sha256": "e826ed54dcfb9036f563966b8117c37c558fb0898ff3890c4142e416111dfa09",
+            "size": 71490967,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-40/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "47787952079187c7712c74372c33cfee4fcbc7cac5f98389ec24ffd74fba15b1",
-            "size": 34817463,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-37/Waystone-Setup.exe"
+            "sha256": "a609541c6739ca179c69ee8e879ee1fd88616550a451f74b02020866118ad8b2",
+            "size": 35406347,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-40/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 37
+        "number": 40
       },
-      "signature": "c741781e3f19dedf6832be4815c62b21fa0f0b0f6eddda2885a9042c6ae0386c2e2258fb61ee8d6e397b19f83f945026a23aa81278ca1bce280c91af0129b103"
+      "signature": "3fb328daa5c795a49b1b963e84f0a3ddae86ab9f2b24fbb0cdd551c886eee86717b892fae205e97b16c5ac059d12d6681f549ec073f0629f4614847397949008"
     },
     "nightly": {
       "build": {
@@ -726,8 +728,8 @@
       35
     ],
     "main": [
-      37,
-      33
+      40,
+      37
     ],
     "nightly": [
       39,
