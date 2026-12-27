@@ -241,8 +241,31 @@
       "build": {
         "app": "waystone",
         "branch": "main",
-        "commit": "75548f36189a6e4bc6ea131ca9547d9038ab0ab3",
+        "commit": "e99f404f87de56c182a379df7579bf3f3f26ac5c",
         "commits": [
+          {
+            "commit": "e99f404f87de56c182a379df7579bf3f3f26ac5c",
+            "parents": [
+              "75548f36189a6e4bc6ea131ca9547d9038ab0ab3",
+              "df3bae3d2802806eb8f0fc3b0081c6fb157cb838"
+            ],
+            "subject": "Merge pull request #12 from daojohnny39/nightly"
+          },
+          {
+            "commit": "df3bae3d2802806eb8f0fc3b0081c6fb157cb838",
+            "parents": [
+              "d9d92f34a6ac640cdaa2c0d43189c62703e8a8dd",
+              "0f2402d9874fd5e0b8e8a205632e714ab6d0b994"
+            ],
+            "subject": "Merge pull request #11 from daojohnny39/johnny-changes"
+          },
+          {
+            "commit": "0f2402d9874fd5e0b8e8a205632e714ab6d0b994",
+            "parents": [
+              "8397f566a3d988bbb0295344a859edd599c8f326"
+            ],
+            "subject": "Update Waystone and server mods from one button"
+          },
           {
             "commit": "75548f36189a6e4bc6ea131ca9547d9038ab0ab3",
             "parents": [
@@ -439,46 +462,25 @@
               "125e0639107d6b853a9d9cec27215ae76606fcc5"
             ],
             "subject": "Hold Modrinth builds to the needs Modrinth lists"
-          },
-          {
-            "commit": "125e0639107d6b853a9d9cec27215ae76606fcc5",
-            "parents": [
-              "e4e1ef218e731921c612f1b176a28149d1339885"
-            ],
-            "subject": "Leave out mods that can't load before the mods they conflict with"
-          },
-          {
-            "commit": "e4e1ef218e731921c612f1b176a28149d1339885",
-            "parents": [
-              "06aac253a2a6819aa1d87a5475f8f77a8f05c4d5"
-            ],
-            "subject": "Try a need's builds over a carried copy, and mods Play leaves out as if absent"
-          },
-          {
-            "commit": "06aac253a2a6819aa1d87a5475f8f77a8f05c4d5",
-            "parents": [
-              "9f54f5069349f3431c5d96fab7f4fc9587849b15"
-            ],
-            "subject": "Keep a file's mod before leaving fewer mods out, and let dropped mods' ranges go"
           }
         ],
-        "date": "2026-12-26T18:47:31-06:00",
+        "date": "2026-12-26T20:27:20-06:00",
         "files": {
           "linux": {
-            "sha256": "e826ed54dcfb9036f563966b8117c37c558fb0898ff3890c4142e416111dfa09",
-            "size": 71490967,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-40/Waystone-Setup-Linux.run"
+            "sha256": "e32c5a5f20024ac98852194e2687f150e04e03c3c7f327d26cd8a0e22757554c",
+            "size": 71494265,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-43/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "a609541c6739ca179c69ee8e879ee1fd88616550a451f74b02020866118ad8b2",
-            "size": 35406347,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-40/Waystone-Setup.exe"
+            "sha256": "7cbf6af999c382ce9d22900ec3624027603200607331b9988f85e3255fc6a096",
+            "size": 35416440,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-43/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 40
+        "number": 43
       },
-      "signature": "3fb328daa5c795a49b1b963e84f0a3ddae86ab9f2b24fbb0cdd551c886eee86717b892fae205e97b16c5ac059d12d6681f549ec073f0629f4614847397949008"
+      "signature": "ecb4f8a8711efd34e3cca89c509fbd204fefb83f6f3f9e4a5419090584d7475739bc7e6d68d9a53ff8df0aa9b2eb28a0cec15980a7dd472c03ecee56edbf2202"
     },
     "nightly": {
       "build": {
@@ -729,8 +731,8 @@
       38
     ],
     "main": [
-      40,
-      37
+      43,
+      40
     ],
     "nightly": [
       42,
