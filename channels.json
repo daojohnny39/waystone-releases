@@ -4,8 +4,15 @@
       "build": {
         "app": "waystone",
         "branch": "johnny-changes",
-        "commit": "4a01a990e878c9f221f25564588a48235926d374",
+        "commit": "a75b9d4b57352f1a7a981b51c660c3a434bd90af",
         "commits": [
+          {
+            "commit": "a75b9d4b57352f1a7a981b51c660c3a434bd90af",
+            "parents": [
+              "4a01a990e878c9f221f25564588a48235926d374"
+            ],
+            "subject": "Add nine server screenshots to the Waystone background rotation"
+          },
           {
             "commit": "4a01a990e878c9f221f25564588a48235926d374",
             "parents": [
@@ -210,32 +217,25 @@
               "e4e1ef218e731921c612f1b176a28149d1339885"
             ],
             "subject": "Leave out mods that can't load before the mods they conflict with"
-          },
-          {
-            "commit": "e4e1ef218e731921c612f1b176a28149d1339885",
-            "parents": [
-              "06aac253a2a6819aa1d87a5475f8f77a8f05c4d5"
-            ],
-            "subject": "Try a need's builds over a carried copy, and mods Play leaves out as if absent"
           }
         ],
-        "date": "2026-12-27T13:45:08-06:00",
+        "date": "2026-12-27T14:07:36-06:00",
         "files": {
           "linux": {
-            "sha256": "89c87d3ea1fccd429b2d8e91ade3b0aa4ffa06f4ddf465b1aabf3b6d7acfb719",
-            "size": 71627981,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-54/Waystone-Setup-Linux.run"
+            "sha256": "ced0914b93ae7a46855bbb77c3f1d2300386347ad840b3958d2e0010b1084152",
+            "size": 73534886,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-57/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "c3ddb7ec9d833171b666d35b01c9c0aabecaad350eee08d60a5334f4db477c54",
-            "size": 35537263,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-54/Waystone-Setup.exe"
+            "sha256": "aaa3d75935791cd0f22aaf87a807e098e7e13720d9e5bf73ccfc41256f47cb03",
+            "size": 37452279,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-57/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 54
+        "number": 57
       },
-      "signature": "52a125e1e60eff90ce06bd5980104308d04cfe426ee348240f8d3938a5dcd29846e38d6af2d50660cd0b994fbc0502607ac79eea22b1f2670a37cfb60b255f06"
+      "signature": "4bf59a5a442035e659fc4e0a2eb47a4e4fe732ed1ec87c51226e839a31b5ecc35e5dff5a482f87fb554980c94cdea928982d29ac49b49c81a5af92709861d508"
     },
     "main": {
       "build": {
@@ -736,8 +736,8 @@
   "format": 1,
   "kept": {
     "johnny-changes": [
-      54,
-      51
+      57,
+      54
     ],
     "main": [
       56,
