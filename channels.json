@@ -482,8 +482,23 @@
       "build": {
         "app": "waystone",
         "branch": "nightly",
-        "commit": "0883f928e9d1ff48b5083547d90224ed74ad4986",
+        "commit": "d9d92f34a6ac640cdaa2c0d43189c62703e8a8dd",
         "commits": [
+          {
+            "commit": "d9d92f34a6ac640cdaa2c0d43189c62703e8a8dd",
+            "parents": [
+              "0883f928e9d1ff48b5083547d90224ed74ad4986",
+              "8397f566a3d988bbb0295344a859edd599c8f326"
+            ],
+            "subject": "Merge pull request #9 from daojohnny39/johnny-changes"
+          },
+          {
+            "commit": "8397f566a3d988bbb0295344a859edd599c8f326",
+            "parents": [
+              "e7b8201360ae010df20b5b321b929cfc08b09271"
+            ],
+            "subject": "Share explored terrain with Xaero\u2019s World Map in every Waystone profile"
+          },
           {
             "commit": "0883f928e9d1ff48b5083547d90224ed74ad4986",
             "parents": [
@@ -683,39 +698,25 @@
               "aec2fde597ed9f28aa9f3d982dffb870636ae4ac"
             ],
             "subject": "Weigh needs a jar names that its Modrinth listing leaves out"
-          },
-          {
-            "commit": "aec2fde597ed9f28aa9f3d982dffb870636ae4ac",
-            "parents": [
-              "d3d76e4e3757f7a8cb59e4b5f3b59aa4dd2ae7a7"
-            ],
-            "subject": "Keep a copy a build carries inside, and weigh a need's loading here before its completeness"
-          },
-          {
-            "commit": "d3d76e4e3757f7a8cb59e4b5f3b59aa4dd2ae7a7",
-            "parents": [
-              "f1e51fadabe47dc00d486af12c6a89e05d9c6ac5"
-            ],
-            "subject": "Fall back when the newest build lacks a need, and let builds ask for what their jars name"
           }
         ],
-        "date": "2026-12-26T18:07:25-06:00",
+        "date": "2026-12-26T18:40:30-06:00",
         "files": {
           "linux": {
-            "sha256": "f2a0c6af170333e14d23ba981ceaeeb5c9f5397533d3c2fa5f309b02ae39c4f2",
-            "size": 70897995,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-36/Waystone-Setup-Linux.run"
+            "sha256": "fd5e0817e8ce5238d9fd55bc26ea639402091fc952ece798fe8331ab59bfd851",
+            "size": 71490898,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-39/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "001fec81e9811ec39cb29e4f84a5e8e39fed4602bad33f7d33d62140224af50c",
-            "size": 34807729,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-36/Waystone-Setup.exe"
+            "sha256": "77ff45e88a60c89443773b6972df313ff12704d81654da2dd4bfad8cc0a07efa",
+            "size": 35411666,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-39/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 36
+        "number": 39
       },
-      "signature": "bd536e0b6dd1ce402326d64da1ed96d941007e6dd7a6adf104d3cb4f50a7cd0deacd63c3cf32000b83e2ff8fc2a5a5e25595030df94fd0584e56e078a2a35308"
+      "signature": "fa1dd177a9723151dfee03bb4ddd94c33ac3c0b8f39ea208f9b1ad1317c1f9a3f0d4e5beb15bf1181e2dba1f3b6faed247e27e58095b6f0f284c99aafb1fdb01"
     }
   },
   "format": 1,
@@ -729,8 +730,8 @@
       33
     ],
     "nightly": [
-      36,
-      32
+      39,
+      36
     ]
   },
   "removed": {
