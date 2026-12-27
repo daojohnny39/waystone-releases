@@ -241,8 +241,38 @@
       "build": {
         "app": "waystone",
         "branch": "main",
-        "commit": "8d791f4f346d5fe9787017647d369be9212c6087",
+        "commit": "e92940c102d35dd1f85da7e8306d2780b440b774",
         "commits": [
+          {
+            "commit": "e92940c102d35dd1f85da7e8306d2780b440b774",
+            "parents": [
+              "8d791f4f346d5fe9787017647d369be9212c6087",
+              "2766d22ad3cc6ad6219310abb7d2e16f64af7409"
+            ],
+            "subject": "Merge pull request #18 from daojohnny39/nightly"
+          },
+          {
+            "commit": "2766d22ad3cc6ad6219310abb7d2e16f64af7409",
+            "parents": [
+              "502044f863cfb0c311329656fef2f4964206f5bb",
+              "eb9925d59189b8264751af5f3dec63a1e943e1f2"
+            ],
+            "subject": "Merge pull request #17 from daojohnny39/johnny-changes"
+          },
+          {
+            "commit": "eb9925d59189b8264751af5f3dec63a1e943e1f2",
+            "parents": [
+              "f777098c96f58fdb2f8bcff28ddfc6aec5171ade"
+            ],
+            "subject": "Let Waystone manage Distant Horizons updates in Default"
+          },
+          {
+            "commit": "f777098c96f58fdb2f8bcff28ddfc6aec5171ade",
+            "parents": [
+              "1ad02578302bba25a40b061caa2ada4493989dc3"
+            ],
+            "subject": "Add Distant Horizons to the Default profile"
+          },
           {
             "commit": "8d791f4f346d5fe9787017647d369be9212c6087",
             "parents": [
@@ -250,6 +280,13 @@
               "502044f863cfb0c311329656fef2f4964206f5bb"
             ],
             "subject": "Merge pull request #16 from daojohnny39/nightly"
+          },
+          {
+            "commit": "1ad02578302bba25a40b061caa2ada4493989dc3",
+            "parents": [
+              "b1414695943c97b51264b1f6ad99c208d707c880"
+            ],
+            "subject": "Make Linux file pickers readable and movable independently of Waystone"
           },
           {
             "commit": "502044f863cfb0c311329656fef2f4964206f5bb",
@@ -429,61 +466,25 @@
               "fb11b9905f54ec5ad5920fc242a6d961d381f0c0"
             ],
             "subject": "Round Waystone's window corners and remove the outline"
-          },
-          {
-            "commit": "fb11b9905f54ec5ad5920fc242a6d961d381f0c0",
-            "parents": [
-              "a15e7929ec2081a84e57919c1e790021c2808844"
-            ],
-            "subject": "Start Default with Bliss shaders and the group's rain and moonlight settings"
-          },
-          {
-            "commit": "a15e7929ec2081a84e57919c1e790021c2808844",
-            "parents": [
-              "b8378679f23d0f1272b8e87efb834cfe835424c2"
-            ],
-            "subject": "Sync Minecraft controls, graphics and sound with linked launcher profiles"
-          },
-          {
-            "commit": "b8378679f23d0f1272b8e87efb834cfe835424c2",
-            "parents": [
-              "da527f7e7063247e7a02596439132b9110562cfe"
-            ],
-            "subject": "Outline the Waystone window until it is maximized or full screen"
-          },
-          {
-            "commit": "da527f7e7063247e7a02596439132b9110562cfe",
-            "parents": [
-              "3c50b46f673993fce7bafc721501a5c85df200d3"
-            ],
-            "subject": "Sync shaders, resource packs and their selections from launcher profiles"
-          },
-          {
-            "commit": "3c50b46f673993fce7bafc721501a5c85df200d3",
-            "parents": [
-              "6cddbeb789440b1a2ff4330c18628046c686cf30",
-              "afffa90264a63ae4dd1a0fe665aa4a799c912252"
-            ],
-            "subject": "Bring Fabric builds for NeoForge, Forge and Quilt profiles to Main (#4)"
           }
         ],
-        "date": "2026-12-26T21:35:45-06:00",
+        "date": "2026-12-27T05:25:51-06:00",
         "files": {
           "linux": {
-            "sha256": "3d2bde4f4b1f569e7ba5fed91a7b3af773347fdc6aaff957fda66dbddbeb1826",
-            "size": 71497091,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-50/Waystone-Setup-Linux.run"
+            "sha256": "6621704b47c4de26db0ed705c7b328a472ced37ac050964ef6249f3c310c810b",
+            "size": 71617961,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-53/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "8db594fa712295d7ad38784b673dfcadf6e904dce087082d728af6fbf516dfcf",
-            "size": 35403461,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-50/Waystone-Setup.exe"
+            "sha256": "796bcf7d63aa4d260bb9f0c191c8975fa34c0dec1850966940f514ed78eef158",
+            "size": 35541577,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-53/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 50
+        "number": 53
       },
-      "signature": "5dfe2810f405ec0f9f235ec0bcadc1d7b81a696aff1ddcbd714bc2d75e01295e97936d78b1e35a0641855af971c2ddd0baefae7cc586c3898f28637145726902"
+      "signature": "ffc740b63419678f560e34c446f2ad8f3c5901f1953639b60800a82c82b11a06095838ebdd2bf540f8660c0eb83fad32cfe6318d8c26536f4af7463da1fc0304"
     },
     "nightly": {
       "build": {
@@ -737,8 +738,8 @@
       49
     ],
     "main": [
-      50,
-      46
+      53,
+      50
     ],
     "nightly": [
       52,
