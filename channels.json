@@ -241,8 +241,31 @@
       "build": {
         "app": "waystone",
         "branch": "main",
-        "commit": "655339410aa9f5171e8b186d501201eeedaf44bf",
+        "commit": "8d791f4f346d5fe9787017647d369be9212c6087",
         "commits": [
+          {
+            "commit": "8d791f4f346d5fe9787017647d369be9212c6087",
+            "parents": [
+              "655339410aa9f5171e8b186d501201eeedaf44bf",
+              "502044f863cfb0c311329656fef2f4964206f5bb"
+            ],
+            "subject": "Merge pull request #16 from daojohnny39/nightly"
+          },
+          {
+            "commit": "502044f863cfb0c311329656fef2f4964206f5bb",
+            "parents": [
+              "f15a40f359fe055bc8752048cba3ea9015de9dcf",
+              "b1414695943c97b51264b1f6ad99c208d707c880"
+            ],
+            "subject": "Merge pull request #15 from daojohnny39/johnny-changes"
+          },
+          {
+            "commit": "b1414695943c97b51264b1f6ad99c208d707c880",
+            "parents": [
+              "d74920f8d9400c76689bdbab1fb59b88782009f2"
+            ],
+            "subject": "Import Entity Model Features and Entity Texture Features with multiline descriptions"
+          },
           {
             "commit": "655339410aa9f5171e8b186d501201eeedaf44bf",
             "parents": [
@@ -442,47 +465,25 @@
               "afffa90264a63ae4dd1a0fe665aa4a799c912252"
             ],
             "subject": "Bring Fabric builds for NeoForge, Forge and Quilt profiles to Main (#4)"
-          },
-          {
-            "commit": "afffa90264a63ae4dd1a0fe665aa4a799c912252",
-            "parents": [
-              "5bdc3e551b797819c07270afc762cfe89b73552d",
-              "983dadc409706bf87c8cf6d788751b3a5e47d910"
-            ],
-            "subject": "Bring Fabric builds for NeoForge, Forge and Quilt profiles to Nightly (#3)"
-          },
-          {
-            "commit": "983dadc409706bf87c8cf6d788751b3a5e47d910",
-            "parents": [
-              "5d80bfc1478236935863d76f73d83398ceab16e7"
-            ],
-            "subject": "Check which build the spare tree in the test stands under"
-          },
-          {
-            "commit": "5d80bfc1478236935863d76f73d83398ceab16e7",
-            "parents": [
-              "7992e40dcfe505e3759e956a306ea8c1b4c089b0"
-            ],
-            "subject": "Offer only whole builds from earlier answers, and never a spare tree's top"
           }
         ],
-        "date": "2026-12-26T20:47:54-06:00",
+        "date": "2026-12-26T21:35:45-06:00",
         "files": {
           "linux": {
-            "sha256": "36c4c499ad94c3e4994c66455e00bcc460edd7ba562ee9fa8eb9a03699be59a9",
-            "size": 71493521,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-46/Waystone-Setup-Linux.run"
+            "sha256": "3d2bde4f4b1f569e7ba5fed91a7b3af773347fdc6aaff957fda66dbddbeb1826",
+            "size": 71497091,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-50/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "044f7c722ad132641ff4aa8f12f3acbb43405645632eb540dce036c5dd1ab7f7",
-            "size": 35409018,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-46/Waystone-Setup.exe"
+            "sha256": "8db594fa712295d7ad38784b673dfcadf6e904dce087082d728af6fbf516dfcf",
+            "size": 35403461,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-50/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 46
+        "number": 50
       },
-      "signature": "b5e017d385495077369d7f42d436b29c6f74ee58dd84791c5bfa2a72a2d1b7b5743a37eed93a431b8e917ecafecdd2a89ac458b9d0dad9f6888729aa6f86c007"
+      "signature": "5dfe2810f405ec0f9f235ec0bcadc1d7b81a696aff1ddcbd714bc2d75e01295e97936d78b1e35a0641855af971c2ddd0baefae7cc586c3898f28637145726902"
     },
     "nightly": {
       "build": {
@@ -735,8 +736,8 @@
       47
     ],
     "main": [
-      46,
-      43
+      50,
+      46
     ],
     "nightly": [
       48,
