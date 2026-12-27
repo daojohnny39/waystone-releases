@@ -490,8 +490,23 @@
       "build": {
         "app": "waystone",
         "branch": "nightly",
-        "commit": "2766d22ad3cc6ad6219310abb7d2e16f64af7409",
+        "commit": "f0d664798d4ebdd30e4fed63f364b63a02f7c110",
         "commits": [
+          {
+            "commit": "f0d664798d4ebdd30e4fed63f364b63a02f7c110",
+            "parents": [
+              "2766d22ad3cc6ad6219310abb7d2e16f64af7409",
+              "4a01a990e878c9f221f25564588a48235926d374"
+            ],
+            "subject": "Merge pull request #19 from daojohnny39/johnny-changes"
+          },
+          {
+            "commit": "4a01a990e878c9f221f25564588a48235926d374",
+            "parents": [
+              "eb9925d59189b8264751af5f3dec63a1e943e1f2"
+            ],
+            "subject": "Keep Distant Horizons optional and recommend it only in Default"
+          },
           {
             "commit": "2766d22ad3cc6ad6219310abb7d2e16f64af7409",
             "parents": [
@@ -695,40 +710,25 @@
               "afffa90264a63ae4dd1a0fe665aa4a799c912252"
             ],
             "subject": "Bring Fabric builds for NeoForge, Forge and Quilt profiles to Main (#4)"
-          },
-          {
-            "commit": "afffa90264a63ae4dd1a0fe665aa4a799c912252",
-            "parents": [
-              "5bdc3e551b797819c07270afc762cfe89b73552d",
-              "983dadc409706bf87c8cf6d788751b3a5e47d910"
-            ],
-            "subject": "Bring Fabric builds for NeoForge, Forge and Quilt profiles to Nightly (#3)"
-          },
-          {
-            "commit": "983dadc409706bf87c8cf6d788751b3a5e47d910",
-            "parents": [
-              "5d80bfc1478236935863d76f73d83398ceab16e7"
-            ],
-            "subject": "Check which build the spare tree in the test stands under"
           }
         ],
-        "date": "2026-12-27T05:17:50-06:00",
+        "date": "2026-12-27T13:54:40-06:00",
         "files": {
           "linux": {
-            "sha256": "926c43f13954675498550f325aab0a78c9438ec59d220bb1334e7427c2ee9f2b",
-            "size": 71619930,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-52/Waystone-Setup-Linux.run"
+            "sha256": "819a2a014c620a27f51801c89a11ecaf72ca0ab5e742ef2a8762a3567bac1032",
+            "size": 71623665,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-55/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "51d5c49f60e81352e06260d101df4695aa1ae0ad1ca121327d9e736d12884d0d",
-            "size": 35536095,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-52/Waystone-Setup.exe"
+            "sha256": "3bf64711aaf150cf12f62c4ce92d8bda312b9e584cbaba7de1089e44d7af4de7",
+            "size": 35533822,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-55/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 52
+        "number": 55
       },
-      "signature": "90dd897de9f7ed3bb1763eafd5585af773bba725d0166738fef0a09d275db53827a3d0c097c344ab43ec14fdf80a439b46888856a3efdef1f13326641256310b"
+      "signature": "ec27740f6f29c4ab9c6dfe7c22d97fef49e1a9304dc53a9c1fcb725383357e8c76cbd8ee7438a359d9f761f7b86be2d650fe864cc0b8abfec092191325a5280c"
     }
   },
   "format": 1,
@@ -742,8 +742,8 @@
       50
     ],
     "nightly": [
-      52,
-      48
+      55,
+      52
     ]
   },
   "removed": {
