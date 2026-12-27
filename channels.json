@@ -241,8 +241,31 @@
       "build": {
         "app": "waystone",
         "branch": "main",
-        "commit": "e99f404f87de56c182a379df7579bf3f3f26ac5c",
+        "commit": "655339410aa9f5171e8b186d501201eeedaf44bf",
         "commits": [
+          {
+            "commit": "655339410aa9f5171e8b186d501201eeedaf44bf",
+            "parents": [
+              "e99f404f87de56c182a379df7579bf3f3f26ac5c",
+              "f15a40f359fe055bc8752048cba3ea9015de9dcf"
+            ],
+            "subject": "Merge pull request #14 from daojohnny39/nightly"
+          },
+          {
+            "commit": "f15a40f359fe055bc8752048cba3ea9015de9dcf",
+            "parents": [
+              "df3bae3d2802806eb8f0fc3b0081c6fb157cb838",
+              "d74920f8d9400c76689bdbab1fb59b88782009f2"
+            ],
+            "subject": "Merge pull request #13 from daojohnny39/johnny-changes"
+          },
+          {
+            "commit": "d74920f8d9400c76689bdbab1fb59b88782009f2",
+            "parents": [
+              "0f2402d9874fd5e0b8e8a205632e714ab6d0b994"
+            ],
+            "subject": "Bypass GitHub's cache when checking Waystone and server mods manually"
+          },
           {
             "commit": "e99f404f87de56c182a379df7579bf3f3f26ac5c",
             "parents": [
@@ -441,46 +464,25 @@
               "7992e40dcfe505e3759e956a306ea8c1b4c089b0"
             ],
             "subject": "Offer only whole builds from earlier answers, and never a spare tree's top"
-          },
-          {
-            "commit": "7992e40dcfe505e3759e956a306ea8c1b4c089b0",
-            "parents": [
-              "050a646807e658b006f996a509ac3df5f6d05f9f"
-            ],
-            "subject": "Leave a file's earlier answers a failure left short out of the choice"
-          },
-          {
-            "commit": "050a646807e658b006f996a509ac3df5f6d05f9f",
-            "parents": [
-              "c414b264debaf58552d10e7851fc24ce1e101b50"
-            ],
-            "subject": "Don't let the search swap in a build a failure left short"
-          },
-          {
-            "commit": "c414b264debaf58552d10e7851fc24ce1e101b50",
-            "parents": [
-              "125e0639107d6b853a9d9cec27215ae76606fcc5"
-            ],
-            "subject": "Hold Modrinth builds to the needs Modrinth lists"
           }
         ],
-        "date": "2026-12-26T20:27:20-06:00",
+        "date": "2026-12-26T20:47:54-06:00",
         "files": {
           "linux": {
-            "sha256": "e32c5a5f20024ac98852194e2687f150e04e03c3c7f327d26cd8a0e22757554c",
-            "size": 71494265,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-43/Waystone-Setup-Linux.run"
+            "sha256": "36c4c499ad94c3e4994c66455e00bcc460edd7ba562ee9fa8eb9a03699be59a9",
+            "size": 71493521,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-46/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "7cbf6af999c382ce9d22900ec3624027603200607331b9988f85e3255fc6a096",
-            "size": 35416440,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-43/Waystone-Setup.exe"
+            "sha256": "044f7c722ad132641ff4aa8f12f3acbb43405645632eb540dce036c5dd1ab7f7",
+            "size": 35409018,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-46/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 43
+        "number": 46
       },
-      "signature": "ecb4f8a8711efd34e3cca89c509fbd204fefb83f6f3f9e4a5419090584d7475739bc7e6d68d9a53ff8df0aa9b2eb28a0cec15980a7dd472c03ecee56edbf2202"
+      "signature": "b5e017d385495077369d7f42d436b29c6f74ee58dd84791c5bfa2a72a2d1b7b5743a37eed93a431b8e917ecafecdd2a89ac458b9d0dad9f6888729aa6f86c007"
     },
     "nightly": {
       "build": {
@@ -732,8 +734,8 @@
       41
     ],
     "main": [
-      43,
-      40
+      46,
+      43
     ],
     "nightly": [
       45,
