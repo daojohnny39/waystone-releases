@@ -241,8 +241,38 @@
       "build": {
         "app": "waystone",
         "branch": "main",
-        "commit": "771d91856303861833c680118984a0fa723935dd",
+        "commit": "8c613b712aa243e12c299e2c8a1d833aaedcf9a7",
         "commits": [
+          {
+            "commit": "8c613b712aa243e12c299e2c8a1d833aaedcf9a7",
+            "parents": [
+              "771d91856303861833c680118984a0fa723935dd",
+              "0883f928e9d1ff48b5083547d90224ed74ad4986"
+            ],
+            "subject": "Merge pull request #8 from daojohnny39/nightly"
+          },
+          {
+            "commit": "0883f928e9d1ff48b5083547d90224ed74ad4986",
+            "parents": [
+              "da3bf0060e5c75cc3166fd3b673708db56d60fe1",
+              "e7b8201360ae010df20b5b321b929cfc08b09271"
+            ],
+            "subject": "Merge pull request #7 from daojohnny39/johnny-changes"
+          },
+          {
+            "commit": "e7b8201360ae010df20b5b321b929cfc08b09271",
+            "parents": [
+              "d6700151819076f7f21398b06f7bf23e88f1d0bc"
+            ],
+            "subject": "Offer new CurseForge and NeoForge profiles in Waystone"
+          },
+          {
+            "commit": "d6700151819076f7f21398b06f7bf23e88f1d0bc",
+            "parents": [
+              "2db822f98bfdbf3ea259914d7ae7ad0da74230b6"
+            ],
+            "subject": "Bring Overworld styling and smooth transitions to Waystone dialogs"
+          },
           {
             "commit": "771d91856303861833c680118984a0fa723935dd",
             "parents": [
@@ -428,53 +458,25 @@
               "aec2fde597ed9f28aa9f3d982dffb870636ae4ac"
             ],
             "subject": "Weigh needs a jar names that its Modrinth listing leaves out"
-          },
-          {
-            "commit": "aec2fde597ed9f28aa9f3d982dffb870636ae4ac",
-            "parents": [
-              "d3d76e4e3757f7a8cb59e4b5f3b59aa4dd2ae7a7"
-            ],
-            "subject": "Keep a copy a build carries inside, and weigh a need's loading here before its completeness"
-          },
-          {
-            "commit": "d3d76e4e3757f7a8cb59e4b5f3b59aa4dd2ae7a7",
-            "parents": [
-              "f1e51fadabe47dc00d486af12c6a89e05d9c6ac5"
-            ],
-            "subject": "Fall back when the newest build lacks a need, and let builds ask for what their jars name"
-          },
-          {
-            "commit": "f1e51fadabe47dc00d486af12c6a89e05d9c6ac5",
-            "parents": [
-              "29e64ec4ff1613160d9e00095c65ee5cf7d7be55"
-            ],
-            "subject": "Fall back to an older build when the newest can't load here, and keep what an off file needed"
-          },
-          {
-            "commit": "29e64ec4ff1613160d9e00095c65ee5cf7d7be55",
-            "parents": [
-              "92c4e48a70c4ceb160e29ff26aacfea30f4871af"
-            ],
-            "subject": "Keep several earlier builds to choose from, and hold a build when none newer suits"
           }
         ],
-        "date": "2026-12-26T16:03:33-06:00",
+        "date": "2026-12-26T18:15:19-06:00",
         "files": {
           "linux": {
-            "sha256": "71fffd4ecabb13060a101dbf0af980aa5f316dd81d0926974b1ffbd93cbf0d3f",
-            "size": 70877084,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-33/Waystone-Setup-Linux.run"
+            "sha256": "7188c0d94a3956c2abfe59dac4dcb7e68b48b424d5f0388f7b45c22abc5adac6",
+            "size": 70897160,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-37/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "bd70e18064539e9352fb0a3e365b7625479f2067f3670123f9f0e46ff85ee74b",
-            "size": 34793202,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-33/Waystone-Setup.exe"
+            "sha256": "47787952079187c7712c74372c33cfee4fcbc7cac5f98389ec24ffd74fba15b1",
+            "size": 34817463,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-37/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 33
+        "number": 37
       },
-      "signature": "76f9e0ccf32b2ff3e2a4142a16ab55a91328d935ac9ce6be267f37413e43fe1b15ca5730819302543e82792a03496c33f367aaa2ca32fefed378d52c1ad87702"
+      "signature": "c741781e3f19dedf6832be4815c62b21fa0f0b0f6eddda2885a9042c6ae0386c2e2258fb61ee8d6e397b19f83f945026a23aa81278ca1bce280c91af0129b103"
     },
     "nightly": {
       "build": {
@@ -723,8 +725,8 @@
       34
     ],
     "main": [
-      33,
-      19
+      37,
+      33
     ],
     "nightly": [
       36,
