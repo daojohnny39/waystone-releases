@@ -489,8 +489,37 @@
       "build": {
         "app": "waystone",
         "branch": "nightly",
-        "commit": "502044f863cfb0c311329656fef2f4964206f5bb",
+        "commit": "2766d22ad3cc6ad6219310abb7d2e16f64af7409",
         "commits": [
+          {
+            "commit": "2766d22ad3cc6ad6219310abb7d2e16f64af7409",
+            "parents": [
+              "502044f863cfb0c311329656fef2f4964206f5bb",
+              "eb9925d59189b8264751af5f3dec63a1e943e1f2"
+            ],
+            "subject": "Merge pull request #17 from daojohnny39/johnny-changes"
+          },
+          {
+            "commit": "eb9925d59189b8264751af5f3dec63a1e943e1f2",
+            "parents": [
+              "f777098c96f58fdb2f8bcff28ddfc6aec5171ade"
+            ],
+            "subject": "Let Waystone manage Distant Horizons updates in Default"
+          },
+          {
+            "commit": "f777098c96f58fdb2f8bcff28ddfc6aec5171ade",
+            "parents": [
+              "1ad02578302bba25a40b061caa2ada4493989dc3"
+            ],
+            "subject": "Add Distant Horizons to the Default profile"
+          },
+          {
+            "commit": "1ad02578302bba25a40b061caa2ada4493989dc3",
+            "parents": [
+              "b1414695943c97b51264b1f6ad99c208d707c880"
+            ],
+            "subject": "Make Linux file pickers readable and movable independently of Waystone"
+          },
           {
             "commit": "502044f863cfb0c311329656fef2f4964206f5bb",
             "parents": [
@@ -680,53 +709,25 @@
               "5d80bfc1478236935863d76f73d83398ceab16e7"
             ],
             "subject": "Check which build the spare tree in the test stands under"
-          },
-          {
-            "commit": "5d80bfc1478236935863d76f73d83398ceab16e7",
-            "parents": [
-              "7992e40dcfe505e3759e956a306ea8c1b4c089b0"
-            ],
-            "subject": "Offer only whole builds from earlier answers, and never a spare tree's top"
-          },
-          {
-            "commit": "7992e40dcfe505e3759e956a306ea8c1b4c089b0",
-            "parents": [
-              "050a646807e658b006f996a509ac3df5f6d05f9f"
-            ],
-            "subject": "Leave a file's earlier answers a failure left short out of the choice"
-          },
-          {
-            "commit": "050a646807e658b006f996a509ac3df5f6d05f9f",
-            "parents": [
-              "c414b264debaf58552d10e7851fc24ce1e101b50"
-            ],
-            "subject": "Don't let the search swap in a build a failure left short"
-          },
-          {
-            "commit": "c414b264debaf58552d10e7851fc24ce1e101b50",
-            "parents": [
-              "125e0639107d6b853a9d9cec27215ae76606fcc5"
-            ],
-            "subject": "Hold Modrinth builds to the needs Modrinth lists"
           }
         ],
-        "date": "2026-12-26T21:27:36-06:00",
+        "date": "2026-12-27T05:17:50-06:00",
         "files": {
           "linux": {
-            "sha256": "619ccfbc0f1d001c390aff8fabe9578844648384a4eda16e0bdc5bf6e4da5d02",
-            "size": 71499668,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-48/Waystone-Setup-Linux.run"
+            "sha256": "926c43f13954675498550f325aab0a78c9438ec59d220bb1334e7427c2ee9f2b",
+            "size": 71619930,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-52/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "ea4ef7eadae33bc7d08bf950875d31fd191c2d538791fd3698cb1062f733026e",
-            "size": 35410226,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-48/Waystone-Setup.exe"
+            "sha256": "51d5c49f60e81352e06260d101df4695aa1ae0ad1ca121327d9e736d12884d0d",
+            "size": 35536095,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-52/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 48
+        "number": 52
       },
-      "signature": "5c7e7139c71b1ca75d3ce6c61c395113c5ef42ad0cac25dc58c8c1fe7c511e9d2945624b42baf7372c33a654d70f81754c2e2fdde08de506814c651d3643c401"
+      "signature": "90dd897de9f7ed3bb1763eafd5585af773bba725d0166738fef0a09d275db53827a3d0c097c344ab43ec14fdf80a439b46888856a3efdef1f13326641256310b"
     }
   },
   "format": 1,
@@ -740,8 +741,8 @@
       46
     ],
     "nightly": [
-      48,
-      45
+      52,
+      48
     ]
   },
   "removed": {
