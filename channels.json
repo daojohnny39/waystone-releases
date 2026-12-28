@@ -489,8 +489,23 @@
       "build": {
         "app": "waystone",
         "branch": "nightly",
-        "commit": "d3edf103d2efa88b2c804d291d22e0990a4c0447",
+        "commit": "91def748b39a5a6768169be2e74e0be5ace5f86e",
         "commits": [
+          {
+            "commit": "91def748b39a5a6768169be2e74e0be5ace5f86e",
+            "parents": [
+              "d3edf103d2efa88b2c804d291d22e0990a4c0447",
+              "edc2abc313a5b6536a6a37d6c3d55198ee8a058a"
+            ],
+            "subject": "Merge pull request #25 from daojohnny39/johnny-changes"
+          },
+          {
+            "commit": "edc2abc313a5b6536a6a37d6c3d55198ee8a058a",
+            "parents": [
+              "c3117d3501f1dd5c7183b91bd3ebcb4f5efb9051"
+            ],
+            "subject": "Require Xaero's Minimap in every Waystone profile"
+          },
           {
             "commit": "d3edf103d2efa88b2c804d291d22e0990a4c0447",
             "parents": [
@@ -696,39 +711,25 @@
               "2db822f98bfdbf3ea259914d7ae7ad0da74230b6"
             ],
             "subject": "Merge pull request #5 from daojohnny39/johnny-changes"
-          },
-          {
-            "commit": "2db822f98bfdbf3ea259914d7ae7ad0da74230b6",
-            "parents": [
-              "38cb1b2f5f99f870d5456fbd3aa2c76b883361fc"
-            ],
-            "subject": "Redesign Mods and Settings with pixel landscapes, grouped controls and searchable mod sections"
-          },
-          {
-            "commit": "38cb1b2f5f99f870d5456fbd3aa2c76b883361fc",
-            "parents": [
-              "e1de3a069f672a65af2aac15702b938d793bca94"
-            ],
-            "subject": "Open the Waystone launcher at 1280 \u00d7 820 when the screen has room"
           }
         ],
-        "date": "2026-12-28T03:15:59-06:00",
+        "date": "2026-12-28T06:56:42-06:00",
         "files": {
           "linux": {
-            "sha256": "d2e86fe4c6fbea0892d481cb3c2fc63eb1d7146cd53467b85c1b82b412877f04",
-            "size": 34183771,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-67/Waystone-Setup-Linux.run"
+            "sha256": "2990a525113e0a9757e1cd37c772461d685471983e97b74b74c4cdd510c5f906",
+            "size": 34182160,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-70/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "54340ab7caa8de90f27b0010668ba861713c0df66ac237f7fc89cb81931cd7f1",
-            "size": 16158068,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-67/Waystone-Setup.exe"
+            "sha256": "45e1bb1e948a148f160c843e84f3c78f7c0240526eab48b49fce8c074c89751b",
+            "size": 16160469,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-70/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 67
+        "number": 70
       },
-      "signature": "e37ca5f2520c7e664addd1f2963b1a685c0ade64ee09ee2d96c3c50e16abf3d3fb657ecf5075ff0ffed51e9bdd9afc67733ea36e7dc94292640a3b4a274ee80e"
+      "signature": "6b94f405fe6f957c0afce9f7e6bebc7f3f8861b9eb30b4fb3a6026f39fdd5907a1e053ff32644910ca10092ac3ffae0bc36f5005f026fdb685686cc6cf39b200"
     }
   },
   "format": 1,
@@ -742,8 +743,8 @@
       65
     ],
     "nightly": [
-      67,
-      64
+      70,
+      67
     ]
   },
   "removed": {
