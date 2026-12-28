@@ -489,8 +489,23 @@
       "build": {
         "app": "waystone",
         "branch": "nightly",
-        "commit": "91def748b39a5a6768169be2e74e0be5ace5f86e",
+        "commit": "f17b0b8bcb29ddfb52897e98e6725a4fbcafcc05",
         "commits": [
+          {
+            "commit": "f17b0b8bcb29ddfb52897e98e6725a4fbcafcc05",
+            "parents": [
+              "91def748b39a5a6768169be2e74e0be5ace5f86e",
+              "8f599a05331ec1878d809cb3aa892013143d38ff"
+            ],
+            "subject": "Merge pull request #27 from daojohnny39/johnny-changes"
+          },
+          {
+            "commit": "8f599a05331ec1878d809cb3aa892013143d38ff",
+            "parents": [
+              "edc2abc313a5b6536a6a37d6c3d55198ee8a058a"
+            ],
+            "subject": "Require Waystone 3D Mob Cap in every Waystone profile"
+          },
           {
             "commit": "91def748b39a5a6768169be2e74e0be5ace5f86e",
             "parents": [
@@ -696,40 +711,25 @@
               "d6700151819076f7f21398b06f7bf23e88f1d0bc"
             ],
             "subject": "Offer new CurseForge and NeoForge profiles in Waystone"
-          },
-          {
-            "commit": "d6700151819076f7f21398b06f7bf23e88f1d0bc",
-            "parents": [
-              "2db822f98bfdbf3ea259914d7ae7ad0da74230b6"
-            ],
-            "subject": "Bring Overworld styling and smooth transitions to Waystone dialogs"
-          },
-          {
-            "commit": "da3bf0060e5c75cc3166fd3b673708db56d60fe1",
-            "parents": [
-              "afffa90264a63ae4dd1a0fe665aa4a799c912252",
-              "2db822f98bfdbf3ea259914d7ae7ad0da74230b6"
-            ],
-            "subject": "Merge pull request #5 from daojohnny39/johnny-changes"
           }
         ],
-        "date": "2026-12-28T06:56:42-06:00",
+        "date": "2026-12-28T09:20:29-06:00",
         "files": {
           "linux": {
-            "sha256": "2990a525113e0a9757e1cd37c772461d685471983e97b74b74c4cdd510c5f906",
-            "size": 34182160,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-70/Waystone-Setup-Linux.run"
+            "sha256": "530268959cd9c05ceb05ead25ff75351be3c5b24cdf4127ac9d4872118cb59b8",
+            "size": 34199512,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-73/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "45e1bb1e948a148f160c843e84f3c78f7c0240526eab48b49fce8c074c89751b",
-            "size": 16160469,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-70/Waystone-Setup.exe"
+            "sha256": "45fcf7e83966786049abca56e085e25d79bf6c4eca42878b229f9f307623f7c6",
+            "size": 16170151,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-73/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 70
+        "number": 73
       },
-      "signature": "6b94f405fe6f957c0afce9f7e6bebc7f3f8861b9eb30b4fb3a6026f39fdd5907a1e053ff32644910ca10092ac3ffae0bc36f5005f026fdb685686cc6cf39b200"
+      "signature": "5489f750815a758b6647706f83e94191fb41f04e500b645ab41cb1f7ebc7077109187d8e618117f2d00992500e1a1de6ab6daa41c6956c76df4d510ae954c409"
     }
   },
   "format": 1,
@@ -743,8 +743,8 @@
       68
     ],
     "nightly": [
-      70,
-      67
+      73,
+      70
     ]
   },
   "removed": {
