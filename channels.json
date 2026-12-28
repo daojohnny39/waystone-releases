@@ -490,8 +490,23 @@
       "build": {
         "app": "waystone",
         "branch": "nightly",
-        "commit": "37c9c910a770465a9407d78252c4e6d644d7d3e9",
+        "commit": "d3edf103d2efa88b2c804d291d22e0990a4c0447",
         "commits": [
+          {
+            "commit": "d3edf103d2efa88b2c804d291d22e0990a4c0447",
+            "parents": [
+              "37c9c910a770465a9407d78252c4e6d644d7d3e9",
+              "c3117d3501f1dd5c7183b91bd3ebcb4f5efb9051"
+            ],
+            "subject": "Merge pull request #23 from daojohnny39/johnny-changes"
+          },
+          {
+            "commit": "c3117d3501f1dd5c7183b91bd3ebcb4f5efb9051",
+            "parents": [
+              "0622216a7c7a0d3a2ac3f3ca99c8d9044c39e171"
+            ],
+            "subject": "Make Waystone\u2019s top tabs, channel and update button clickable again"
+          },
           {
             "commit": "37c9c910a770465a9407d78252c4e6d644d7d3e9",
             "parents": [
@@ -696,39 +711,25 @@
               "e1de3a069f672a65af2aac15702b938d793bca94"
             ],
             "subject": "Open the Waystone launcher at 1280 \u00d7 820 when the screen has room"
-          },
-          {
-            "commit": "e1de3a069f672a65af2aac15702b938d793bca94",
-            "parents": [
-              "aeba6f6329fae2631138a4aa268d9fcab53876a5"
-            ],
-            "subject": "Keep background fades smooth when motion resumes"
-          },
-          {
-            "commit": "aeba6f6329fae2631138a4aa268d9fcab53876a5",
-            "parents": [
-              "c7794cb166c285eb5af55ad2751777c47ea76249"
-            ],
-            "subject": "Smooth out What's new and the Update available menu"
           }
         ],
-        "date": "2026-12-27T21:25:46-06:00",
+        "date": "2026-12-28T03:15:59-06:00",
         "files": {
           "linux": {
-            "sha256": "19060e4ceb2128a0ebf9a23c3d7d5d705ffd1153d84a709948f5b30b6bae4b46",
-            "size": 34181748,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-64/Waystone-Setup-Linux.run"
+            "sha256": "d2e86fe4c6fbea0892d481cb3c2fc63eb1d7146cd53467b85c1b82b412877f04",
+            "size": 34183771,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-67/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "3e3f26547baf268c389c75b0f703f5a7a02546fd38dec1a82a7e57d69224b3f3",
-            "size": 16158478,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-64/Waystone-Setup.exe"
+            "sha256": "54340ab7caa8de90f27b0010668ba861713c0df66ac237f7fc89cb81931cd7f1",
+            "size": 16158068,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-67/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 64
+        "number": 67
       },
-      "signature": "6038a686f5d27c203421564ecbd7784657f603fb5058e67238195cdc68c2241ccf92ac19e0266e6720f3183ea7e82c703006bb6a9dd5eb8476550d14d359030e"
+      "signature": "e37ca5f2520c7e664addd1f2963b1a685c0ade64ee09ee2d96c3c50e16abf3d3fb657ecf5075ff0ffed51e9bdd9afc67733ea36e7dc94292640a3b4a274ee80e"
     }
   },
   "format": 1,
@@ -742,8 +743,8 @@
       56
     ],
     "nightly": [
-      64,
-      55
+      67,
+      64
     ]
   },
   "removed": {
