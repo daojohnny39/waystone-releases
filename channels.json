@@ -240,8 +240,31 @@
       "build": {
         "app": "waystone",
         "branch": "main",
-        "commit": "fc7efbd88fcdff24222adc7c815e21d00f52ea28",
+        "commit": "7bc807b55497a07c71a0abdc11dca9858d5bc58a",
         "commits": [
+          {
+            "commit": "7bc807b55497a07c71a0abdc11dca9858d5bc58a",
+            "parents": [
+              "fc7efbd88fcdff24222adc7c815e21d00f52ea28",
+              "d3edf103d2efa88b2c804d291d22e0990a4c0447"
+            ],
+            "subject": "Merge pull request #24 from daojohnny39/nightly"
+          },
+          {
+            "commit": "d3edf103d2efa88b2c804d291d22e0990a4c0447",
+            "parents": [
+              "37c9c910a770465a9407d78252c4e6d644d7d3e9",
+              "c3117d3501f1dd5c7183b91bd3ebcb4f5efb9051"
+            ],
+            "subject": "Merge pull request #23 from daojohnny39/johnny-changes"
+          },
+          {
+            "commit": "c3117d3501f1dd5c7183b91bd3ebcb4f5efb9051",
+            "parents": [
+              "0622216a7c7a0d3a2ac3f3ca99c8d9044c39e171"
+            ],
+            "subject": "Make Waystone\u2019s top tabs, channel and update button clickable again"
+          },
           {
             "commit": "fc7efbd88fcdff24222adc7c815e21d00f52ea28",
             "parents": [
@@ -443,48 +466,25 @@
               "d9d92f34a6ac640cdaa2c0d43189c62703e8a8dd"
             ],
             "subject": "Merge pull request #10 from daojohnny39/nightly"
-          },
-          {
-            "commit": "d9d92f34a6ac640cdaa2c0d43189c62703e8a8dd",
-            "parents": [
-              "0883f928e9d1ff48b5083547d90224ed74ad4986",
-              "8397f566a3d988bbb0295344a859edd599c8f326"
-            ],
-            "subject": "Merge pull request #9 from daojohnny39/johnny-changes"
-          },
-          {
-            "commit": "8397f566a3d988bbb0295344a859edd599c8f326",
-            "parents": [
-              "e7b8201360ae010df20b5b321b929cfc08b09271"
-            ],
-            "subject": "Share explored terrain with Xaero\u2019s World Map in every Waystone profile"
-          },
-          {
-            "commit": "8c613b712aa243e12c299e2c8a1d833aaedcf9a7",
-            "parents": [
-              "771d91856303861833c680118984a0fa723935dd",
-              "0883f928e9d1ff48b5083547d90224ed74ad4986"
-            ],
-            "subject": "Merge pull request #8 from daojohnny39/nightly"
           }
         ],
-        "date": "2026-12-27T21:34:15-06:00",
+        "date": "2026-12-28T03:26:17-06:00",
         "files": {
           "linux": {
-            "sha256": "da51f69338b0ae60f71b3ec85a9f8e1cd9a5f1881517ebb3515707fee20af4c4",
-            "size": 34180131,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-65/Waystone-Setup-Linux.run"
+            "sha256": "8df64a4df0b57b8eb032bc67b87c0faaf4e0855d581ec47bf644127531177da3",
+            "size": 34183612,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-68/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "15d8b528b267cb99be31b8fd49bf0e508d6ec89a00ea0803e46e1a6cc63ca052",
-            "size": 16157985,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-65/Waystone-Setup.exe"
+            "sha256": "18889c5b026ade1eb445c083bffc1aa2025945e605c751de2b0e7ac39c337d35",
+            "size": 16158386,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-68/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 65
+        "number": 68
       },
-      "signature": "05a6c8250bf193f1ee99fa32d8b78a0c22a22d0cb86c99fec9232e659448c32550b4216805b97cfaf9361370b11024cf2942dd1b1ffa45c82e5f94aaa4c57e06"
+      "signature": "dfa547634effe1872f907d3a31a900c2fb20c14e2725bf051f448d7facb26284ab83cf6ba2512cd3e0e3fa89d4cb7c1c147fac29c647eac74c82b226c2cd5a0e"
     },
     "nightly": {
       "build": {
@@ -739,8 +739,8 @@
       63
     ],
     "main": [
-      65,
-      56
+      68,
+      65
     ],
     "nightly": [
       67,
