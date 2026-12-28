@@ -1,0 +1,250 @@
+{
+  "build": {
+    "app": "waystone",
+    "branch": "main",
+    "commit": "81c2c5bdf8a304f8c29bbce6a0eceb93b81c9f55",
+    "commits": [
+      {
+        "commit": "81c2c5bdf8a304f8c29bbce6a0eceb93b81c9f55",
+        "parents": [
+          "101ef3233e88756c1417eb7cb259ec91a5b56877",
+          "f17b0b8bcb29ddfb52897e98e6725a4fbcafcc05"
+        ],
+        "subject": "Merge pull request #28 from daojohnny39/nightly"
+      },
+      {
+        "commit": "f17b0b8bcb29ddfb52897e98e6725a4fbcafcc05",
+        "parents": [
+          "91def748b39a5a6768169be2e74e0be5ace5f86e",
+          "8f599a05331ec1878d809cb3aa892013143d38ff"
+        ],
+        "subject": "Merge pull request #27 from daojohnny39/johnny-changes"
+      },
+      {
+        "commit": "8f599a05331ec1878d809cb3aa892013143d38ff",
+        "parents": [
+          "edc2abc313a5b6536a6a37d6c3d55198ee8a058a"
+        ],
+        "subject": "Require Waystone 3D Mob Cap in every Waystone profile"
+      },
+      {
+        "commit": "101ef3233e88756c1417eb7cb259ec91a5b56877",
+        "parents": [
+          "7bc807b55497a07c71a0abdc11dca9858d5bc58a",
+          "91def748b39a5a6768169be2e74e0be5ace5f86e"
+        ],
+        "subject": "Merge pull request #26 from daojohnny39/nightly"
+      },
+      {
+        "commit": "91def748b39a5a6768169be2e74e0be5ace5f86e",
+        "parents": [
+          "d3edf103d2efa88b2c804d291d22e0990a4c0447",
+          "edc2abc313a5b6536a6a37d6c3d55198ee8a058a"
+        ],
+        "subject": "Merge pull request #25 from daojohnny39/johnny-changes"
+      },
+      {
+        "commit": "edc2abc313a5b6536a6a37d6c3d55198ee8a058a",
+        "parents": [
+          "c3117d3501f1dd5c7183b91bd3ebcb4f5efb9051"
+        ],
+        "subject": "Require Xaero's Minimap in every Waystone profile"
+      },
+      {
+        "commit": "7bc807b55497a07c71a0abdc11dca9858d5bc58a",
+        "parents": [
+          "fc7efbd88fcdff24222adc7c815e21d00f52ea28",
+          "d3edf103d2efa88b2c804d291d22e0990a4c0447"
+        ],
+        "subject": "Merge pull request #24 from daojohnny39/nightly"
+      },
+      {
+        "commit": "d3edf103d2efa88b2c804d291d22e0990a4c0447",
+        "parents": [
+          "37c9c910a770465a9407d78252c4e6d644d7d3e9",
+          "c3117d3501f1dd5c7183b91bd3ebcb4f5efb9051"
+        ],
+        "subject": "Merge pull request #23 from daojohnny39/johnny-changes"
+      },
+      {
+        "commit": "c3117d3501f1dd5c7183b91bd3ebcb4f5efb9051",
+        "parents": [
+          "0622216a7c7a0d3a2ac3f3ca99c8d9044c39e171"
+        ],
+        "subject": "Make Waystone\u2019s top tabs, channel and update button clickable again"
+      },
+      {
+        "commit": "fc7efbd88fcdff24222adc7c815e21d00f52ea28",
+        "parents": [
+          "aa7fd26768ae90c1443de1e9fa3f25f8b3d42305",
+          "37c9c910a770465a9407d78252c4e6d644d7d3e9"
+        ],
+        "subject": "Merge pull request #22 from daojohnny39/nightly"
+      },
+      {
+        "commit": "37c9c910a770465a9407d78252c4e6d644d7d3e9",
+        "parents": [
+          "f0d664798d4ebdd30e4fed63f364b63a02f7c110",
+          "0622216a7c7a0d3a2ac3f3ca99c8d9044c39e171"
+        ],
+        "subject": "Merge pull request #21 from daojohnny39/johnny-changes"
+      },
+      {
+        "commit": "0622216a7c7a0d3a2ac3f3ca99c8d9044c39e171",
+        "parents": [
+          "10ab88777879aa2d04ba3354f69ff1e16c81dcd9"
+        ],
+        "subject": "Turn off border fog and haze when Default sets up Bliss"
+      },
+      {
+        "commit": "10ab88777879aa2d04ba3354f69ff1e16c81dcd9",
+        "parents": [
+          "fea42ccf8b978c6bb35b9042d99efccd5c7edc44"
+        ],
+        "subject": "Say what the window went through when the crash test fails"
+      },
+      {
+        "commit": "fea42ccf8b978c6bb35b9042d99efccd5c7edc44",
+        "parents": [
+          "5c38e22b77179d82840cbddf3aff4a48917157b3"
+        ],
+        "subject": "Make the crash and update tests reliable on CI runners"
+      },
+      {
+        "commit": "5c38e22b77179d82840cbddf3aff4a48917157b3",
+        "parents": [
+          "682eef91685094d1095c9531a7b33fded5420330"
+        ],
+        "subject": "Keep a crashed test window from holding up the build"
+      },
+      {
+        "commit": "682eef91685094d1095c9531a7b33fded5420330",
+        "parents": [
+          "760bd0060633219d752096d4e74f845812c01625"
+        ],
+        "subject": "Rebuild Waystone's window in Electron"
+      },
+      {
+        "commit": "760bd0060633219d752096d4e74f845812c01625",
+        "parents": [
+          "a75b9d4b57352f1a7a981b51c660c3a434bd90af"
+        ],
+        "subject": "Show Minecraft loading in Waystone and keep Prism in the background"
+      },
+      {
+        "commit": "a75b9d4b57352f1a7a981b51c660c3a434bd90af",
+        "parents": [
+          "4a01a990e878c9f221f25564588a48235926d374"
+        ],
+        "subject": "Add nine server screenshots to the Waystone background rotation"
+      },
+      {
+        "commit": "aa7fd26768ae90c1443de1e9fa3f25f8b3d42305",
+        "parents": [
+          "e92940c102d35dd1f85da7e8306d2780b440b774",
+          "f0d664798d4ebdd30e4fed63f364b63a02f7c110"
+        ],
+        "subject": "Merge pull request #20 from daojohnny39/nightly"
+      },
+      {
+        "commit": "f0d664798d4ebdd30e4fed63f364b63a02f7c110",
+        "parents": [
+          "2766d22ad3cc6ad6219310abb7d2e16f64af7409",
+          "4a01a990e878c9f221f25564588a48235926d374"
+        ],
+        "subject": "Merge pull request #19 from daojohnny39/johnny-changes"
+      },
+      {
+        "commit": "4a01a990e878c9f221f25564588a48235926d374",
+        "parents": [
+          "eb9925d59189b8264751af5f3dec63a1e943e1f2"
+        ],
+        "subject": "Keep Distant Horizons optional and recommend it only in Default"
+      },
+      {
+        "commit": "e92940c102d35dd1f85da7e8306d2780b440b774",
+        "parents": [
+          "8d791f4f346d5fe9787017647d369be9212c6087",
+          "2766d22ad3cc6ad6219310abb7d2e16f64af7409"
+        ],
+        "subject": "Merge pull request #18 from daojohnny39/nightly"
+      },
+      {
+        "commit": "2766d22ad3cc6ad6219310abb7d2e16f64af7409",
+        "parents": [
+          "502044f863cfb0c311329656fef2f4964206f5bb",
+          "eb9925d59189b8264751af5f3dec63a1e943e1f2"
+        ],
+        "subject": "Merge pull request #17 from daojohnny39/johnny-changes"
+      },
+      {
+        "commit": "eb9925d59189b8264751af5f3dec63a1e943e1f2",
+        "parents": [
+          "f777098c96f58fdb2f8bcff28ddfc6aec5171ade"
+        ],
+        "subject": "Let Waystone manage Distant Horizons updates in Default"
+      },
+      {
+        "commit": "f777098c96f58fdb2f8bcff28ddfc6aec5171ade",
+        "parents": [
+          "1ad02578302bba25a40b061caa2ada4493989dc3"
+        ],
+        "subject": "Add Distant Horizons to the Default profile"
+      },
+      {
+        "commit": "8d791f4f346d5fe9787017647d369be9212c6087",
+        "parents": [
+          "655339410aa9f5171e8b186d501201eeedaf44bf",
+          "502044f863cfb0c311329656fef2f4964206f5bb"
+        ],
+        "subject": "Merge pull request #16 from daojohnny39/nightly"
+      },
+      {
+        "commit": "1ad02578302bba25a40b061caa2ada4493989dc3",
+        "parents": [
+          "b1414695943c97b51264b1f6ad99c208d707c880"
+        ],
+        "subject": "Make Linux file pickers readable and movable independently of Waystone"
+      },
+      {
+        "commit": "502044f863cfb0c311329656fef2f4964206f5bb",
+        "parents": [
+          "f15a40f359fe055bc8752048cba3ea9015de9dcf",
+          "b1414695943c97b51264b1f6ad99c208d707c880"
+        ],
+        "subject": "Merge pull request #15 from daojohnny39/johnny-changes"
+      },
+      {
+        "commit": "b1414695943c97b51264b1f6ad99c208d707c880",
+        "parents": [
+          "d74920f8d9400c76689bdbab1fb59b88782009f2"
+        ],
+        "subject": "Import Entity Model Features and Entity Texture Features with multiline descriptions"
+      },
+      {
+        "commit": "655339410aa9f5171e8b186d501201eeedaf44bf",
+        "parents": [
+          "e99f404f87de56c182a379df7579bf3f3f26ac5c",
+          "f15a40f359fe055bc8752048cba3ea9015de9dcf"
+        ],
+        "subject": "Merge pull request #14 from daojohnny39/nightly"
+      }
+    ],
+    "date": "2026-12-28T09:28:43-06:00",
+    "files": {
+      "linux": {
+        "sha256": "8f320c0304cd0a82792c96e7c48069a14de5c7eab71336f1774557fc2094d011",
+        "size": 34191073,
+        "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-74/Waystone-Setup-Linux.run"
+      },
+      "windows": {
+        "sha256": "3649a519d8dc4ef7f4d7ebd199a2fb28f5906e5e2ff753e48f7bb36e82c3ccbb",
+        "size": 16166373,
+        "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-74/Waystone-Setup.exe"
+      }
+    },
+    "format": 1,
+    "number": 74
+  },
+  "signature": "edf0fb93c3b32befcabc02bb153e5d5aeeac16b0da3caf48e5332937f49e1a7497f8230b8a094c3cfd9535c3a75af2024ff12cbd20704385d239b4115fe0b404"
+}
