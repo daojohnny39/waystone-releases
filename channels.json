@@ -4,8 +4,15 @@
       "build": {
         "app": "waystone",
         "branch": "johnny-changes",
-        "commit": "10ab88777879aa2d04ba3354f69ff1e16c81dcd9",
+        "commit": "0622216a7c7a0d3a2ac3f3ca99c8d9044c39e171",
         "commits": [
+          {
+            "commit": "0622216a7c7a0d3a2ac3f3ca99c8d9044c39e171",
+            "parents": [
+              "10ab88777879aa2d04ba3354f69ff1e16c81dcd9"
+            ],
+            "subject": "Turn off border fog and haze when Default sets up Bliss"
+          },
           {
             "commit": "10ab88777879aa2d04ba3354f69ff1e16c81dcd9",
             "parents": [
@@ -210,32 +217,25 @@
               "983dadc409706bf87c8cf6d788751b3a5e47d910"
             ],
             "subject": "Bring Fabric builds for NeoForge, Forge and Quilt profiles to Nightly (#3)"
-          },
-          {
-            "commit": "983dadc409706bf87c8cf6d788751b3a5e47d910",
-            "parents": [
-              "5d80bfc1478236935863d76f73d83398ceab16e7"
-            ],
-            "subject": "Check which build the spare tree in the test stands under"
           }
         ],
-        "date": "2026-12-27T20:37:05-06:00",
+        "date": "2026-12-27T21:02:45-06:00",
         "files": {
           "linux": {
-            "sha256": "60d0af5d5d807eeee909ef481d14885c3fb8a525d9f66583953ac5a4d8d1b8f5",
-            "size": 34181974,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-62/Waystone-Setup-Linux.run"
+            "sha256": "830da45362e90644a785cb3af5ab5975784fe1188e70f3f4de9717d68887b4e6",
+            "size": 34182743,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-63/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "117a4b86fe81712c74e09963b37221716859e0cfb63c3853fcf0c4ac2db39bf0",
-            "size": 16157626,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-62/Waystone-Setup.exe"
+            "sha256": "6797f23b98fca74a99f96ca4b80b0b64c430695fd1cf07e0fd8a5e1c376bae81",
+            "size": 16155851,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-63/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 62
+        "number": 63
       },
-      "signature": "1e7a20fd186bd0e0d60285b6f3f12d9b758c612ff35dced0b7ab892c5cd701a68f3aaea6bf369a03c3f1954e78212e1db5af40252569afd3c465ac76da2f6607"
+      "signature": "11e29ab2512e89c5f2ef809e94123326ab8758de29a66ff26e5c6f246f2c02cb540af75b98536190aa2ae9879f97576aada924337a0ca93404803b6adab87f0f"
     },
     "main": {
       "build": {
@@ -736,8 +736,8 @@
   "format": 1,
   "kept": {
     "johnny-changes": [
-      62,
-      58
+      63,
+      62
     ],
     "main": [
       56,
