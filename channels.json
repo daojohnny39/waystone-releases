@@ -239,8 +239,31 @@
       "build": {
         "app": "waystone",
         "branch": "main",
-        "commit": "101ef3233e88756c1417eb7cb259ec91a5b56877",
+        "commit": "81c2c5bdf8a304f8c29bbce6a0eceb93b81c9f55",
         "commits": [
+          {
+            "commit": "81c2c5bdf8a304f8c29bbce6a0eceb93b81c9f55",
+            "parents": [
+              "101ef3233e88756c1417eb7cb259ec91a5b56877",
+              "f17b0b8bcb29ddfb52897e98e6725a4fbcafcc05"
+            ],
+            "subject": "Merge pull request #28 from daojohnny39/nightly"
+          },
+          {
+            "commit": "f17b0b8bcb29ddfb52897e98e6725a4fbcafcc05",
+            "parents": [
+              "91def748b39a5a6768169be2e74e0be5ace5f86e",
+              "8f599a05331ec1878d809cb3aa892013143d38ff"
+            ],
+            "subject": "Merge pull request #27 from daojohnny39/johnny-changes"
+          },
+          {
+            "commit": "8f599a05331ec1878d809cb3aa892013143d38ff",
+            "parents": [
+              "edc2abc313a5b6536a6a37d6c3d55198ee8a058a"
+            ],
+            "subject": "Require Waystone 3D Mob Cap in every Waystone profile"
+          },
           {
             "commit": "101ef3233e88756c1417eb7cb259ec91a5b56877",
             "parents": [
@@ -442,48 +465,25 @@
               "f15a40f359fe055bc8752048cba3ea9015de9dcf"
             ],
             "subject": "Merge pull request #14 from daojohnny39/nightly"
-          },
-          {
-            "commit": "f15a40f359fe055bc8752048cba3ea9015de9dcf",
-            "parents": [
-              "df3bae3d2802806eb8f0fc3b0081c6fb157cb838",
-              "d74920f8d9400c76689bdbab1fb59b88782009f2"
-            ],
-            "subject": "Merge pull request #13 from daojohnny39/johnny-changes"
-          },
-          {
-            "commit": "d74920f8d9400c76689bdbab1fb59b88782009f2",
-            "parents": [
-              "0f2402d9874fd5e0b8e8a205632e714ab6d0b994"
-            ],
-            "subject": "Bypass GitHub's cache when checking Waystone and server mods manually"
-          },
-          {
-            "commit": "e99f404f87de56c182a379df7579bf3f3f26ac5c",
-            "parents": [
-              "75548f36189a6e4bc6ea131ca9547d9038ab0ab3",
-              "df3bae3d2802806eb8f0fc3b0081c6fb157cb838"
-            ],
-            "subject": "Merge pull request #12 from daojohnny39/nightly"
           }
         ],
-        "date": "2026-12-28T07:04:27-06:00",
+        "date": "2026-12-28T09:28:43-06:00",
         "files": {
           "linux": {
-            "sha256": "360ec52342a264b820325a9d9cb1f70b4f98b600e0258f348324cda4f0c7fdb6",
-            "size": 34181844,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-71/Waystone-Setup-Linux.run"
+            "sha256": "8f320c0304cd0a82792c96e7c48069a14de5c7eab71336f1774557fc2094d011",
+            "size": 34191073,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-74/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "bb1ee679b2423c9cb4762504ec09b167dd69e98f43a1df3ea01b55b5e32bbe62",
-            "size": 16159184,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-71/Waystone-Setup.exe"
+            "sha256": "3649a519d8dc4ef7f4d7ebd199a2fb28f5906e5e2ff753e48f7bb36e82c3ccbb",
+            "size": 16166373,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-74/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 71
+        "number": 74
       },
-      "signature": "fe6e22f7aa2f48da14b1833fedfe3096e3d8e44a9263b2fcef0dbe8bb61b19b721efbec811a3c993e68854e4a994c9e89ebfd5625cee69a2405918e72d50390c"
+      "signature": "edf0fb93c3b32befcabc02bb153e5d5aeeac16b0da3caf48e5332937f49e1a7497f8230b8a094c3cfd9535c3a75af2024ff12cbd20704385d239b4115fe0b404"
     },
     "nightly": {
       "build": {
@@ -739,8 +739,8 @@
       69
     ],
     "main": [
-      71,
-      68
+      74,
+      71
     ],
     "nightly": [
       73,
