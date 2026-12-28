@@ -492,8 +492,65 @@
       "build": {
         "app": "waystone",
         "branch": "nightly",
-        "commit": "f0d664798d4ebdd30e4fed63f364b63a02f7c110",
+        "commit": "37c9c910a770465a9407d78252c4e6d644d7d3e9",
         "commits": [
+          {
+            "commit": "37c9c910a770465a9407d78252c4e6d644d7d3e9",
+            "parents": [
+              "f0d664798d4ebdd30e4fed63f364b63a02f7c110",
+              "0622216a7c7a0d3a2ac3f3ca99c8d9044c39e171"
+            ],
+            "subject": "Merge pull request #21 from daojohnny39/johnny-changes"
+          },
+          {
+            "commit": "0622216a7c7a0d3a2ac3f3ca99c8d9044c39e171",
+            "parents": [
+              "10ab88777879aa2d04ba3354f69ff1e16c81dcd9"
+            ],
+            "subject": "Turn off border fog and haze when Default sets up Bliss"
+          },
+          {
+            "commit": "10ab88777879aa2d04ba3354f69ff1e16c81dcd9",
+            "parents": [
+              "fea42ccf8b978c6bb35b9042d99efccd5c7edc44"
+            ],
+            "subject": "Say what the window went through when the crash test fails"
+          },
+          {
+            "commit": "fea42ccf8b978c6bb35b9042d99efccd5c7edc44",
+            "parents": [
+              "5c38e22b77179d82840cbddf3aff4a48917157b3"
+            ],
+            "subject": "Make the crash and update tests reliable on CI runners"
+          },
+          {
+            "commit": "5c38e22b77179d82840cbddf3aff4a48917157b3",
+            "parents": [
+              "682eef91685094d1095c9531a7b33fded5420330"
+            ],
+            "subject": "Keep a crashed test window from holding up the build"
+          },
+          {
+            "commit": "682eef91685094d1095c9531a7b33fded5420330",
+            "parents": [
+              "760bd0060633219d752096d4e74f845812c01625"
+            ],
+            "subject": "Rebuild Waystone's window in Electron"
+          },
+          {
+            "commit": "760bd0060633219d752096d4e74f845812c01625",
+            "parents": [
+              "a75b9d4b57352f1a7a981b51c660c3a434bd90af"
+            ],
+            "subject": "Show Minecraft loading in Waystone and keep Prism in the background"
+          },
+          {
+            "commit": "a75b9d4b57352f1a7a981b51c660c3a434bd90af",
+            "parents": [
+              "4a01a990e878c9f221f25564588a48235926d374"
+            ],
+            "subject": "Add nine server screenshots to the Waystone background rotation"
+          },
           {
             "commit": "f0d664798d4ebdd30e4fed63f364b63a02f7c110",
             "parents": [
@@ -655,82 +712,25 @@
               "c7794cb166c285eb5af55ad2751777c47ea76249"
             ],
             "subject": "Smooth out What's new and the Update available menu"
-          },
-          {
-            "commit": "c7794cb166c285eb5af55ad2751777c47ea76249",
-            "parents": [
-              "b505735894baf2574fe43c3d7ab0d5118e79593a"
-            ],
-            "subject": "Add a soft drop shadow around Waystone when windowed"
-          },
-          {
-            "commit": "b505735894baf2574fe43c3d7ab0d5118e79593a",
-            "parents": [
-              "51d8d2fba9a896589d5bd3624b6fa554cf295370"
-            ],
-            "subject": "Smooth wheel scrolling across Waystone and keep trackpad gestures direct"
-          },
-          {
-            "commit": "51d8d2fba9a896589d5bd3624b6fa554cf295370",
-            "parents": [
-              "fb11b9905f54ec5ad5920fc242a6d961d381f0c0"
-            ],
-            "subject": "Round Waystone's window corners and remove the outline"
-          },
-          {
-            "commit": "fb11b9905f54ec5ad5920fc242a6d961d381f0c0",
-            "parents": [
-              "a15e7929ec2081a84e57919c1e790021c2808844"
-            ],
-            "subject": "Start Default with Bliss shaders and the group's rain and moonlight settings"
-          },
-          {
-            "commit": "a15e7929ec2081a84e57919c1e790021c2808844",
-            "parents": [
-              "b8378679f23d0f1272b8e87efb834cfe835424c2"
-            ],
-            "subject": "Sync Minecraft controls, graphics and sound with linked launcher profiles"
-          },
-          {
-            "commit": "b8378679f23d0f1272b8e87efb834cfe835424c2",
-            "parents": [
-              "da527f7e7063247e7a02596439132b9110562cfe"
-            ],
-            "subject": "Outline the Waystone window until it is maximized or full screen"
-          },
-          {
-            "commit": "da527f7e7063247e7a02596439132b9110562cfe",
-            "parents": [
-              "3c50b46f673993fce7bafc721501a5c85df200d3"
-            ],
-            "subject": "Sync shaders, resource packs and their selections from launcher profiles"
-          },
-          {
-            "commit": "3c50b46f673993fce7bafc721501a5c85df200d3",
-            "parents": [
-              "6cddbeb789440b1a2ff4330c18628046c686cf30",
-              "afffa90264a63ae4dd1a0fe665aa4a799c912252"
-            ],
-            "subject": "Bring Fabric builds for NeoForge, Forge and Quilt profiles to Main (#4)"
           }
         ],
-        "date": "2026-12-27T13:54:40-06:00",
+        "date": "2026-12-27T21:25:46-06:00",
         "files": {
           "linux": {
-            "sha256": "819a2a014c620a27f51801c89a11ecaf72ca0ab5e742ef2a8762a3567bac1032",
-            "size": 71623665,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-55/Waystone-Setup-Linux.run"
+            "sha256": "19060e4ceb2128a0ebf9a23c3d7d5d705ffd1153d84a709948f5b30b6bae4b46",
+            "size": 34181748,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-64/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "3bf64711aaf150cf12f62c4ce92d8bda312b9e584cbaba7de1089e44d7af4de7",
-            "size": 35533822,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-55/Waystone-Setup.exe"
+            "sha256": "3e3f26547baf268c389c75b0f703f5a7a02546fd38dec1a82a7e57d69224b3f3",
+            "size": 16158478,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-64/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 55
+        "number": 64
       },
-      "signature": "ec27740f6f29c4ab9c6dfe7c22d97fef49e1a9304dc53a9c1fcb725383357e8c76cbd8ee7438a359d9f761f7b86be2d650fe864cc0b8abfec092191325a5280c"
+      "signature": "6038a686f5d27c203421564ecbd7784657f603fb5058e67238195cdc68c2241ccf92ac19e0266e6720f3183ea7e82c703006bb6a9dd5eb8476550d14d359030e"
     }
   },
   "format": 1,
@@ -744,8 +744,8 @@
       53
     ],
     "nightly": [
-      55,
-      52
+      64,
+      55
     ]
   },
   "removed": {
