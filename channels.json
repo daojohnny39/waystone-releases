@@ -4,8 +4,36 @@
       "build": {
         "app": "waystone",
         "branch": "johnny-changes",
-        "commit": "760bd0060633219d752096d4e74f845812c01625",
+        "commit": "10ab88777879aa2d04ba3354f69ff1e16c81dcd9",
         "commits": [
+          {
+            "commit": "10ab88777879aa2d04ba3354f69ff1e16c81dcd9",
+            "parents": [
+              "fea42ccf8b978c6bb35b9042d99efccd5c7edc44"
+            ],
+            "subject": "Say what the window went through when the crash test fails"
+          },
+          {
+            "commit": "fea42ccf8b978c6bb35b9042d99efccd5c7edc44",
+            "parents": [
+              "5c38e22b77179d82840cbddf3aff4a48917157b3"
+            ],
+            "subject": "Make the crash and update tests reliable on CI runners"
+          },
+          {
+            "commit": "5c38e22b77179d82840cbddf3aff4a48917157b3",
+            "parents": [
+              "682eef91685094d1095c9531a7b33fded5420330"
+            ],
+            "subject": "Keep a crashed test window from holding up the build"
+          },
+          {
+            "commit": "682eef91685094d1095c9531a7b33fded5420330",
+            "parents": [
+              "760bd0060633219d752096d4e74f845812c01625"
+            ],
+            "subject": "Rebuild Waystone's window in Electron"
+          },
           {
             "commit": "760bd0060633219d752096d4e74f845812c01625",
             "parents": [
@@ -189,53 +217,25 @@
               "5d80bfc1478236935863d76f73d83398ceab16e7"
             ],
             "subject": "Check which build the spare tree in the test stands under"
-          },
-          {
-            "commit": "5d80bfc1478236935863d76f73d83398ceab16e7",
-            "parents": [
-              "7992e40dcfe505e3759e956a306ea8c1b4c089b0"
-            ],
-            "subject": "Offer only whole builds from earlier answers, and never a spare tree's top"
-          },
-          {
-            "commit": "7992e40dcfe505e3759e956a306ea8c1b4c089b0",
-            "parents": [
-              "050a646807e658b006f996a509ac3df5f6d05f9f"
-            ],
-            "subject": "Leave a file's earlier answers a failure left short out of the choice"
-          },
-          {
-            "commit": "050a646807e658b006f996a509ac3df5f6d05f9f",
-            "parents": [
-              "c414b264debaf58552d10e7851fc24ce1e101b50"
-            ],
-            "subject": "Don't let the search swap in a build a failure left short"
-          },
-          {
-            "commit": "c414b264debaf58552d10e7851fc24ce1e101b50",
-            "parents": [
-              "125e0639107d6b853a9d9cec27215ae76606fcc5"
-            ],
-            "subject": "Hold Modrinth builds to the needs Modrinth lists"
           }
         ],
-        "date": "2026-12-27T15:04:45-06:00",
+        "date": "2026-12-27T20:37:05-06:00",
         "files": {
           "linux": {
-            "sha256": "93d7c9597683cb0f2592ddedf108cb023d924c9951c2285d7b4ccfdfc57622d2",
-            "size": 73573763,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-58/Waystone-Setup-Linux.run"
+            "sha256": "60d0af5d5d807eeee909ef481d14885c3fb8a525d9f66583953ac5a4d8d1b8f5",
+            "size": 34181974,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-62/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "bd29c73628f5cfdba91bf70eb9dd292e20a2c4aaede094653ebfee0b45547dd3",
-            "size": 37507674,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-58/Waystone-Setup.exe"
+            "sha256": "117a4b86fe81712c74e09963b37221716859e0cfb63c3853fcf0c4ac2db39bf0",
+            "size": 16157626,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-62/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 58
+        "number": 62
       },
-      "signature": "753b6d7755bb6d39ebeb109605822030a97675cc8fadbf251bba8768cba0ef3d246e4c3ec83df06bcddf90cb21400ed8ee3c55ba62bbeddd88fa8710bf64f105"
+      "signature": "1e7a20fd186bd0e0d60285b6f3f12d9b758c612ff35dced0b7ab892c5cd701a68f3aaea6bf369a03c3f1954e78212e1db5af40252569afd3c465ac76da2f6607"
     },
     "main": {
       "build": {
@@ -736,8 +736,8 @@
   "format": 1,
   "kept": {
     "johnny-changes": [
-      58,
-      57
+      62,
+      58
     ],
     "main": [
       56,
