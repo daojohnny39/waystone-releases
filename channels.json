@@ -4,8 +4,15 @@
       "build": {
         "app": "waystone",
         "branch": "johnny-changes",
-        "commit": "8f599a05331ec1878d809cb3aa892013143d38ff",
+        "commit": "db5cba28202c968755f6a9c4bab91fe060b23b26",
         "commits": [
+          {
+            "commit": "db5cba28202c968755f6a9c4bab91fe060b23b26",
+            "parents": [
+              "8f599a05331ec1878d809cb3aa892013143d38ff"
+            ],
+            "subject": "Add 11 server screenshots to the Play screen background rotation"
+          },
           {
             "commit": "8f599a05331ec1878d809cb3aa892013143d38ff",
             "parents": [
@@ -208,32 +215,25 @@
               "b8378679f23d0f1272b8e87efb834cfe835424c2"
             ],
             "subject": "Sync Minecraft controls, graphics and sound with linked launcher profiles"
-          },
-          {
-            "commit": "b8378679f23d0f1272b8e87efb834cfe835424c2",
-            "parents": [
-              "da527f7e7063247e7a02596439132b9110562cfe"
-            ],
-            "subject": "Outline the Waystone window until it is maximized or full screen"
           }
         ],
-        "date": "2026-12-28T09:10:46-06:00",
+        "date": "2026-12-28T12:21:44-06:00",
         "files": {
           "linux": {
-            "sha256": "e666a26453cc20674ffb2106d0faabda5f92df3a73127484ee006d50e27bd20f",
-            "size": 34192718,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-72/Waystone-Setup-Linux.run"
+            "sha256": "bf8d75fa1d5eac94666ae7cd75bd936fd23e90b794d2ff89274495a26ab2520c",
+            "size": 37009574,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-75/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "6240b925c671bfab217b89e1ca77c267e1acf32dc3132017d54e229c6705fe59",
-            "size": 16168122,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-72/Waystone-Setup.exe"
+            "sha256": "5fc43e4b56307f83d75748a7b785d595edec1237757b8b3b249f0ff2bf2c4fe3",
+            "size": 18986787,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-75/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 72
+        "number": 75
       },
-      "signature": "d02ed37afabbc8d4b48ed17a0b5f020f7958b6025d5c0e000f99194841ce4b653c08c3b9a5826ec777ebdf36580f3dc97c67cdaf318a9cdf026f846e843cea0c"
+      "signature": "4a9f3c5a7076ea362cb2b368d9c329d0704ebd58189f955ba740f503a40db0514e7f64880f17528cd478f22fb572da8c9dabd697e7de7211ba939312256d3604"
     },
     "main": {
       "build": {
@@ -735,8 +735,8 @@
   "format": 1,
   "kept": {
     "johnny-changes": [
-      72,
-      69
+      75,
+      72
     ],
     "main": [
       74,
