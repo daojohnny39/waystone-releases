@@ -4,8 +4,15 @@
       "build": {
         "app": "waystone",
         "branch": "johnny-changes",
-        "commit": "c3117d3501f1dd5c7183b91bd3ebcb4f5efb9051",
+        "commit": "edc2abc313a5b6536a6a37d6c3d55198ee8a058a",
         "commits": [
+          {
+            "commit": "edc2abc313a5b6536a6a37d6c3d55198ee8a058a",
+            "parents": [
+              "c3117d3501f1dd5c7183b91bd3ebcb4f5efb9051"
+            ],
+            "subject": "Require Xaero's Minimap in every Waystone profile"
+          },
           {
             "commit": "c3117d3501f1dd5c7183b91bd3ebcb4f5efb9051",
             "parents": [
@@ -208,33 +215,25 @@
               "3c50b46f673993fce7bafc721501a5c85df200d3"
             ],
             "subject": "Sync shaders, resource packs and their selections from launcher profiles"
-          },
-          {
-            "commit": "3c50b46f673993fce7bafc721501a5c85df200d3",
-            "parents": [
-              "6cddbeb789440b1a2ff4330c18628046c686cf30",
-              "afffa90264a63ae4dd1a0fe665aa4a799c912252"
-            ],
-            "subject": "Bring Fabric builds for NeoForge, Forge and Quilt profiles to Main (#4)"
           }
         ],
-        "date": "2026-12-28T00:58:30-06:00",
+        "date": "2026-12-28T06:30:15-06:00",
         "files": {
           "linux": {
-            "sha256": "d44fe956c9110e20f75c151cbe39f96261acfc79b4fc5442acd04854e4e0225e",
-            "size": 34180724,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-66/Waystone-Setup-Linux.run"
+            "sha256": "06c4a14684205b6c06b49d99b91a1f137097f3d6dcbd6cac88d9248c4f49d7b1",
+            "size": 34183316,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-69/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "035292e12223aa7c4496356e41249f674173399818eeddf1f7f656ed55073d11",
-            "size": 16158038,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-66/Waystone-Setup.exe"
+            "sha256": "5382d17608d53c0a14b925e1ac3d065ea178decf713a7af8c472984acd0f458c",
+            "size": 16157971,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-69/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 66
+        "number": 69
       },
-      "signature": "0bbbbec764ed7a350b8b7e4365934d44b31cf1cccd639630cd25e5fca9a5490a0c2fd4911d13e692ee239dc2103b3bacbb73bd64b32d62c460161fb5d7949705"
+      "signature": "f04dab0a1ecc0cd635e7e8fad4cd8615efad724b976123b87f53244a27737b78a3ab1afe30f814a19d1fd69a7ed27ee79751ae40263a3e899b28bb10f283e808"
     },
     "main": {
       "build": {
@@ -735,8 +734,8 @@
   "format": 1,
   "kept": {
     "johnny-changes": [
-      66,
-      63
+      69,
+      66
     ],
     "main": [
       68,
