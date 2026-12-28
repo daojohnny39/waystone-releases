@@ -4,8 +4,15 @@
       "build": {
         "app": "waystone",
         "branch": "johnny-changes",
-        "commit": "edc2abc313a5b6536a6a37d6c3d55198ee8a058a",
+        "commit": "8f599a05331ec1878d809cb3aa892013143d38ff",
         "commits": [
+          {
+            "commit": "8f599a05331ec1878d809cb3aa892013143d38ff",
+            "parents": [
+              "edc2abc313a5b6536a6a37d6c3d55198ee8a058a"
+            ],
+            "subject": "Require Waystone 3D Mob Cap in every Waystone profile"
+          },
           {
             "commit": "edc2abc313a5b6536a6a37d6c3d55198ee8a058a",
             "parents": [
@@ -208,32 +215,25 @@
               "da527f7e7063247e7a02596439132b9110562cfe"
             ],
             "subject": "Outline the Waystone window until it is maximized or full screen"
-          },
-          {
-            "commit": "da527f7e7063247e7a02596439132b9110562cfe",
-            "parents": [
-              "3c50b46f673993fce7bafc721501a5c85df200d3"
-            ],
-            "subject": "Sync shaders, resource packs and their selections from launcher profiles"
           }
         ],
-        "date": "2026-12-28T06:30:15-06:00",
+        "date": "2026-12-28T09:10:46-06:00",
         "files": {
           "linux": {
-            "sha256": "06c4a14684205b6c06b49d99b91a1f137097f3d6dcbd6cac88d9248c4f49d7b1",
-            "size": 34183316,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-69/Waystone-Setup-Linux.run"
+            "sha256": "e666a26453cc20674ffb2106d0faabda5f92df3a73127484ee006d50e27bd20f",
+            "size": 34192718,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-72/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "5382d17608d53c0a14b925e1ac3d065ea178decf713a7af8c472984acd0f458c",
-            "size": 16157971,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-69/Waystone-Setup.exe"
+            "sha256": "6240b925c671bfab217b89e1ca77c267e1acf32dc3132017d54e229c6705fe59",
+            "size": 16168122,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-72/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 69
+        "number": 72
       },
-      "signature": "f04dab0a1ecc0cd635e7e8fad4cd8615efad724b976123b87f53244a27737b78a3ab1afe30f814a19d1fd69a7ed27ee79751ae40263a3e899b28bb10f283e808"
+      "signature": "d02ed37afabbc8d4b48ed17a0b5f020f7958b6025d5c0e000f99194841ce4b653c08c3b9a5826ec777ebdf36580f3dc97c67cdaf318a9cdf026f846e843cea0c"
     },
     "main": {
       "build": {
@@ -735,8 +735,8 @@
   "format": 1,
   "kept": {
     "johnny-changes": [
-      69,
-      66
+      72,
+      69
     ],
     "main": [
       71,
