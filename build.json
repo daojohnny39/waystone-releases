@@ -1,0 +1,235 @@
+{
+  "build": {
+    "app": "waystone",
+    "branch": "johnny-changes",
+    "commit": "3c9c53ba36e14787d468124092e0db1436364f87",
+    "commits": [
+      {
+        "commit": "3c9c53ba36e14787d468124092e0db1436364f87",
+        "parents": [
+          "5a9469d75adc11d570a2a0b1afb905c2cb387ff6"
+        ],
+        "subject": "Skip the Gallery zoom test where the desktop turns animation off"
+      },
+      {
+        "commit": "5a9469d75adc11d570a2a0b1afb905c2cb387ff6",
+        "parents": [
+          "10b0f5b87091dc6085e4a6dab3468c425af39165"
+        ],
+        "subject": "Darken and zoom a Gallery picture on hover instead of showing its name"
+      },
+      {
+        "commit": "10b0f5b87091dc6085e4a6dab3468c425af39165",
+        "parents": [
+          "db97b8b2bd193ac6349d347f4576a633d3acda83"
+        ],
+        "subject": "Add six server photos to Gallery and keep portraits off the Play screen"
+      },
+      {
+        "commit": "db97b8b2bd193ac6349d347f4576a633d3acda83",
+        "parents": [
+          "db5cba28202c968755f6a9c4bab91fe060b23b26"
+        ],
+        "subject": "Add a Gallery page with every background screenshot on one wall"
+      },
+      {
+        "commit": "db5cba28202c968755f6a9c4bab91fe060b23b26",
+        "parents": [
+          "8f599a05331ec1878d809cb3aa892013143d38ff"
+        ],
+        "subject": "Add 11 server screenshots to the Play screen background rotation"
+      },
+      {
+        "commit": "8f599a05331ec1878d809cb3aa892013143d38ff",
+        "parents": [
+          "edc2abc313a5b6536a6a37d6c3d55198ee8a058a"
+        ],
+        "subject": "Require Waystone 3D Mob Cap in every Waystone profile"
+      },
+      {
+        "commit": "edc2abc313a5b6536a6a37d6c3d55198ee8a058a",
+        "parents": [
+          "c3117d3501f1dd5c7183b91bd3ebcb4f5efb9051"
+        ],
+        "subject": "Require Xaero's Minimap in every Waystone profile"
+      },
+      {
+        "commit": "c3117d3501f1dd5c7183b91bd3ebcb4f5efb9051",
+        "parents": [
+          "0622216a7c7a0d3a2ac3f3ca99c8d9044c39e171"
+        ],
+        "subject": "Make Waystone\u2019s top tabs, channel and update button clickable again"
+      },
+      {
+        "commit": "0622216a7c7a0d3a2ac3f3ca99c8d9044c39e171",
+        "parents": [
+          "10ab88777879aa2d04ba3354f69ff1e16c81dcd9"
+        ],
+        "subject": "Turn off border fog and haze when Default sets up Bliss"
+      },
+      {
+        "commit": "10ab88777879aa2d04ba3354f69ff1e16c81dcd9",
+        "parents": [
+          "fea42ccf8b978c6bb35b9042d99efccd5c7edc44"
+        ],
+        "subject": "Say what the window went through when the crash test fails"
+      },
+      {
+        "commit": "fea42ccf8b978c6bb35b9042d99efccd5c7edc44",
+        "parents": [
+          "5c38e22b77179d82840cbddf3aff4a48917157b3"
+        ],
+        "subject": "Make the crash and update tests reliable on CI runners"
+      },
+      {
+        "commit": "5c38e22b77179d82840cbddf3aff4a48917157b3",
+        "parents": [
+          "682eef91685094d1095c9531a7b33fded5420330"
+        ],
+        "subject": "Keep a crashed test window from holding up the build"
+      },
+      {
+        "commit": "682eef91685094d1095c9531a7b33fded5420330",
+        "parents": [
+          "760bd0060633219d752096d4e74f845812c01625"
+        ],
+        "subject": "Rebuild Waystone's window in Electron"
+      },
+      {
+        "commit": "760bd0060633219d752096d4e74f845812c01625",
+        "parents": [
+          "a75b9d4b57352f1a7a981b51c660c3a434bd90af"
+        ],
+        "subject": "Show Minecraft loading in Waystone and keep Prism in the background"
+      },
+      {
+        "commit": "a75b9d4b57352f1a7a981b51c660c3a434bd90af",
+        "parents": [
+          "4a01a990e878c9f221f25564588a48235926d374"
+        ],
+        "subject": "Add nine server screenshots to the Waystone background rotation"
+      },
+      {
+        "commit": "4a01a990e878c9f221f25564588a48235926d374",
+        "parents": [
+          "eb9925d59189b8264751af5f3dec63a1e943e1f2"
+        ],
+        "subject": "Keep Distant Horizons optional and recommend it only in Default"
+      },
+      {
+        "commit": "eb9925d59189b8264751af5f3dec63a1e943e1f2",
+        "parents": [
+          "f777098c96f58fdb2f8bcff28ddfc6aec5171ade"
+        ],
+        "subject": "Let Waystone manage Distant Horizons updates in Default"
+      },
+      {
+        "commit": "f777098c96f58fdb2f8bcff28ddfc6aec5171ade",
+        "parents": [
+          "1ad02578302bba25a40b061caa2ada4493989dc3"
+        ],
+        "subject": "Add Distant Horizons to the Default profile"
+      },
+      {
+        "commit": "1ad02578302bba25a40b061caa2ada4493989dc3",
+        "parents": [
+          "b1414695943c97b51264b1f6ad99c208d707c880"
+        ],
+        "subject": "Make Linux file pickers readable and movable independently of Waystone"
+      },
+      {
+        "commit": "b1414695943c97b51264b1f6ad99c208d707c880",
+        "parents": [
+          "d74920f8d9400c76689bdbab1fb59b88782009f2"
+        ],
+        "subject": "Import Entity Model Features and Entity Texture Features with multiline descriptions"
+      },
+      {
+        "commit": "d74920f8d9400c76689bdbab1fb59b88782009f2",
+        "parents": [
+          "0f2402d9874fd5e0b8e8a205632e714ab6d0b994"
+        ],
+        "subject": "Bypass GitHub's cache when checking Waystone and server mods manually"
+      },
+      {
+        "commit": "0f2402d9874fd5e0b8e8a205632e714ab6d0b994",
+        "parents": [
+          "8397f566a3d988bbb0295344a859edd599c8f326"
+        ],
+        "subject": "Update Waystone and server mods from one button"
+      },
+      {
+        "commit": "8397f566a3d988bbb0295344a859edd599c8f326",
+        "parents": [
+          "e7b8201360ae010df20b5b321b929cfc08b09271"
+        ],
+        "subject": "Share explored terrain with Xaero\u2019s World Map in every Waystone profile"
+      },
+      {
+        "commit": "e7b8201360ae010df20b5b321b929cfc08b09271",
+        "parents": [
+          "d6700151819076f7f21398b06f7bf23e88f1d0bc"
+        ],
+        "subject": "Offer new CurseForge and NeoForge profiles in Waystone"
+      },
+      {
+        "commit": "d6700151819076f7f21398b06f7bf23e88f1d0bc",
+        "parents": [
+          "2db822f98bfdbf3ea259914d7ae7ad0da74230b6"
+        ],
+        "subject": "Bring Overworld styling and smooth transitions to Waystone dialogs"
+      },
+      {
+        "commit": "2db822f98bfdbf3ea259914d7ae7ad0da74230b6",
+        "parents": [
+          "38cb1b2f5f99f870d5456fbd3aa2c76b883361fc"
+        ],
+        "subject": "Redesign Mods and Settings with pixel landscapes, grouped controls and searchable mod sections"
+      },
+      {
+        "commit": "38cb1b2f5f99f870d5456fbd3aa2c76b883361fc",
+        "parents": [
+          "e1de3a069f672a65af2aac15702b938d793bca94"
+        ],
+        "subject": "Open the Waystone launcher at 1280 \u00d7 820 when the screen has room"
+      },
+      {
+        "commit": "e1de3a069f672a65af2aac15702b938d793bca94",
+        "parents": [
+          "aeba6f6329fae2631138a4aa268d9fcab53876a5"
+        ],
+        "subject": "Keep background fades smooth when motion resumes"
+      },
+      {
+        "commit": "aeba6f6329fae2631138a4aa268d9fcab53876a5",
+        "parents": [
+          "c7794cb166c285eb5af55ad2751777c47ea76249"
+        ],
+        "subject": "Smooth out What's new and the Update available menu"
+      },
+      {
+        "commit": "c7794cb166c285eb5af55ad2751777c47ea76249",
+        "parents": [
+          "b505735894baf2574fe43c3d7ab0d5118e79593a"
+        ],
+        "subject": "Add a soft drop shadow around Waystone when windowed"
+      }
+    ],
+    "date": "2026-12-30T20:02:36-06:00",
+    "files": {
+      "linux": {
+        "sha256": "461d18efb386c848c48e527d6841553ab0b7e6d571ba10eae994871f5e7febae",
+        "size": 39136855,
+        "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-79/Waystone-Setup-Linux.run"
+      },
+      "windows": {
+        "sha256": "543b5ade7d1178cee789304d2335e40956b3962b13f9fb2eea07a4d27131704d",
+        "size": 21122766,
+        "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-79/Waystone-Setup.exe"
+      }
+    },
+    "format": 1,
+    "number": 79
+  },
+  "signature": "d2e0ce50416d43b43e3324980c32d45d60275d923093f018531f3540dc54b85fc788ac2eb1e67ee3f7e88565bbf90e5bf4ef52bc8f0b855b50df33cf4d48c106"
+}
