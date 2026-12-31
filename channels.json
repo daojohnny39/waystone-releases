@@ -4,8 +4,15 @@
       "build": {
         "app": "waystone",
         "branch": "johnny-changes",
-        "commit": "db97b8b2bd193ac6349d347f4576a633d3acda83",
+        "commit": "10b0f5b87091dc6085e4a6dab3468c425af39165",
         "commits": [
+          {
+            "commit": "10b0f5b87091dc6085e4a6dab3468c425af39165",
+            "parents": [
+              "db97b8b2bd193ac6349d347f4576a633d3acda83"
+            ],
+            "subject": "Add six server photos to Gallery and keep portraits off the Play screen"
+          },
           {
             "commit": "db97b8b2bd193ac6349d347f4576a633d3acda83",
             "parents": [
@@ -208,32 +215,25 @@
               "fb11b9905f54ec5ad5920fc242a6d961d381f0c0"
             ],
             "subject": "Round Waystone's window corners and remove the outline"
-          },
-          {
-            "commit": "fb11b9905f54ec5ad5920fc242a6d961d381f0c0",
-            "parents": [
-              "a15e7929ec2081a84e57919c1e790021c2808844"
-            ],
-            "subject": "Start Default with Bliss shaders and the group's rain and moonlight settings"
           }
         ],
-        "date": "2026-12-30T17:18:43-06:00",
+        "date": "2026-12-30T19:44:05-06:00",
         "files": {
           "linux": {
-            "sha256": "5981c3db1873cb5905d3de2921b1e472577df5888c11d9248101977f4972018b",
-            "size": 36960735,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-76/Waystone-Setup-Linux.run"
+            "sha256": "e04c7a50cae3ebb153ebeed50ebcc5d244cc166395d431e3e5f75c00e71ec160",
+            "size": 39138023,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-77/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "7294c1978e03a7034ca8a079b4cd749b553ac00163b33647900fcc9e1200cd1f",
-            "size": 18947741,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-76/Waystone-Setup.exe"
+            "sha256": "5b01f8d6e0e178f350182fe3b2d2c020f6ce3d1ff1ad66a42cea4e7a72b8a63e",
+            "size": 21124340,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-77/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 76
+        "number": 77
       },
-      "signature": "703ff8bb2da5d684e976523bab6728f56113140dacc4c1e04a02334f2a6ecbb0c53244c7e57dc48e70788b7b57ef186e6f60393648eaadca804b0aa34a833c0c"
+      "signature": "e604dd76dd69460f8eac0c53461ee18c7701a4800dd96e7570f4ac21b8fca1987c54e3740fce14af5fa1a858c70e28e40835f8662ced10f1a139b40c78104c0c"
     },
     "main": {
       "build": {
@@ -735,8 +735,8 @@
   "format": 1,
   "kept": {
     "johnny-changes": [
-      76,
-      75
+      77,
+      76
     ],
     "main": [
       74,
