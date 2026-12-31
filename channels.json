@@ -489,8 +489,51 @@
       "build": {
         "app": "waystone",
         "branch": "nightly",
-        "commit": "f17b0b8bcb29ddfb52897e98e6725a4fbcafcc05",
+        "commit": "300d37af774883c540e1e695af98c1421119443f",
         "commits": [
+          {
+            "commit": "300d37af774883c540e1e695af98c1421119443f",
+            "parents": [
+              "f17b0b8bcb29ddfb52897e98e6725a4fbcafcc05",
+              "3c9c53ba36e14787d468124092e0db1436364f87"
+            ],
+            "subject": "Merge pull request #29 from daojohnny39/johnny-changes"
+          },
+          {
+            "commit": "3c9c53ba36e14787d468124092e0db1436364f87",
+            "parents": [
+              "5a9469d75adc11d570a2a0b1afb905c2cb387ff6"
+            ],
+            "subject": "Skip the Gallery zoom test where the desktop turns animation off"
+          },
+          {
+            "commit": "5a9469d75adc11d570a2a0b1afb905c2cb387ff6",
+            "parents": [
+              "10b0f5b87091dc6085e4a6dab3468c425af39165"
+            ],
+            "subject": "Darken and zoom a Gallery picture on hover instead of showing its name"
+          },
+          {
+            "commit": "10b0f5b87091dc6085e4a6dab3468c425af39165",
+            "parents": [
+              "db97b8b2bd193ac6349d347f4576a633d3acda83"
+            ],
+            "subject": "Add six server photos to Gallery and keep portraits off the Play screen"
+          },
+          {
+            "commit": "db97b8b2bd193ac6349d347f4576a633d3acda83",
+            "parents": [
+              "db5cba28202c968755f6a9c4bab91fe060b23b26"
+            ],
+            "subject": "Add a Gallery page with every background screenshot on one wall"
+          },
+          {
+            "commit": "db5cba28202c968755f6a9c4bab91fe060b23b26",
+            "parents": [
+              "8f599a05331ec1878d809cb3aa892013143d38ff"
+            ],
+            "subject": "Add 11 server screenshots to the Play screen background rotation"
+          },
           {
             "commit": "f17b0b8bcb29ddfb52897e98e6725a4fbcafcc05",
             "parents": [
@@ -666,70 +709,25 @@
               "0f2402d9874fd5e0b8e8a205632e714ab6d0b994"
             ],
             "subject": "Bypass GitHub's cache when checking Waystone and server mods manually"
-          },
-          {
-            "commit": "df3bae3d2802806eb8f0fc3b0081c6fb157cb838",
-            "parents": [
-              "d9d92f34a6ac640cdaa2c0d43189c62703e8a8dd",
-              "0f2402d9874fd5e0b8e8a205632e714ab6d0b994"
-            ],
-            "subject": "Merge pull request #11 from daojohnny39/johnny-changes"
-          },
-          {
-            "commit": "0f2402d9874fd5e0b8e8a205632e714ab6d0b994",
-            "parents": [
-              "8397f566a3d988bbb0295344a859edd599c8f326"
-            ],
-            "subject": "Update Waystone and server mods from one button"
-          },
-          {
-            "commit": "d9d92f34a6ac640cdaa2c0d43189c62703e8a8dd",
-            "parents": [
-              "0883f928e9d1ff48b5083547d90224ed74ad4986",
-              "8397f566a3d988bbb0295344a859edd599c8f326"
-            ],
-            "subject": "Merge pull request #9 from daojohnny39/johnny-changes"
-          },
-          {
-            "commit": "8397f566a3d988bbb0295344a859edd599c8f326",
-            "parents": [
-              "e7b8201360ae010df20b5b321b929cfc08b09271"
-            ],
-            "subject": "Share explored terrain with Xaero\u2019s World Map in every Waystone profile"
-          },
-          {
-            "commit": "0883f928e9d1ff48b5083547d90224ed74ad4986",
-            "parents": [
-              "da3bf0060e5c75cc3166fd3b673708db56d60fe1",
-              "e7b8201360ae010df20b5b321b929cfc08b09271"
-            ],
-            "subject": "Merge pull request #7 from daojohnny39/johnny-changes"
-          },
-          {
-            "commit": "e7b8201360ae010df20b5b321b929cfc08b09271",
-            "parents": [
-              "d6700151819076f7f21398b06f7bf23e88f1d0bc"
-            ],
-            "subject": "Offer new CurseForge and NeoForge profiles in Waystone"
           }
         ],
-        "date": "2026-12-28T09:20:29-06:00",
+        "date": "2026-12-30T21:45:03-06:00",
         "files": {
           "linux": {
-            "sha256": "530268959cd9c05ceb05ead25ff75351be3c5b24cdf4127ac9d4872118cb59b8",
-            "size": 34199512,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-73/Waystone-Setup-Linux.run"
+            "sha256": "356b68be1d33539118a909c185ff47f394b2054d7bdba99a84f4761f2bd723af",
+            "size": 39133497,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-80/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "45fcf7e83966786049abca56e085e25d79bf6c4eca42878b229f9f307623f7c6",
-            "size": 16170151,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-73/Waystone-Setup.exe"
+            "sha256": "7767b3bb86c455f8fbf6082d869ef94577a0c2021017ba638c6f6e1381c2fe8a",
+            "size": 21128936,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-80/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 73
+        "number": 80
       },
-      "signature": "5489f750815a758b6647706f83e94191fb41f04e500b645ab41cb1f7ebc7077109187d8e618117f2d00992500e1a1de6ab6daa41c6956c76df4d510ae954c409"
+      "signature": "616e149a29e592b98b0592ee0cee78c2f0b917f288cb3b0ad89bf6b13f77e268861c230caba43da5de020541882b5914d63dcc46ca2b6cca7605a3137009fe00"
     }
   },
   "format": 1,
@@ -743,8 +741,8 @@
       71
     ],
     "nightly": [
-      73,
-      70
+      80,
+      73
     ]
   },
   "removed": {
