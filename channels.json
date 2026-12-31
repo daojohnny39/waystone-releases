@@ -4,8 +4,15 @@
       "build": {
         "app": "waystone",
         "branch": "johnny-changes",
-        "commit": "db5cba28202c968755f6a9c4bab91fe060b23b26",
+        "commit": "db97b8b2bd193ac6349d347f4576a633d3acda83",
         "commits": [
+          {
+            "commit": "db97b8b2bd193ac6349d347f4576a633d3acda83",
+            "parents": [
+              "db5cba28202c968755f6a9c4bab91fe060b23b26"
+            ],
+            "subject": "Add a Gallery page with every background screenshot on one wall"
+          },
           {
             "commit": "db5cba28202c968755f6a9c4bab91fe060b23b26",
             "parents": [
@@ -208,32 +215,25 @@
               "a15e7929ec2081a84e57919c1e790021c2808844"
             ],
             "subject": "Start Default with Bliss shaders and the group's rain and moonlight settings"
-          },
-          {
-            "commit": "a15e7929ec2081a84e57919c1e790021c2808844",
-            "parents": [
-              "b8378679f23d0f1272b8e87efb834cfe835424c2"
-            ],
-            "subject": "Sync Minecraft controls, graphics and sound with linked launcher profiles"
           }
         ],
-        "date": "2026-12-28T12:21:44-06:00",
+        "date": "2026-12-30T17:18:43-06:00",
         "files": {
           "linux": {
-            "sha256": "bf8d75fa1d5eac94666ae7cd75bd936fd23e90b794d2ff89274495a26ab2520c",
-            "size": 37009574,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-75/Waystone-Setup-Linux.run"
+            "sha256": "5981c3db1873cb5905d3de2921b1e472577df5888c11d9248101977f4972018b",
+            "size": 36960735,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-76/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "5fc43e4b56307f83d75748a7b785d595edec1237757b8b3b249f0ff2bf2c4fe3",
-            "size": 18986787,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-75/Waystone-Setup.exe"
+            "sha256": "7294c1978e03a7034ca8a079b4cd749b553ac00163b33647900fcc9e1200cd1f",
+            "size": 18947741,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-76/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 75
+        "number": 76
       },
-      "signature": "4a9f3c5a7076ea362cb2b368d9c329d0704ebd58189f955ba740f503a40db0514e7f64880f17528cd478f22fb572da8c9dabd697e7de7211ba939312256d3604"
+      "signature": "703ff8bb2da5d684e976523bab6728f56113140dacc4c1e04a02334f2a6ecbb0c53244c7e57dc48e70788b7b57ef186e6f60393648eaadca804b0aa34a833c0c"
     },
     "main": {
       "build": {
@@ -735,8 +735,8 @@
   "format": 1,
   "kept": {
     "johnny-changes": [
-      75,
-      72
+      76,
+      75
     ],
     "main": [
       74,
