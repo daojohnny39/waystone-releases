@@ -239,8 +239,59 @@
       "build": {
         "app": "waystone",
         "branch": "main",
-        "commit": "81c2c5bdf8a304f8c29bbce6a0eceb93b81c9f55",
+        "commit": "d110d440da2f10ba0693f82a8014932dd7837c99",
         "commits": [
+          {
+            "commit": "d110d440da2f10ba0693f82a8014932dd7837c99",
+            "parents": [
+              "81c2c5bdf8a304f8c29bbce6a0eceb93b81c9f55",
+              "300d37af774883c540e1e695af98c1421119443f"
+            ],
+            "subject": "Merge pull request #30 from daojohnny39/nightly"
+          },
+          {
+            "commit": "300d37af774883c540e1e695af98c1421119443f",
+            "parents": [
+              "f17b0b8bcb29ddfb52897e98e6725a4fbcafcc05",
+              "3c9c53ba36e14787d468124092e0db1436364f87"
+            ],
+            "subject": "Merge pull request #29 from daojohnny39/johnny-changes"
+          },
+          {
+            "commit": "3c9c53ba36e14787d468124092e0db1436364f87",
+            "parents": [
+              "5a9469d75adc11d570a2a0b1afb905c2cb387ff6"
+            ],
+            "subject": "Skip the Gallery zoom test where the desktop turns animation off"
+          },
+          {
+            "commit": "5a9469d75adc11d570a2a0b1afb905c2cb387ff6",
+            "parents": [
+              "10b0f5b87091dc6085e4a6dab3468c425af39165"
+            ],
+            "subject": "Darken and zoom a Gallery picture on hover instead of showing its name"
+          },
+          {
+            "commit": "10b0f5b87091dc6085e4a6dab3468c425af39165",
+            "parents": [
+              "db97b8b2bd193ac6349d347f4576a633d3acda83"
+            ],
+            "subject": "Add six server photos to Gallery and keep portraits off the Play screen"
+          },
+          {
+            "commit": "db97b8b2bd193ac6349d347f4576a633d3acda83",
+            "parents": [
+              "db5cba28202c968755f6a9c4bab91fe060b23b26"
+            ],
+            "subject": "Add a Gallery page with every background screenshot on one wall"
+          },
+          {
+            "commit": "db5cba28202c968755f6a9c4bab91fe060b23b26",
+            "parents": [
+              "8f599a05331ec1878d809cb3aa892013143d38ff"
+            ],
+            "subject": "Add 11 server screenshots to the Play screen background rotation"
+          },
           {
             "commit": "81c2c5bdf8a304f8c29bbce6a0eceb93b81c9f55",
             "parents": [
@@ -413,77 +464,25 @@
               "eb9925d59189b8264751af5f3dec63a1e943e1f2"
             ],
             "subject": "Merge pull request #17 from daojohnny39/johnny-changes"
-          },
-          {
-            "commit": "eb9925d59189b8264751af5f3dec63a1e943e1f2",
-            "parents": [
-              "f777098c96f58fdb2f8bcff28ddfc6aec5171ade"
-            ],
-            "subject": "Let Waystone manage Distant Horizons updates in Default"
-          },
-          {
-            "commit": "f777098c96f58fdb2f8bcff28ddfc6aec5171ade",
-            "parents": [
-              "1ad02578302bba25a40b061caa2ada4493989dc3"
-            ],
-            "subject": "Add Distant Horizons to the Default profile"
-          },
-          {
-            "commit": "8d791f4f346d5fe9787017647d369be9212c6087",
-            "parents": [
-              "655339410aa9f5171e8b186d501201eeedaf44bf",
-              "502044f863cfb0c311329656fef2f4964206f5bb"
-            ],
-            "subject": "Merge pull request #16 from daojohnny39/nightly"
-          },
-          {
-            "commit": "1ad02578302bba25a40b061caa2ada4493989dc3",
-            "parents": [
-              "b1414695943c97b51264b1f6ad99c208d707c880"
-            ],
-            "subject": "Make Linux file pickers readable and movable independently of Waystone"
-          },
-          {
-            "commit": "502044f863cfb0c311329656fef2f4964206f5bb",
-            "parents": [
-              "f15a40f359fe055bc8752048cba3ea9015de9dcf",
-              "b1414695943c97b51264b1f6ad99c208d707c880"
-            ],
-            "subject": "Merge pull request #15 from daojohnny39/johnny-changes"
-          },
-          {
-            "commit": "b1414695943c97b51264b1f6ad99c208d707c880",
-            "parents": [
-              "d74920f8d9400c76689bdbab1fb59b88782009f2"
-            ],
-            "subject": "Import Entity Model Features and Entity Texture Features with multiline descriptions"
-          },
-          {
-            "commit": "655339410aa9f5171e8b186d501201eeedaf44bf",
-            "parents": [
-              "e99f404f87de56c182a379df7579bf3f3f26ac5c",
-              "f15a40f359fe055bc8752048cba3ea9015de9dcf"
-            ],
-            "subject": "Merge pull request #14 from daojohnny39/nightly"
           }
         ],
-        "date": "2026-12-28T09:28:43-06:00",
+        "date": "2026-12-30T21:59:39-06:00",
         "files": {
           "linux": {
-            "sha256": "8f320c0304cd0a82792c96e7c48069a14de5c7eab71336f1774557fc2094d011",
-            "size": 34191073,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-74/Waystone-Setup-Linux.run"
+            "sha256": "1aa84973f88165ad6e11b917254d785b62dd686b359dad8e93edc5fdcea3f663",
+            "size": 39133473,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-81/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "3649a519d8dc4ef7f4d7ebd199a2fb28f5906e5e2ff753e48f7bb36e82c3ccbb",
-            "size": 16166373,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-74/Waystone-Setup.exe"
+            "sha256": "a4ab17e6a19b419d4662358d8c9c7a46c1dc549f1fcdb3c498d9efff8b2e61be",
+            "size": 21125447,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-81/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 74
+        "number": 81
       },
-      "signature": "edf0fb93c3b32befcabc02bb153e5d5aeeac16b0da3caf48e5332937f49e1a7497f8230b8a094c3cfd9535c3a75af2024ff12cbd20704385d239b4115fe0b404"
+      "signature": "78d7579992dd28b33aef37e59b3d46b962c25870130e43e4958fc528270960b378523344580a44f2361641bd2f20066dd98fb61315aa87c1a07a19e4a7fb280b"
     },
     "nightly": {
       "build": {
@@ -737,8 +736,8 @@
       77
     ],
     "main": [
-      74,
-      71
+      81,
+      74
     ],
     "nightly": [
       80,
