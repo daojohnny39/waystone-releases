@@ -4,8 +4,22 @@
       "build": {
         "app": "waystone",
         "branch": "johnny-changes",
-        "commit": "10b0f5b87091dc6085e4a6dab3468c425af39165",
+        "commit": "3c9c53ba36e14787d468124092e0db1436364f87",
         "commits": [
+          {
+            "commit": "3c9c53ba36e14787d468124092e0db1436364f87",
+            "parents": [
+              "5a9469d75adc11d570a2a0b1afb905c2cb387ff6"
+            ],
+            "subject": "Skip the Gallery zoom test where the desktop turns animation off"
+          },
+          {
+            "commit": "5a9469d75adc11d570a2a0b1afb905c2cb387ff6",
+            "parents": [
+              "10b0f5b87091dc6085e4a6dab3468c425af39165"
+            ],
+            "subject": "Darken and zoom a Gallery picture on hover instead of showing its name"
+          },
           {
             "commit": "10b0f5b87091dc6085e4a6dab3468c425af39165",
             "parents": [
@@ -201,39 +215,25 @@
               "b505735894baf2574fe43c3d7ab0d5118e79593a"
             ],
             "subject": "Add a soft drop shadow around Waystone when windowed"
-          },
-          {
-            "commit": "b505735894baf2574fe43c3d7ab0d5118e79593a",
-            "parents": [
-              "51d8d2fba9a896589d5bd3624b6fa554cf295370"
-            ],
-            "subject": "Smooth wheel scrolling across Waystone and keep trackpad gestures direct"
-          },
-          {
-            "commit": "51d8d2fba9a896589d5bd3624b6fa554cf295370",
-            "parents": [
-              "fb11b9905f54ec5ad5920fc242a6d961d381f0c0"
-            ],
-            "subject": "Round Waystone's window corners and remove the outline"
           }
         ],
-        "date": "2026-12-30T19:44:05-06:00",
+        "date": "2026-12-30T20:02:36-06:00",
         "files": {
           "linux": {
-            "sha256": "e04c7a50cae3ebb153ebeed50ebcc5d244cc166395d431e3e5f75c00e71ec160",
-            "size": 39138023,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-77/Waystone-Setup-Linux.run"
+            "sha256": "461d18efb386c848c48e527d6841553ab0b7e6d571ba10eae994871f5e7febae",
+            "size": 39136855,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-79/Waystone-Setup-Linux.run"
           },
           "windows": {
-            "sha256": "5b01f8d6e0e178f350182fe3b2d2c020f6ce3d1ff1ad66a42cea4e7a72b8a63e",
-            "size": 21124340,
-            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-77/Waystone-Setup.exe"
+            "sha256": "543b5ade7d1178cee789304d2335e40956b3962b13f9fb2eea07a4d27131704d",
+            "size": 21122766,
+            "url": "https://raw.githubusercontent.com/daojohnny39/waystone-releases/refs/tags/build-79/Waystone-Setup.exe"
           }
         },
         "format": 1,
-        "number": 77
+        "number": 79
       },
-      "signature": "e604dd76dd69460f8eac0c53461ee18c7701a4800dd96e7570f4ac21b8fca1987c54e3740fce14af5fa1a858c70e28e40835f8662ced10f1a139b40c78104c0c"
+      "signature": "d2e0ce50416d43b43e3324980c32d45d60275d923093f018531f3540dc54b85fc788ac2eb1e67ee3f7e88565bbf90e5bf4ef52bc8f0b855b50df33cf4d48c106"
     },
     "main": {
       "build": {
@@ -735,8 +735,8 @@
   "format": 1,
   "kept": {
     "johnny-changes": [
-      77,
-      76
+      79,
+      77
     ],
     "main": [
       74,
